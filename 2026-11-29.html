@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026년 11월 29일 — 대학 기사 아카이브</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="./static/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="g-nav" role="navigation" aria-label="전역 내비게이션">
+  <div class="g-nav__inner">
+    <a href="./index.html" class="g-nav__brand">대학 기사 아카이브</a>
+    <div class="g-nav__right">
+      <span class="g-nav__count">총 <strong>16364</strong>개</span>
+      <a href="./search.html" class="g-nav__icon-btn" title="검색" aria-label="검색">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <path d="M10 6.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zm-.687 3.02a4.5 4.5 0 1 1 .707-.707l2.834 2.833a.5.5 0 0 1-.708.708L9.313 9.52z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="s-nav" role="navigation" aria-label="날짜 내비게이션">
+  <div class="s-nav__inner">
+    <div class="s-nav__date-group">
+      <a href="./2026-11-28.html" class="s-nav__arrow" aria-label="이전 날">&#8592;</a>
+      <label class="date-pick-wrap" aria-label="날짜 선택">
+        <span class="s-nav__label">2026년 11월 29일</span>
+        <input type="date" value="2026-11-29" onchange="goToDate(this.value)" aria-label="날짜 선택">
+      </label>
+      <span class="s-nav__arrow s-nav__arrow--off" aria-hidden="true">&#8594;</span>
+      <label class="date-pick-wrap" aria-label="달력으로 날짜 선택">
+        <span class="date-pick-badge">&#128197; 날짜 선택</span>
+        <input type="date" value="2026-11-29" onchange="goToDate(this.value)" aria-label="달력 날짜 선택">
+      </label>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="hero-tile" aria-label="키워드">
+    <div class="hero-tile__inner">
+      <p class="hero-tile__eyebrow">키워드</p>
+      <h1 class="hero-tile__headline">대학</h1>
+      <p class="hero-tile__tagline" id="hero-count">40건의 기사</p>
+      <p class="hero-tile__sub">2026년 11월 29일 기준</p>
+    </div>
+  </section>
+
+  <section class="content-tile">
+    <div class="content-tile__inner">
+      <div class="section-header">
+        <div>
+          <h2 class="section-header__title">2026년 11월 29일</h2>
+          <p class="section-header__subtitle" id="sub-count">40건</p>
+        </div>
+        <div class="date-chips" role="navigation" aria-label="최근 수집일">
+          <a href="./2026-11-29.html" class="date-chip date-chip--active">2026-11-29</a><a href="./2026-11-28.html" class="date-chip">2026-11-28</a><a href="./2026-11-27.html" class="date-chip">2026-11-27</a><a href="./2026-11-26.html" class="date-chip">2026-11-26</a><a href="./2026-11-25.html" class="date-chip">2026-11-25</a><a href="./2026-11-24.html" class="date-chip">2026-11-24</a><a href="./2026-11-23.html" class="date-chip">2026-11-23</a><a href="./2026-11-22.html" class="date-chip">2026-11-22</a>
+        </div>
+      </div>
+      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">40</span></button><button type="button" class="filter-chip" data-src="BBS불교방송" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">BBS불교방송</button><button type="button" class="filter-chip" data-src="Chosunbiz" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">Chosunbiz</button><button type="button" class="filter-chip" data-src="ER 이코노믹리뷰" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">ER 이코노믹리뷰</button><button type="button" class="filter-chip" data-src="IT조선" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">IT조선</button><button type="button" class="filter-chip" data-src="PRESS9" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">PRESS9</button><button type="button" class="filter-chip" data-src="www.ebn.co.kr" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">www.ebn.co.kr</button><button type="button" class="filter-chip" data-src="경기매일" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경기매일</button><button type="button" class="filter-chip" data-src="경남신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경남신문</button><button type="button" class="filter-chip" data-src="국민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">국민일보</button><button type="button" class="filter-chip" data-src="뉴스1" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스1</button><button type="button" class="filter-chip" data-src="뉴스후플러스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스후플러스</button><button type="button" class="filter-chip" data-src="뉴시스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴시스</button><button type="button" class="filter-chip" data-src="대한경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">대한경제</button><button type="button" class="filter-chip" data-src="데일리안" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">데일리안</button><button type="button" class="filter-chip" data-src="머니투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">머니투데이</button><button type="button" class="filter-chip" data-src="미디어디펜스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">미디어디펜스</button><button type="button" class="filter-chip" data-src="부산일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">부산일보</button><button type="button" class="filter-chip" data-src="브릿지경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">브릿지경제</button><button type="button" class="filter-chip" data-src="비즈니스플러스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">비즈니스플러스</button><button type="button" class="filter-chip" data-src="빅데이터뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">빅데이터뉴스</button><button type="button" class="filter-chip" data-src="서울뉴스통신" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">서울뉴스통신</button><button type="button" class="filter-chip" data-src="아시아투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">아시아투데이</button><button type="button" class="filter-chip" data-src="아이뉴스24" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">아이뉴스24</button><button type="button" class="filter-chip" data-src="아이티비즈" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">아이티비즈</button><button type="button" class="filter-chip" data-src="연합뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스</button><button type="button" class="filter-chip" data-src="연합뉴스(사회)" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스(사회)</button><button type="button" class="filter-chip" data-src="월요신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">월요신문</button><button type="button" class="filter-chip" data-src="이로운넷" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">이로운넷</button><button type="button" class="filter-chip" data-src="이투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">이투데이</button><button type="button" class="filter-chip" data-src="전국매일신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전국매일신문</button><button type="button" class="filter-chip" data-src="전자신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전자신문</button><button type="button" class="filter-chip" data-src="중도일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">중도일보</button><button type="button" class="filter-chip" data-src="충남일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">충남일보</button><button type="button" class="filter-chip" data-src="충청일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">충청일보</button><button type="button" class="filter-chip" data-src="핀포인트뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">핀포인트뉴스</button><button type="button" class="filter-chip" data-src="한국강사신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국강사신문</button><button type="button" class="filter-chip" data-src="한국공공정책신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국공공정책신문</button></div>
+      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="연합뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUXV1akRaajBqSnBCN1ZVR1FBcFZ4UXkyMDdUaDZoamE3Njk2Q1htVTJ0UlZfd1NHVFVvNEdUaWR5aXQyQ3FiSHo5eXVyNHJ2SkhGX0FvSlZiZjDSAWBBVV95cUxOTmpoamhnR0cwb1dMT01ha1J3NFdSNm9ET0lpWEtoaVR5aDR4NEMzdVNqRVE0Si1ROTNJd2p4d3ktVXlQYUhuUlh5QjVvTWk3TF8yTTRiRWd0QldBRTFxZ1k?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 브랜드 체험공간 마련 - 연합뉴스</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 브랜드 체험공간 마련  연합뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUXV1akRaajBqSnBCN1ZVR1FBcFZ4UXkyMDdUaDZoamE3Njk2Q1htVTJ0UlZfd1NHVFVvNEdUaWR5aXQyQ3FiSHo5eXVyNHJ2SkhGX0FvSlZiZjDSAWBBVV95cUxOTmpoamhnR0cwb1dMT01ha1J3NFdSNm9ET0lpWEtoaVR5aDR4NEMzdVNqRVE0Si1ROTNJd2p4d3ktVXlQYUhuUlh5QjVvTWk3TF8yTTRiRWd0QldBRTFxZ1k?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 브랜드 체험공간 마련 - 연합뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="머니투데이">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1lMnVvVzJLSU8wQzFlVG13THZYQWVodHJOd2dWRi1tdzB6RnZqNmRUZ0gzZk53QUE4dWtZN0x2QVF4ekYwZV9RTTBkUDhuZkpXMFpNQlRFaEZSYy1FV2dueTZFZnR2UEhEdkE4Y9IBckFVX3lxTE1uOEcwOEt2UDYzN2JnM2NxaldIUHQ4eUQzdzd3b0dFak81OTl2YXZXTDExMllFX3AwalpoX0hJM3hKdFpQZVZXRm1GeV82c2todThBWFU0OW9sZFI1SzVtd0taaVR3YktFRmNoekxBQ1RRQQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 가전 체험공간…글로벌 Z세대 잡는다 - 머니투데이 - 머니투데이</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 가전 체험공간…글로벌 Z세대 잡는다 - 머니투데이  머니투데이</p>
+      <div class="article-card__meta">
+        <span class="badge-source">머니투데이</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1lMnVvVzJLSU8wQzFlVG13THZYQWVodHJOd2dWRi1tdzB6RnZqNmRUZ0gzZk53QUE4dWtZN0x2QVF4ekYwZV9RTTBkUDhuZkpXMFpNQlRFaEZSYy1FV2dueTZFZnR2UEhEdkE4Y9IBckFVX3lxTE1uOEcwOEt2UDYzN2JnM2NxaldIUHQ4eUQzdzd3b0dFak81OTl2YXZXTDExMllFX3AwalpoX0hJM3hKdFpQZVZXRm1GeV82c2todThBWFU0OW9sZFI1SzVtd0taaVR3YktFRmNoekxBQ1RRQQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 가전 체험공간…글로벌 Z세대 잡는다 - 머니투데이 - 머니투데이 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="전자신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HOHUxdlRHNEJhMUpYSllzQ0d4aDNXeVRnUUNadzN5eWR6OVQySm9WS0V4cEFMbkkzc3I3NU15RDRpYUZXTlIwbmVNNnpRdw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">국립목포대 글로컬대학추진단-삼해개발, 해상풍력 전문인력 양성·산학협력 MOU - 전자신문</a>
+      <p class="article-card__desc">국립목포대 글로컬대학추진단-삼해개발, 해상풍력 전문인력 양성·산학협력 MOU  전자신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">전자신문</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HOHUxdlRHNEJhMUpYSllzQ0d4aDNXeVRnUUNadzN5eWR6OVQySm9WS0V4cEFMbkkzc3I3NU15RDRpYUZXTlIwbmVNNnpRdw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="국립목포대 글로컬대학추진단-삼해개발, 해상풍력 전문인력 양성·산학협력 MOU - 전자신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="국민일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sZjlYMUlBTV80RGVyaU9FVnE3ajVJZHphZXBTSlJRWEZwZ21wdTV3cWIzZExESF9TV2libHYzR1ZTWk1HR293NS1iajkzNEozTDdSbnJnNXA?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">부·울·경 16개 대학, 교육혁신·학생지원 성과 공유 - 국민일보</a>
+      <p class="article-card__desc">부·울·경 16개 대학, 교육혁신·학생지원 성과 공유  국민일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">국민일보</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sZjlYMUlBTV80RGVyaU9FVnE3ajVJZHphZXBTSlJRWEZwZ21wdTV3cWIzZExESF9TV2libHYzR1ZTWk1HR293NS1iajkzNEozTDdSbnJnNXA?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="부·울·경 16개 대학, 교육혁신·학생지원 성과 공유 - 국민일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="대한경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1BZ0dIdVJobzhjYzEtbnFuTV82Zk5zYVVFdWplT1Nza29mbmxUOElFS3BNM3dRVGVUYUh3U0hJS1lrOGliNHEwYzVSbmgxeDBiTGxrS3F5dEV1NlA4VVBNOWI2T0lLaHV2MzltMTZkajU4SzNK?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 해외 첫 개관 - 대한경제</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 해외 첫 개관  대한경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">대한경제</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1BZ0dIdVJobzhjYzEtbnFuTV82Zk5zYVVFdWplT1Nza29mbmxUOElFS3BNM3dRVGVUYUh3U0hJS1lrOGliNHEwYzVSbmgxeDBiTGxrS3F5dEV1NlA4VVBNOWI2T0lLaHV2MzltMTZkajU4SzNK?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 해외 첫 개관 - 대한경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="이로운넷">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE00LV9ORTFxZjhsUmJibDdYWV9YNWYwLVhTVGRKNFZnaHVBWEpBdFN4c3E2a0kzOWVqZk1yYzRDNEstenRGTVc1SmpobXVLN3N5ZWRLMXlZUFJLRFNudVB3M2ZuR0Zqdw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[기고] 대학의 미래는 사람에게 달려 있다…김정문 교수에게 거는 기대 - 이로운넷</a>
+      <p class="article-card__desc">[기고] 대학의 미래는 사람에게 달려 있다…김정문 교수에게 거는 기대  이로운넷</p>
+      <div class="article-card__meta">
+        <span class="badge-source">이로운넷</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE00LV9ORTFxZjhsUmJibDdYWV9YNWYwLVhTVGRKNFZnaHVBWEpBdFN4c3E2a0kzOWVqZk1yYzRDNEstenRGTVc1SmpobXVLN3N5ZWRLMXlZUFJLRFNudVB3M2ZuR0Zqdw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[기고] 대학의 미래는 사람에게 달려 있다…김정문 교수에게 거는 기대 - 이로운넷 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="아이뉴스24">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lTTRHUG9TMDd6dlFNcE9ZdDB2NUNGYnNNSkxDdEJnbXkxU2Y5ZjlSZzA2bDRPNXFBTThWSlhxYjRfbTR0OFpEYmdCSQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 첫 해외 '어나더 캠퍼스' 조성 - 아이뉴스24</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 첫 해외 '어나더 캠퍼스' 조성  아이뉴스24</p>
+      <div class="article-card__meta">
+        <span class="badge-source">아이뉴스24</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lTTRHUG9TMDd6dlFNcE9ZdDB2NUNGYnNNSkxDdEJnbXkxU2Y5ZjlSZzA2bDRPNXFBTThWSlhxYjRfbTR0OFpEYmdCSQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 첫 해외 '어나더 캠퍼스' 조성 - 아이뉴스24 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="BBS불교방송">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFAxc1hzYkV6ZFhSZlhSdnprM0k3a2dhQVg5SDhTQzBEa1RNZ0wtRnp4NGlCYXlTMW9zT0txX0UxV0lydjA4WkdvaVJiZHFZUDF4R2hzMG9rU1c1Ni1pMXRHZW1kdXdGcnlOYzRj?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 첫 해외 개소 - BBS불교방송</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 첫 해외 개소  BBS불교방송</p>
+      <div class="article-card__meta">
+        <span class="badge-source">BBS불교방송</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFAxc1hzYkV6ZFhSZlhSdnprM0k3a2dhQVg5SDhTQzBEa1RNZ0wtRnp4NGlCYXlTMW9zT0txX0UxV0lydjA4WkdvaVJiZHFZUDF4R2hzMG9rU1c1Ni1pMXRHZW1kdXdGcnlOYzRj?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 브랜드 체험공간 ‘어나더 캠퍼스’ 첫 해외 개소 - BBS불교방송 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE83dXJEQ3o3S0NWYVZBOGNvVm9lQlpEOEh3SDJ1cTNKU3dEZjRjX3I3STMzQXNWT3hmT2tkc1pqVlVlb2laYUN3RUU5bkxSWFNFaXFqU3FoTlFLVzDSAWBBVV95cUxNZGs0WmNGaWkzYkpUb3dVUWZoZTd6M3JVa2t5Y2JkSTNYOERfeVlRcEZ4VWhMRXRxdEJPSGZXSS1IY2dneVAtRXlRNXNueXVlTEFtRW9LTTM3SW11WG5TSFU?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">강원·제주대학병원, 내달 1일부터 '준보훈병원' 진료 개시 - 연합뉴스</a>
+      <p class="article-card__desc">강원·제주대학병원, 내달 1일부터 '준보훈병원' 진료 개시  연합뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE83dXJEQ3o3S0NWYVZBOGNvVm9lQlpEOEh3SDJ1cTNKU3dEZjRjX3I3STMzQXNWT3hmT2tkc1pqVlVlb2laYUN3RUU5bkxSWFNFaXFqU3FoTlFLVzDSAWBBVV95cUxNZGs0WmNGaWkzYkpUb3dVUWZoZTd6M3JVa2t5Y2JkSTNYOERfeVlRcEZ4VWhMRXRxdEJPSGZXSS1IY2dneVAtRXlRNXNueXVlTEFtRW9LTTM3SW11WG5TSFU?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="강원·제주대학병원, 내달 1일부터 '준보훈병원' 진료 개시 - 연합뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="Chosunbiz">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHg3Z2Y0RVJYVmU4T0RNeS0xNkN4MTBrQ2ZPN19wYU1tUmxGNGdGeWtvT3RMc2haS2Q0Wnp3ZGdRc3RmZExhbER1X1NielhtcDM4ZUxVRUhFTElmYjhtMWppTWJnYnJCLUt0S3hMMHRnYmtVdjB5bFd6VXpYQTJ6RU530gGWAUFVX3lxTFBVVzJyblFIa0ZBY2tvdDdMT1g3ZGlERWZjd3NnNkhVRThhQ1hCUVpZLUFucGdodFB4NEpRUlhRVkNaWXZlN1pNQmFOWXlCNGV6U3VMcmhTTVNzNnp6V1NUVmpGVm1yck05QVF5VmtHR09HR1NKQ2k1c3dMU0xGWVF4Z1VsN18xUjB3SHRtZTZlYVNnUmdfdw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 가전 체험공간… 해외 첫 확대 - Chosunbiz</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 가전 체험공간… 해외 첫 확대  Chosunbiz</p>
+      <div class="article-card__meta">
+        <span class="badge-source">Chosunbiz</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHg3Z2Y0RVJYVmU4T0RNeS0xNkN4MTBrQ2ZPN19wYU1tUmxGNGdGeWtvT3RMc2haS2Q0Wnp3ZGdRc3RmZExhbER1X1NielhtcDM4ZUxVRUhFTElmYjhtMWppTWJnYnJCLUt0S3hMMHRnYmtVdjB5bFd6VXpYQTJ6RU530gGWAUFVX3lxTFBVVzJyblFIa0ZBY2tvdDdMT1g3ZGlERWZjd3NnNkhVRThhQ1hCUVpZLUFucGdodFB4NEpRUlhRVkNaWXZlN1pNQmFOWXlCNGV6U3VMcmhTTVNzNnp6V1NUVmpGVm1yck05QVF5VmtHR09HR1NKQ2k1c3dMU0xGWVF4Z1VsN18xUjB3SHRtZTZlYVNnUmdfdw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 가전 체험공간… 해외 첫 확대 - Chosunbiz 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경남신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZHZfZGdEaE1CMjNGMWUyQU51ZmhacnBnWmc0WjFnMEd0TzkzSF9Ub0FLRlNHMVFLZlVUaVR0V2VyMk9IMXp0LU1BSFJpRFB0LXpWV2g1SlFBQQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">영산대 검도부, 추계전국대학검도연맹전 준우승 - 경남신문</a>
+      <p class="article-card__desc">영산대 검도부, 추계전국대학검도연맹전 준우승  경남신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경남신문</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZHZfZGdEaE1CMjNGMWUyQU51ZmhacnBnWmc0WjFnMEd0TzkzSF9Ub0FLRlNHMVFLZlVUaVR0V2VyMk9IMXp0LU1BSFJpRFB0LXpWV2g1SlFBQQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="영산대 검도부, 추계전국대학검도연맹전 준우승 - 경남신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="www.ebn.co.kr">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xNV9SMGRyb3lKVjB5aGpwOVRtdGtseFkxaUJUTlA0TU1WcmpQcWlUM1BNSTRkbnRBd0xqc2lTOU1jYnN0U2J2ZXNIZFVka05pOTRRVGFRc0pFU3gybjNxQzlmaFZ3N3Vn?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 ‘어나더 캠퍼스’…미래 세대 접점 넓혀 - www.ebn.co.kr</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 ‘어나더 캠퍼스’…미래 세대 접점 넓혀  www.ebn.co.kr</p>
+      <div class="article-card__meta">
+        <span class="badge-source">www.ebn.co.kr</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xNV9SMGRyb3lKVjB5aGpwOVRtdGtseFkxaUJUTlA0TU1WcmpQcWlUM1BNSTRkbnRBd0xqc2lTOU1jYnN0U2J2ZXNIZFVka05pOTRRVGFRc0pFU3gybjNxQzlmaFZ3N3Vn?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 ‘어나더 캠퍼스’…미래 세대 접점 넓혀 - www.ebn.co.kr 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="아시아투데이">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc01qQVJZSkRzWmJlbTNpb185My1jLV83aUNueWVUbXBzc3k2VmxUREVHUlQ5Z2pWTlNFbm9MX3hMSDQ1SEY4cUNObW9iMk1OSTFOc2gyVVlkc2VYS1FHangxUUFKTHNtcG5fdThR?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">경찰대학 청람장학회, 대전 고교생 8명에 장학금 전달 - 아시아투데이</a>
+      <p class="article-card__desc">경찰대학 청람장학회, 대전 고교생 8명에 장학금 전달  아시아투데이</p>
+      <div class="article-card__meta">
+        <span class="badge-source">아시아투데이</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5Nc01qQVJZSkRzWmJlbTNpb185My1jLV83aUNueWVUbXBzc3k2VmxUREVHUlQ5Z2pWTlNFbm9MX3hMSDQ1SEY4cUNObW9iMk1OSTFOc2gyVVlkc2VYS1FHangxUUFKTHNtcG5fdThR?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="경찰대학 청람장학회, 대전 고교생 8명에 장학금 전달 - 아시아투데이 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="브릿지경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NbzczaUdGTHVRMWRYaG5uUmdUdS1wU29qUG5TM05QcnBJRjktZDdPc0M5Y1FUZ0tYYi1jWGk5UVpnRXNaMXNXV1BzOGs2X0xpWWFNMENKWVZNUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 첫 해외 브랜드 체험공간 조성 - 브릿지경제</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 첫 해외 브랜드 체험공간 조성  브릿지경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">브릿지경제</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NbzczaUdGTHVRMWRYaG5uUmdUdS1wU29qUG5TM05QcnBJRjktZDdPc0M5Y1FUZ0tYYi1jWGk5UVpnRXNaMXNXV1BzOGs2X0xpWWFNMENKWVZNUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 첫 해외 브랜드 체험공간 조성 - 브릿지경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="부산일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE43bjMzeGM4WEZxazZQYmpXdV9NMzVWMERVVnROOGdEeXVrbVZWc1B3Y1VRbm02WEUxVnd5bUpxZEM5SEFLQkVnZkxDU2pabW1SS19Jd0NidVlnN2ZLS1ZiaTgxaUlsaUtydzQ0WUhqVjk4V21q?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학 내 브랜드 체험공간 열어 - 부산일보</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학 내 브랜드 체험공간 열어  부산일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">부산일보</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE43bjMzeGM4WEZxazZQYmpXdV9NMzVWMERVVnROOGdEeXVrbVZWc1B3Y1VRbm02WEUxVnd5bUpxZEM5SEFLQkVnZkxDU2pabW1SS19Jd0NidVlnN2ZLS1ZiaTgxaUlsaUtydzQ0WUhqVjk4V21q?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학 내 브랜드 체험공간 열어 - 부산일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="이투데이">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GaFVXdnE5X3FvZHZUNmFZVmFKSjFyck1FV3pJX092TTI4YnNjTWRmeU0xV096MFNkTk5kaVR1Tk9FSWZGZVVqekxTS1BpX3JEYW5LXw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 ‘어나더 캠퍼스’ 첫 해외 개관 - 이투데이</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 ‘어나더 캠퍼스’ 첫 해외 개관  이투데이</p>
+      <div class="article-card__meta">
+        <span class="badge-source">이투데이</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GaFVXdnE5X3FvZHZUNmFZVmFKSjFyck1FV3pJX092TTI4YnNjTWRmeU0xV096MFNkTk5kaVR1Tk9FSWZGZVVqekxTS1BpX3JEYW5LXw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 ‘어나더 캠퍼스’ 첫 해외 개관 - 이투데이 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="미디어디펜스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1wSkZGbUtlX3BmOGUwRTllT1lKbVdBZ2h1R2JQN1dhM2U2NW96VW5OQ0xlb0NBUGRGS3ZLVGkzaXAxWEd6Qm5kWEFoT0JEM1BfY3ZYOVpqbU4xdHNLTXBURVdlWEVid0loTmxV?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">구미시, 제6기 경북도민행복대학 명예학위수여식…52명 명예학사 배출 - 미디어디펜스</a>
+      <p class="article-card__desc">구미시, 제6기 경북도민행복대학 명예학위수여식…52명 명예학사 배출  미디어디펜스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">미디어디펜스</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1wSkZGbUtlX3BmOGUwRTllT1lKbVdBZ2h1R2JQN1dhM2U2NW96VW5OQ0xlb0NBUGRGS3ZLVGkzaXAxWEd6Qm5kWEFoT0JEM1BfY3ZYOVpqbU4xdHNLTXBURVdlWEVid0loTmxV?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="구미시, 제6기 경북도민행복대학 명예학위수여식…52명 명예학사 배출 - 미디어디펜스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="PRESS9">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnZm5GNDVfdnlBaW9veFlGTWpSekRwSU9rcnc1TFNTWTQwV2tadlpabnBhS0c1SEp2UnFtTUl6MlQ3R3BNb0IzQVEtb2VZYUItY0lTRnE2XzNOZ3F0ZzZNVVgwOE4?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 첫 '어나더 캠퍼스'…해외 체험공간 확대 - PRESS9</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 첫 '어나더 캠퍼스'…해외 체험공간 확대  PRESS9</p>
+      <div class="article-card__meta">
+        <span class="badge-source">PRESS9</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnZm5GNDVfdnlBaW9veFlGTWpSekRwSU9rcnc1TFNTWTQwV2tadlpabnBhS0c1SEp2UnFtTUl6MlQ3R3BNb0IzQVEtb2VZYUItY0lTRnE2XzNOZ3F0ZzZNVVgwOE4?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 첫 '어나더 캠퍼스'…해외 체험공간 확대 - PRESS9 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="서울뉴스통신">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE42MU96X1JJUU9WV01iLTQ4VU1PVEhKUFVvX0dwY1FZM0U3anlMVXhYRXVqbE5mZkFralkySlRYc0ZNZWlSZHdSeTV6NVdiTjZtX2N0NlNGdHc4RWhGaVEwM3J5MUlPa3ZuV2s4?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[사진] 中 난징, 둥난대학 교정서 펼쳐진 '벽오동 문화축제' - 서울뉴스통신</a>
+      <p class="article-card__desc">[사진] 中 난징, 둥난대학 교정서 펼쳐진 '벽오동 문화축제'  서울뉴스통신</p>
+      <div class="article-card__meta">
+        <span class="badge-source">서울뉴스통신</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE42MU96X1JJUU9WV01iLTQ4VU1PVEhKUFVvX0dwY1FZM0U3anlMVXhYRXVqbE5mZkFralkySlRYc0ZNZWlSZHdSeTV6NVdiTjZtX2N0NlNGdHc4RWhGaVEwM3J5MUlPa3ZuV2s4?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[사진] 中 난징, 둥난대학 교정서 펼쳐진 '벽오동 문화축제' - 서울뉴스통신 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="비즈니스플러스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9NV1Z4MnZHVTBCclRfak1kS2lGZ05WWVEtVXA4dDRzcFVoZHpRVTJSZXBHVzJQMmtPa1otbU9QVWV4NTJwdl9hVVBHd3c0MWJ1clNSU0c2QjBSVlFja1J1UVlEQ3F4dW9rWnhKVzlBUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 브랜드 체험공간 조성…미래 세대 접점 확대 - 비즈니스플러스</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 브랜드 체험공간 조성…미래 세대 접점 확대  비즈니스플러스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">비즈니스플러스</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9NV1Z4MnZHVTBCclRfak1kS2lGZ05WWVEtVXA4dDRzcFVoZHpRVTJSZXBHVzJQMmtPa1otbU9QVWV4NTJwdl9hVVBHd3c0MWJ1clNSU0c2QjBSVlFja1J1UVlEQ3F4dW9rWnhKVzlBUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 브랜드 체험공간 조성…미래 세대 접점 확대 - 비즈니스플러스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스1">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUHFmWGhvMHpMZ2FfbGpWYmdZVWVjUi1jR1loUUtnQzZyOElnMDZyQjlPMHpUTzJqcEJ4dEh3bEhLZ2NMazdZR2RpeGgteUtEMWIwVDJOZzdVTkZURkNhSDZ0a2g?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 브랜드 체험공간 마련…미래 세대 접점 확대 - 뉴스1</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 브랜드 체험공간 마련…미래 세대 접점 확대  뉴스1</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스1</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUHFmWGhvMHpMZ2FfbGpWYmdZVWVjUi1jR1loUUtnQzZyOElnMDZyQjlPMHpUTzJqcEJ4dEh3bEhLZ2NMazdZR2RpeGgteUtEMWIwVDJOZzdVTkZURkNhSDZ0a2g?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 브랜드 체험공간 마련…미래 세대 접점 확대 - 뉴스1 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="전국매일신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5HV1I5TU9VdDlMMGxmd2s2MGVFMGFiSFl3UzZjcExVOWVsRTdIdHVERl83YnFualIwN1l1TTMyZldoalRydXpLNzZEc21XR1YtTVNtcHdqMWNCLWxva1g1Ti04NFNBYndhTjJ1UmFR?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">강원대, 글로컬대학사업 성과 공유…통합대학 혁신방안 논의 - 전국매일신문</a>
+      <p class="article-card__desc">강원대, 글로컬대학사업 성과 공유…통합대학 혁신방안 논의  전국매일신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">전국매일신문</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5HV1I5TU9VdDlMMGxmd2s2MGVFMGFiSFl3UzZjcExVOWVsRTdIdHVERl83YnFualIwN1l1TTMyZldoalRydXpLNzZEc21XR1YtTVNtcHdqMWNCLWxva1g1Ti04NFNBYndhTjJ1UmFR?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="강원대, 글로컬대학사업 성과 공유…통합대학 혁신방안 논의 - 전국매일신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="월요신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE13SVpTeVlMYWFPd0ZZMk5ucjFmY2hmZS1Za1FmQzJSM01JaHNzNE4xSlB4OG55M3ZVckdNeHR6aUxLZU1lc2RES3NJYzVnOHljNWZBNVB1MkhFSUdNb1VMbU40UkJnWDU1TEE?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…미래 세대와 접점 강화 - 월요신문</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…미래 세대와 접점 강화  월요신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">월요신문</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE13SVpTeVlMYWFPd0ZZMk5ucjFmY2hmZS1Za1FmQzJSM01JaHNzNE4xSlB4OG55M3ZVckdNeHR6aUxLZU1lc2RES3NJYzVnOHljNWZBNVB1MkhFSUdNb1VMbU40UkJnWDU1TEE?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…미래 세대와 접점 강화 - 월요신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="아이티비즈">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFcEhBZG05SE9yVHN4SjlMYlRKYU8xT09jMHJuQlEwaGpJVmNEX3hVTzNmSWl4aWdJdy1GM1BfSzZXcGhVOFFzMnZXMndZSHJHdElqaVNFOTE0Z0ZKWWx1QTJ1eGlKVzA?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 브랜드 체험공간 ‘어나더 캠퍼스’ 해외 간다…멕시코 대학에 첫 개관 - 아이티비즈</a>
+      <p class="article-card__desc">LG전자, 브랜드 체험공간 ‘어나더 캠퍼스’ 해외 간다…멕시코 대학에 첫 개관  아이티비즈</p>
+      <div class="article-card__meta">
+        <span class="badge-source">아이티비즈</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFcEhBZG05SE9yVHN4SjlMYlRKYU8xT09jMHJuQlEwaGpJVmNEX3hVTzNmSWl4aWdJdy1GM1BfSzZXcGhVOFFzMnZXMndZSHJHdElqaVNFOTE0Z0ZKWWx1QTJ1eGlKVzA?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 브랜드 체험공간 ‘어나더 캠퍼스’ 해외 간다…멕시코 대학에 첫 개관 - 아이티비즈 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="충남일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUDYtdU9Yb25hLUxCYUotc2tEUEFqX0puUk4wYnBheGlvX3NqdDdZSFc1RWRDTmJ4a3o5bE5VSWRra0JMZl9fOWV1R29Ua01ZeVdjQ2g2NGNVSi13cmJtQXlOUEFjaF9BS1k3ZWdYeHZRM0U?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">동구정다운어르신복지관, 노인대학 배움의 결실 공유 - 충남일보</a>
+      <p class="article-card__desc">동구정다운어르신복지관, 노인대학 배움의 결실 공유  충남일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">충남일보</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUDYtdU9Yb25hLUxCYUotc2tEUEFqX0puUk4wYnBheGlvX3NqdDdZSFc1RWRDTmJ4a3o5bE5VSWRra0JMZl9fOWV1R29Ua01ZeVdjQ2g2NGNVSi13cmJtQXlOUEFjaF9BS1k3ZWdYeHZRM0U?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="동구정다운어르신복지관, 노인대학 배움의 결실 공유 - 충남일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴시스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xaDNnTTJZN1E1V1RzRWFQQWpsRXBrUG1Rdm1VM0RBZGlJWUtORUlXNkFkaE9PY3dad3NKTjcxVWhmWGRMNU5rX0xHR1lUb2hRd0dxTzhVc1hhVHBfbDdseNIBeEFVX3lxTE56NFphbkNDRHQ5V0syVm5iT2JKZWRILWFNbU1nTXN0d2xtNXNwczdadVYwS0tKbmhjYkg2dW0zZjdFZVVuN2o1M3hqaEF5SVppLWliMVEyeUhjcUprcE5rZGhxck4tUklabmZsOGQxd0Z5Tm9EUWJHVg?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…미래 세대와 접점 확대 - 뉴시스</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…미래 세대와 접점 확대  뉴시스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴시스</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xaDNnTTJZN1E1V1RzRWFQQWpsRXBrUG1Rdm1VM0RBZGlJWUtORUlXNkFkaE9PY3dad3NKTjcxVWhmWGRMNU5rX0xHR1lUb2hRd0dxTzhVc1hhVHBfbDdseNIBeEFVX3lxTE56NFphbkNDRHQ5V0syVm5iT2JKZWRILWFNbU1nTXN0d2xtNXNwczdadVYwS0tKbmhjYkg2dW0zZjdFZVVuN2o1M3hqaEF5SVppLWliMVEyeUhjcUprcE5rZGhxck4tUklabmZsOGQxd0Z5Tm9EUWJHVg?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 '어나더 캠퍼스' 개관…미래 세대와 접점 확대 - 뉴시스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="빅데이터뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1LR0Z2V1AyMnB6REVvb2NJckFvai15R0ZhaVZoUkN4SEU0Z1cxbDEzX09qdFItQlFIS21xcXBUWHBYRmtfU2FYN3YxcWRJVGwxRXlzY2Z3c1JhNkE0QVJITVFwaDFUX2lZWmUxZ05KMWFBYUJFQlJVa1N3Mm4?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학' 관심도 상승 - 빅데이터뉴스</a>
+      <p class="article-card__desc">LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학' 관심도 상승  빅데이터뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">빅데이터뉴스</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE1LR0Z2V1AyMnB6REVvb2NJckFvai15R0ZhaVZoUkN4SEU0Z1cxbDEzX09qdFItQlFIS21xcXBUWHBYRmtfU2FYN3YxcWRJVGwxRXlzY2Z3c1JhNkE0QVJITVFwaDFUX2lZWmUxZ05KMWFBYUJFQlJVa1N3Mm4?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 몬테레이 공대에 ‘어나더 캠퍼스’ 개설…3분기 '대학' 관심도 상승 - 빅데이터뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="중도일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbXNWYXRZODZ1M05SWHU0VWlwbU1vYVdwajJzalVNOEI4ZnI0SkZJODdlaDkzVFNyUjFIM3dPQXhZY2xBZ09CVnBrU2pfMFdhSDBrTGd0Y1JWUmhCMHNrYnU4bkwwSGxqeDRXMQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">부산 대학·대학원생 76.4% 온라인 혐오·차별 접해 - 중도일보</a>
+      <p class="article-card__desc">부산 대학·대학원생 76.4% 온라인 혐오·차별 접해  중도일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">중도일보</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbXNWYXRZODZ1M05SWHU0VWlwbU1vYVdwajJzalVNOEI4ZnI0SkZJODdlaDkzVFNyUjFIM3dPQXhZY2xBZ09CVnBrU2pfMFdhSDBrTGd0Y1JWUmhCMHNrYnU4bkwwSGxqeDRXMQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="부산 대학·대학원생 76.4% 온라인 혐오·차별 접해 - 중도일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="IT조선">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE91Y2lLVW9ScG1VMlF5ampqVHNQTXJZRjFvcEl6c3ZzdFNiZHdFRzZrVHhrdWp1Z0RrYzZjUlg5OVppWG14elU5aG50akNuVG1yWTZkR1V3ZTF4MjE3MWdVQlRWbVFhTW5tYllKTk9lME7SAXRBVV95cUxNMHoydWkxZG5mMWZ6U1pGS3VITUVXZXJYUDR2SmpBRDE4R2RpQjRyTEt2OGhZdE5OQTNPUWNJeDVrTE85Wl80bXR5SFpmaHJTUllsbTFlZkZpTVV6clpZYVA3Z3ZxM0xwdTExLWVXdWhzcmIxbw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 가전 체험공간…해외 첫 '어나더 캠퍼스' - IT조선</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 가전 체험공간…해외 첫 '어나더 캠퍼스'  IT조선</p>
+      <div class="article-card__meta">
+        <span class="badge-source">IT조선</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE91Y2lLVW9ScG1VMlF5ampqVHNQTXJZRjFvcEl6c3ZzdFNiZHdFRzZrVHhrdWp1Z0RrYzZjUlg5OVppWG14elU5aG50akNuVG1yWTZkR1V3ZTF4MjE3MWdVQlRWbVFhTW5tYllKTk9lME7SAXRBVV95cUxNMHoydWkxZG5mMWZ6U1pGS3VITUVXZXJYUDR2SmpBRDE4R2RpQjRyTEt2OGhZdE5OQTNPUWNJeDVrTE85Wl80bXR5SFpmaHJTUllsbTFlZkZpTVV6clpZYVA3Z3ZxM0xwdTExLWVXdWhzcmIxbw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 가전 체험공간…해외 첫 '어나더 캠퍼스' - IT조선 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스후플러스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBaempfcGU0dFFuMkEzLWRtM1NNdlN5bi1SZEg0SU9iZFd4UTQ1Q0JWYVU2WUdNeW8zV2h3cWptSmVTcWloTjhZRjFGTXNLSExLUWk5eUVVd3k5MTJ4dlM2YW9KSnFLTVhZNDFkT1VR?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학서 '어나더 캠퍼스' 해외 첫 개관 - 뉴스후플러스</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학서 '어나더 캠퍼스' 해외 첫 개관  뉴스후플러스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스후플러스</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBaempfcGU0dFFuMkEzLWRtM1NNdlN5bi1SZEg0SU9iZFd4UTQ1Q0JWYVU2WUdNeW8zV2h3cWptSmVTcWloTjhZRjFGTXNLSExLUWk5eUVVd3k5MTJ4dlM2YW9KSnFLTVhZNDFkT1VR?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학서 '어나더 캠퍼스' 해외 첫 개관 - 뉴스후플러스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경기매일">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DVzQxRzdMZ1NWQ2htckxpNVdZTFljTXRaNl9zZ1FuWDIwNU5CWXI1TnBuSzRYbGNaTXhVY1VHYnRLTzc3am1hZmVuWnM1SGFURzk4MXhhM0ZHaHBoa1lTWVhQSmNGN3M?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">신안산대학교, 2027학년도 수시 2차 경쟁률 수도권 남부 전문대학 1위 - 경기매일</a>
+      <p class="article-card__desc">신안산대학교, 2027학년도 수시 2차 경쟁률 수도권 남부 전문대학 1위  경기매일</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경기매일</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DVzQxRzdMZ1NWQ2htckxpNVdZTFljTXRaNl9zZ1FuWDIwNU5CWXI1TnBuSzRYbGNaTXhVY1VHYnRLTzc3am1hZmVuWnM1SGFURzk4MXhhM0ZHaHBoa1lTWVhQSmNGN3M?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="신안산대학교, 2027학년도 수시 2차 경쟁률 수도권 남부 전문대학 1위 - 경기매일 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국강사신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE80NXlBemhSam02QURuN2NCRVVEV3c3ZnBVZVdZLVphcVlqSktveFZtOWtRWmV2ZEd1TDd1dVhjVjl0LVUxaW10RVVTbnlkN29CbUtRRVVhWXRscEFORUxkSFlUM0FQVjE4YVpGWElYbGo?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">제주대학교 앵커사업단, 초광역 산학협력 세미나 개최…대학·기업 공동과제 발굴 모색 - 한국강사신문</a>
+      <p class="article-card__desc">제주대학교 앵커사업단, 초광역 산학협력 세미나 개최…대학·기업 공동과제 발굴 모색  한국강사신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국강사신문</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE80NXlBemhSam02QURuN2NCRVVEV3c3ZnBVZVdZLVphcVlqSktveFZtOWtRWmV2ZEd1TDd1dVhjVjl0LVUxaW10RVVTbnlkN29CbUtRRVVhWXRscEFORUxkSFlUM0FQVjE4YVpGWElYbGo?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="제주대학교 앵커사업단, 초광역 산학협력 세미나 개최…대학·기업 공동과제 발굴 모색 - 한국강사신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="데일리안">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxNSEJzTG5IMTBFUlhfRnU0SlJoYU12T2VnTzNfaERGc2lFaktPa0l1eEs5SlRrbmxULWcyYlBraVBlYzNFcktSY3BFaHJidXl6MUx1cmJPR2drUndKYmhCLXk1NUgzTl9rR3lMc0o0eUFuSUNkVW5qWjl4Z253WlRUVDJQRHBfcmExTzRYTkxCVjhmSnExWWt0Yzg1bVRuMU9RMTNXQ1RJN3BpR0VPem54elZ4ZjFrc0U3cE9oVEZxbjlZenVIbHdrWW9JWmdSM0ViYlBWWVJUVEpPR29SNVpoeG9aUGU2aVhBVFlBU2RpUXJHb1V4b0prQ18yUjFxbWs4ckRMR0c3RHpfcDBRbnc?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 '어나더 캠퍼스'…해외 첫 개관 - 데일리안</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 '어나더 캠퍼스'…해외 첫 개관  데일리안</p>
+      <div class="article-card__meta">
+        <span class="badge-source">데일리안</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMijgJBVV95cUxNSEJzTG5IMTBFUlhfRnU0SlJoYU12T2VnTzNfaERGc2lFaktPa0l1eEs5SlRrbmxULWcyYlBraVBlYzNFcktSY3BFaHJidXl6MUx1cmJPR2drUndKYmhCLXk1NUgzTl9rR3lMc0o0eUFuSUNkVW5qWjl4Z253WlRUVDJQRHBfcmExTzRYTkxCVjhmSnExWWt0Yzg1bVRuMU9RMTNXQ1RJN3BpR0VPem54elZ4ZjFrc0U3cE9oVEZxbjlZenVIbHdrWW9JWmdSM0ViYlBWWVJUVEpPR29SNVpoeG9aUGU2aVhBVFlBU2RpUXJHb1V4b0prQ18yUjFxbWs4ckRMR0c3RHpfcDBRbnc?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 '어나더 캠퍼스'…해외 첫 개관 - 데일리안 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="충청일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9Uc0tnMFZQdDBDOTc2dDB3NktXLWE1Z0ItVUFUSDRNUFFfdU5RXzE4VVdtaWFVbXdmQ1lxa2xhS0JnbGhDNk9SVlRIaU02SkpZWWI4WHIxRUM3cnRqVThFV09ldWJuZ0VuZEgwZ3cwVjM?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">DSC공유대학·KT 대학생 AI로 지역문제 해결 도전 - 충청일보</a>
+      <p class="article-card__desc">DSC공유대학·KT 대학생 AI로 지역문제 해결 도전  충청일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">충청일보</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9Uc0tnMFZQdDBDOTc2dDB3NktXLWE1Z0ItVUFUSDRNUFFfdU5RXzE4VVdtaWFVbXdmQ1lxa2xhS0JnbGhDNk9SVlRIaU02SkpZWWI4WHIxRUM3cnRqVThFV09ldWJuZ0VuZEgwZ3cwVjM?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="DSC공유대학·KT 대학생 AI로 지역문제 해결 도전 - 충청일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국공공정책신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1LX0hXN2ViOUZzZGt1R2lweE1NQWlNQ3I2c0JaemIxemNKQ2F0NXRoa1FpMHNrcXlOMnptTWRpUktwQ0k?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학 논술고사에 전파탐지기·열화상카메라까지…세종대, AI 부정행위 예방 나서 - 한국공공정책신문</a>
+      <p class="article-card__desc">대학 논술고사에 전파탐지기·열화상카메라까지…세종대, AI 부정행위 예방 나서  한국공공정책신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국공공정책신문</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1LX0hXN2ViOUZzZGt1R2lweE1NQWlNQ3I2c0JaemIxemNKQ2F0NXRoa1FpMHNrcXlOMnptTWRpUktwQ0k?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학 논술고사에 전파탐지기·열화상카메라까지…세종대, AI 부정행위 예방 나서 - 한국공공정책신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="ER 이코노믹리뷰">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBONXpwLUhPWFFjR3B3akZyVXRoaHZiN2hpbXJpYTAwaHMyWlpTLVJZR0xGam14eExNS3pUWjMySXZfX1ptSV9RR3NkRnZ2alc2dnNOcHl1VGxPTlZtdUZCbkdVS08xX0RHRUVoQg?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략 - ER 이코노믹리뷰</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략  ER 이코노믹리뷰</p>
+      <div class="article-card__meta">
+        <span class="badge-source">ER 이코노믹리뷰</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBONXpwLUhPWFFjR3B3akZyVXRoaHZiN2hpbXJpYTAwaHMyWlpTLVJZR0xGam14eExNS3pUWjMySXZfX1ptSV9RR3NkRnZ2alc2dnNOcHl1VGxPTlZtdUZCbkdVS08xX0RHRUVoQg?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 브랜드 체험공간…중남미 20대 공략 - ER 이코노믹리뷰 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="핀포인트뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9mQTk5ZEViMkt5MXpkT1M4Yzg1M0NxTDFuN09OOVdVQkxKcnViV1UwRXFTenZqTkxSTGFZMWF2UUZVVktVQ1cyNmdBeGtyT3JDd3VaNGJFMDVlcnZiYmxQWTJlNGpkMzUwcGxaalM4Sk91YW_SAXdBVV95cUxQdzBmZUktSU9qcm5CZm5EQ3BESnlrOUNLYmdVZU42TVpqNTdTZ04xN29RWTQ5cHJ4SFBTWWoxcmUtLXBOWXlXYTVqYU9NbmViSGZwTnlpWkFGS2dKS1lLZTZJaFI3OXdTdDR2aUg4Y3BNdzZ0Mk1TTQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 브랜드 체험공간 '어나더 캠퍼스' 개관 - 핀포인트뉴스</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 브랜드 체험공간 '어나더 캠퍼스' 개관  핀포인트뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">핀포인트뉴스</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9mQTk5ZEViMkt5MXpkT1M4Yzg1M0NxTDFuN09OOVdVQkxKcnViV1UwRXFTenZqTkxSTGFZMWF2UUZVVktVQ1cyNmdBeGtyT3JDd3VaNGJFMDVlcnZiYmxQWTJlNGpkMzUwcGxaalM4Sk91YW_SAXdBVV95cUxQdzBmZUktSU9qcm5CZm5EQ3BESnlrOUNLYmdVZU42TVpqNTdTZ04xN29RWTQ5cHJ4SFBTWWoxcmUtLXBOWXlXYTVqYU9NbmViSGZwTnlpWkFGS2dKS1lLZTZJaFI3OXdTdDR2aUg4Y3BNdzZ0Mk1TTQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 브랜드 체험공간 '어나더 캠퍼스' 개관 - 핀포인트뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스1">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ea1B4REpBMUtsYThpc21KTV9KQ1hEaXJLS3k3OGRKS25HamR6dXZMam5aRk1YLTBjVElWYVZWRllJSUpLbXFhTFZUSQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">LG전자, 멕시코 대학에 브랜드 체험공간 마련 - 뉴스1</a>
+      <p class="article-card__desc">LG전자, 멕시코 대학에 브랜드 체험공간 마련  뉴스1</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스1</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ea1B4REpBMUtsYThpc21KTV9KQ1hEaXJLS3k3OGRKS25HamR6dXZMam5aRk1YLTBjVElWYVZWRllJSUpLbXFhTFZUSQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="LG전자, 멕시코 대학에 브랜드 체험공간 마련 - 뉴스1 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스(사회)">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://www.yna.co.kr/view/AKR20261129020000504" target="_blank" rel="noopener noreferrer" class="article-card__title">강원·제주대학병원, 내달 1일부터 '준보훈병원' 진료 개시</a>
+      <p class="article-card__desc">(서울=연합뉴스) 김철선 기자 = 국가보훈부는 강원대학교병원과 제주대학교병원이 내달 1일부터 준(準)보훈병원 진료를 개시한다고 29일 밝혔다.</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스(사회)</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://www.yna.co.kr/view/AKR20261129020000504" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="강원·제주대학병원, 내달 1일부터 '준보훈병원' 진료 개시 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스(사회)">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://www.yna.co.kr/view/AKR20261129013700004" target="_blank" rel="noopener noreferrer" class="article-card__title">경찰대생들 매달 5천원 모아 고교생 8명에 장학금 400만원</a>
+      <p class="article-card__desc">(서울=연합뉴스) 한지은 기자 = 경찰대학은 재학생들이 자발적으로 모금해 운영하는 청람장학회가 지난 27일 대전 지역 고교생 8명에게 장학금 총...</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스(사회)</span>
+        <span class="article-date">2026-11-29</span>
+      </div>
+    </div>
+    <a href="https://www.yna.co.kr/view/AKR20261129013700004" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="경찰대생들 매달 5천원 모아 고교생 8명에 장학금 400만원 읽기">&#8599;</a>
+  </div>
+</article></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span class="site-footer__text">© 대학 기사 아카이브</span>
+    <span class="site-footer__text">총 <strong>16364</strong>개 기사 보관</span>
+  </div>
+</footer>
+
+<script>
+function goToDate(val) {
+  if (val) window.location.href = './' + val + '.html';
+}
+function filterBy(btn) {
+  var src = btn.dataset.src;
+  var cards = document.querySelectorAll('.article-card');
+  var count = 0;
+  cards.forEach(function(c) {
+    var show = !src || c.dataset.source === src;
+    c.style.display = show ? '' : 'none';
+    if (show) count++;
+  });
+  document.querySelectorAll('.filter-chip').forEach(function(c) {
+    c.classList.remove('filter-chip--active');
+  });
+  btn.classList.add('filter-chip--active');
+  document.getElementById('sub-count').textContent = count + '건';
+  document.getElementById('hero-count').textContent = count + '건의 기사';
+}
+</script>
+</body>
+</html>
