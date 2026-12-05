@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026년 12월 5일 — 대학 기사 아카이브</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="./static/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="g-nav" role="navigation" aria-label="전역 내비게이션">
+  <div class="g-nav__inner">
+    <a href="./index.html" class="g-nav__brand">대학 기사 아카이브</a>
+    <div class="g-nav__right">
+      <span class="g-nav__count">총 <strong>16926</strong>개</span>
+      <a href="./search.html" class="g-nav__icon-btn" title="검색" aria-label="검색">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <path d="M10 6.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zm-.687 3.02a4.5 4.5 0 1 1 .707-.707l2.834 2.833a.5.5 0 0 1-.708.708L9.313 9.52z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="s-nav" role="navigation" aria-label="날짜 내비게이션">
+  <div class="s-nav__inner">
+    <div class="s-nav__date-group">
+      <a href="./2026-12-04.html" class="s-nav__arrow" aria-label="이전 날">&#8592;</a>
+      <label class="date-pick-wrap" aria-label="날짜 선택">
+        <span class="s-nav__label">2026년 12월 5일</span>
+        <input type="date" value="2026-12-05" onchange="goToDate(this.value)" aria-label="날짜 선택">
+      </label>
+      <span class="s-nav__arrow s-nav__arrow--off" aria-hidden="true">&#8594;</span>
+      <label class="date-pick-wrap" aria-label="달력으로 날짜 선택">
+        <span class="date-pick-badge">&#128197; 날짜 선택</span>
+        <input type="date" value="2026-12-05" onchange="goToDate(this.value)" aria-label="달력 날짜 선택">
+      </label>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="hero-tile" aria-label="키워드">
+    <div class="hero-tile__inner">
+      <p class="hero-tile__eyebrow">키워드</p>
+      <h1 class="hero-tile__headline">대학</h1>
+      <p class="hero-tile__tagline" id="hero-count">16건의 기사</p>
+      <p class="hero-tile__sub">2026년 12월 5일 기준</p>
+    </div>
+  </section>
+
+  <section class="content-tile">
+    <div class="content-tile__inner">
+      <div class="section-header">
+        <div>
+          <h2 class="section-header__title">2026년 12월 5일</h2>
+          <p class="section-header__subtitle" id="sub-count">16건</p>
+        </div>
+        <div class="date-chips" role="navigation" aria-label="최근 수집일">
+          <a href="./2026-12-05.html" class="date-chip date-chip--active">2026-12-05</a><a href="./2026-12-04.html" class="date-chip">2026-12-04</a><a href="./2026-12-03.html" class="date-chip">2026-12-03</a><a href="./2026-12-02.html" class="date-chip">2026-12-02</a><a href="./2026-12-01.html" class="date-chip">2026-12-01</a><a href="./2026-11-30.html" class="date-chip">2026-11-30</a><a href="./2026-11-29.html" class="date-chip">2026-11-29</a><a href="./2026-11-28.html" class="date-chip">2026-11-28</a>
+        </div>
+      </div>
+      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">16</span></button><button type="button" class="filter-chip" data-src="SPOTV NEWS" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">SPOTV NEWS</button><button type="button" class="filter-chip" data-src="iMBC 연예" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">iMBC 연예</button><button type="button" class="filter-chip" data-src="국제뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">국제뉴스</button><button type="button" class="filter-chip" data-src="뉴스밴드" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스밴드</button><button type="button" class="filter-chip" data-src="뉴스프리존" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스프리존</button><button type="button" class="filter-chip" data-src="산청인터넷신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">산청인터넷신문</button><button type="button" class="filter-chip" data-src="서울Pn" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">서울Pn</button><button type="button" class="filter-chip" data-src="아시아경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">아시아경제</button><button type="button" class="filter-chip" data-src="웨슬리안타임즈" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">웨슬리안타임즈</button><button type="button" class="filter-chip" data-src="인터내셔널포커스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">인터내셔널포커스</button><button type="button" class="filter-chip" data-src="전남인터넷신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전남인터넷신문</button><button type="button" class="filter-chip" data-src="전북도민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전북도민일보</button><button type="button" class="filter-chip" data-src="한국대학신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국대학신문</button><button type="button" class="filter-chip" data-src="헤럴드경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">헤럴드경제</button></div>
+      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="서울Pn">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jMHZiQmw4c2NEVW1ndFhVN0hmaGU3WUpCLTVmdTd6RldKLUNhTHN2T2FrM1FjSGpXNzdOM1JjZm10YktuTjc1T2QwQnhZTDNHZ044WVByNmpFcnZ3NmJJVjl3?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">국립대학육성사업 전담직원 채용 공고 - 서울Pn</a>
+      <p class="article-card__desc">국립대학육성사업 전담직원 채용 공고  서울Pn</p>
+      <div class="article-card__meta">
+        <span class="badge-source">서울Pn</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jMHZiQmw4c2NEVW1ndFhVN0hmaGU3WUpCLTVmdTd6RldKLUNhTHN2T2FrM1FjSGpXNzdOM1JjZm10YktuTjc1T2QwQnhZTDNHZ044WVByNmpFcnZ3NmJJVjl3?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="국립대학육성사업 전담직원 채용 공고 - 서울Pn 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvR3ZaSUZ0ZGZsbjQtNmFIRU1ic0lfcUNGbnpYTHRUbWM3RmQ4ekFYakVIb1Zqc3VIZXRNS1hPX1RrSVpSaV9yVjVOQ2VuSUZjbzRBcnFVSVQxYzJNenltTW5mTnNpQQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[2027 정시 미니 인터뷰/서울과학기술대학교] 김대현 입학처장 “자유전공 204명으로 확대… 신설 학과·모집군별 지원 전략 살펴야” - 한국대학신문</a>
+      <p class="article-card__desc">[2027 정시 미니 인터뷰/서울과학기술대학교] 김대현 입학처장 “자유전공 204명으로 확대… 신설 학과·모집군별 지원 전략 살펴야”  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvR3ZaSUZ0ZGZsbjQtNmFIRU1ic0lfcUNGbnpYTHRUbWM3RmQ4ekFYakVIb1Zqc3VIZXRNS1hPX1RrSVpSaV9yVjVOQ2VuSUZjbzRBcnFVSVQxYzJNenltTW5mTnNpQQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[2027 정시 미니 인터뷰/서울과학기술대학교] 김대현 입학처장 “자유전공 204명으로 확대… 신설 학과·모집군별 지원 전략 살펴야” - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbEQ1VVF1M0xMNWVJcUxEeGQ5dHlxcy15YTBWdmp2SGU4Z2VyUF9lWXVTbGU4eXZ3czRRdUtzRVpCR2ZFUXNTZTgtQ3dnMlBoNUdncDFsdUZnX1VfdmY0akVWdDluUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[2027 정시 미니 인터뷰/협성대학교] 김인회 입학홍보처장 “정시 309명 모집… 계열별 자율전공학부 신설” - 한국대학신문</a>
+      <p class="article-card__desc">[2027 정시 미니 인터뷰/협성대학교] 김인회 입학홍보처장 “정시 309명 모집… 계열별 자율전공학부 신설”  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhbEQ1VVF1M0xMNWVJcUxEeGQ5dHlxcy15YTBWdmp2SGU4Z2VyUF9lWXVTbGU4eXZ3czRRdUtzRVpCR2ZFUXNTZTgtQ3dnMlBoNUdncDFsdUZnX1VfdmY0akVWdDluUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[2027 정시 미니 인터뷰/협성대학교] 김인회 입학홍보처장 “정시 309명 모집… 계열별 자율전공학부 신설” - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="웨슬리안타임즈">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5ObEh0ZmY1d1hkd3B5R29QdU9lSlI2bDI2djh4VG5wbVdRcDd6cTNhdnRDSURpMDZ3V0ZaeUdReUJpSTFhUmtWMnIxekVROGtibW4yUkpHalhSSmdGck5McmJYajhDRXR3dXc?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[신학대학 총장 선출 매뉴얼] 신학대학의 미래를 결정하는 총장 선출의 7대 조건 - 웨슬리안타임즈</a>
+      <p class="article-card__desc">[신학대학 총장 선출 매뉴얼] 신학대학의 미래를 결정하는 총장 선출의 7대 조건  웨슬리안타임즈</p>
+      <div class="article-card__meta">
+        <span class="badge-source">웨슬리안타임즈</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5ObEh0ZmY1d1hkd3B5R29QdU9lSlI2bDI2djh4VG5wbVdRcDd6cTNhdnRDSURpMDZ3V0ZaeUdReUJpSTFhUmtWMnIxekVROGtibW4yUkpHalhSSmdGck5McmJYajhDRXR3dXc?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[신학대학 총장 선출 매뉴얼] 신학대학의 미래를 결정하는 총장 선출의 7대 조건 - 웨슬리안타임즈 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="전북도민일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjJudldsNWd3TTczMXN3dV9rLUZaUjlXX0NyMUZLZzN4Vk5QNDNFajZGUnZMUGoxT1NRek9rUy03QVJPc2RyS1E3eG8zanV1SjNQY1kyM2JzZmtHeXotZlVYZm1qc1dvTHhUX2tVTmJjN1MxYzJNR3c1YmRwYTRPT014Q2xJLUZN?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">전북대, 2026 GKS ‘우수대학’ 선정…전북자치도 글로벌 교육 경쟁력 입증 - 전북도민일보</a>
+      <p class="article-card__desc">전북대, 2026 GKS ‘우수대학’ 선정…전북자치도 글로벌 교육 경쟁력 입증  전북도민일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">전북도민일보</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjJudldsNWd3TTczMXN3dV9rLUZaUjlXX0NyMUZLZzN4Vk5QNDNFajZGUnZMUGoxT1NRek9rUy03QVJPc2RyS1E3eG8zanV1SjNQY1kyM2JzZmtHeXotZlVYZm1qc1dvTHhUX2tVTmJjN1MxYzJNR3c1YmRwYTRPT014Q2xJLUZN?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="전북대, 2026 GKS ‘우수대학’ 선정…전북자치도 글로벌 교육 경쟁력 입증 - 전북도민일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="산청인터넷신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kZktzZDQ5YnU5ckQ3a1d2ZnJ4aFA0OUZrdGhuaHNJSmFOM05oRW9wcFgwTUNvVzZIWi1mZXpwOXA2Y3hUalFfV0s5QjZHSU9KV01BZXJBaDFNdw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">김천대, 앵커·대학혁신지원사업 공동 성과 공유회 - 산청인터넷신문</a>
+      <p class="article-card__desc">김천대, 앵커·대학혁신지원사업 공동 성과 공유회  산청인터넷신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">산청인터넷신문</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kZktzZDQ5YnU5ckQ3a1d2ZnJ4aFA0OUZrdGhuaHNJSmFOM05oRW9wcFgwTUNvVzZIWi1mZXpwOXA2Y3hUalFfV0s5QjZHSU9KV01BZXJBaDFNdw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="김천대, 앵커·대학혁신지원사업 공동 성과 공유회 - 산청인터넷신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스밴드">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4ZWtuNVFQTVcyQ3JqWDExVXlxT05GeUotdzA3V0ZkQ2RMRXFEWU1RYTl3amcwOVhoX1JtajlxODZ3SHlxc0dxRjFLbEx0elpTWjBRRVp6ZWFjbmpyRjNSOC1uMGRSOW9Q?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대전과기대, ‘2026 한국대학신문 대학대상’ 전문대학 국제역량 부문 우수 대학 선정 - 뉴스밴드</a>
+      <p class="article-card__desc">대전과기대, ‘2026 한국대학신문 대학대상’ 전문대학 국제역량 부문 우수 대학 선정  뉴스밴드</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스밴드</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4ZWtuNVFQTVcyQ3JqWDExVXlxT05GeUotdzA3V0ZkQ2RMRXFEWU1RYTl3amcwOVhoX1JtajlxODZ3SHlxc0dxRjFLbEx0elpTWjBRRVp6ZWFjbmpyRjNSOC1uMGRSOW9Q?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대전과기대, ‘2026 한국대학신문 대학대상’ 전문대학 국제역량 부문 우수 대학 선정 - 뉴스밴드 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="전북도민일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRE80WGRlYTZJSmVDby0yd21TenVTV29RYTRSUXE2aG5RMjNRNTBraVJ5WmlWTjZNSmJQOHhoZXFfai1tR1lPaG9KVW45NTZSR3lXNHNNM2NMM2gwcmlwOWk2bUZEcW5UbHc?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">전주비전대 김숙영 실장 ‘전문대학인상’ 수상 - 전북도민일보</a>
+      <p class="article-card__desc">전주비전대 김숙영 실장 ‘전문대학인상’ 수상  전북도민일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">전북도민일보</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1oRE80WGRlYTZJSmVDby0yd21TenVTV29RYTRSUXE2aG5RMjNRNTBraVJ5WmlWTjZNSmJQOHhoZXFfai1tR1lPaG9KVW45NTZSR3lXNHNNM2NMM2gwcmlwOWk2bUZEcW5UbHc?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="전주비전대 김숙영 실장 ‘전문대학인상’ 수상 - 전북도민일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="iMBC 연예">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vbDdQZTlza1Y2MVQybExLRVpDVXpxSHF6OTlzUmdsSWwyR2REQjg5WDZ2ZnZmUy1rMEdyUFRWRVp0emNMcXJpLVJkY3NDZUZZMldMamZUeWdIdUd4TzJILQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">‘다큐프라임’ 대학이 살아야 지역이 산다 - iMBC 연예</a>
+      <p class="article-card__desc">‘다큐프라임’ 대학이 살아야 지역이 산다  iMBC 연예</p>
+      <div class="article-card__meta">
+        <span class="badge-source">iMBC 연예</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vbDdQZTlza1Y2MVQybExLRVpDVXpxSHF6OTlzUmdsSWwyR2REQjg5WDZ2ZnZmUy1rMEdyUFRWRVp0emNMcXJpLVJkY3NDZUZZMldMamZUeWdIdUd4TzJILQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="‘다큐프라임’ 대학이 살아야 지역이 산다 - iMBC 연예 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="아시아경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xb0RlYUx2eF8zeWRqNF9iYTdTUTl4aHpzRTZoZjVabFE5MEtsTDdEekgtSGRWQWV5bWRaZkNfc1kxbGx2V3pZV0pfN1F6c19VQW5pSjRRbzFITDlzdUJNYw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">박명수 &quot;커닝해서 대학 간 연예인들 알아, 얘기하면 끝난다&quot; 일침 - 아시아경제</a>
+      <p class="article-card__desc">박명수 &quot;커닝해서 대학 간 연예인들 알아, 얘기하면 끝난다&quot; 일침  아시아경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">아시아경제</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xb0RlYUx2eF8zeWRqNF9iYTdTUTl4aHpzRTZoZjVabFE5MEtsTDdEekgtSGRWQWV5bWRaZkNfc1kxbGx2V3pZV0pfN1F6c19VQW5pSjRRbzFITDlzdUJNYw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="박명수 &quot;커닝해서 대학 간 연예인들 알아, 얘기하면 끝난다&quot; 일침 - 아시아경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="인터내셔널포커스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rZ2N1VEFyTVZXc3Z3NWdZYWlvQ3g5YXlMN204U0hIR3h4elBnRzBBLS1ZM2h3bllXSzhGRjctdE9aUUVBYl9PNEpDTXR5cWpUYm1ZMmVR?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">홍콩 대학 해킹 파문…67만 명 개인정보 유출 우려 - 인터내셔널포커스</a>
+      <p class="article-card__desc">홍콩 대학 해킹 파문…67만 명 개인정보 유출 우려  인터내셔널포커스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">인터내셔널포커스</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rZ2N1VEFyTVZXc3Z3NWdZYWlvQ3g5YXlMN204U0hIR3h4elBnRzBBLS1ZM2h3bllXSzhGRjctdE9aUUVBYl9PNEpDTXR5cWpUYm1ZMmVR?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="홍콩 대학 해킹 파문…67만 명 개인정보 유출 우려 - 인터내셔널포커스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="헤럴드경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoa185WTBKZmJKcFpLX0JPaFhFQUt6cXNiaWtKUXFVcjRHaTN6eEZWVnpyenRXTVpOeGFKWFVfc3NENUZHY004cXl0RkpUejk3MnBjYzl3?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">박명수 “커닝해서 대학 간 연예인 안다…말하면 끝나” - 헤럴드경제</a>
+      <p class="article-card__desc">박명수 “커닝해서 대학 간 연예인 안다…말하면 끝나”  헤럴드경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">헤럴드경제</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoa185WTBKZmJKcFpLX0JPaFhFQUt6cXNiaWtKUXFVcjRHaTN6eEZWVnpyenRXTVpOeGFKWFVfc3NENUZHY004cXl0RkpUejk3MnBjYzl3?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="박명수 “커닝해서 대학 간 연예인 안다…말하면 끝나” - 헤럴드경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="SPOTV NEWS">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1SWEtuVFZvOGFqNFRmVG9waXZoQjlvNGV6UHhIQlo4TGU5bDB3WS1vUU1USzFEWC04SjF6Z1VUTXVXdFFLZHpKaEZ5b0xqUEd1N09tVk1iU3JReTJZSnJyR05PeF9LbHhiaDlLbWlMelQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">박명수 &quot;커닝해 대학간 연예인 몇 명 알아, 말하면 끝나&quot; 농담 설명 불구 '갑론을박' - SPOTV NEWS</a>
+      <p class="article-card__desc">박명수 &quot;커닝해 대학간 연예인 몇 명 알아, 말하면 끝나&quot; 농담 설명 불구 '갑론을박'  SPOTV NEWS</p>
+      <div class="article-card__meta">
+        <span class="badge-source">SPOTV NEWS</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1SWEtuVFZvOGFqNFRmVG9waXZoQjlvNGV6UHhIQlo4TGU5bDB3WS1vUU1USzFEWC04SjF6Z1VUTXVXdFFLZHpKaEZ5b0xqUEd1N09tVk1iU3JReTJZSnJyR05PeF9LbHhiaDlLbWlMelQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="박명수 &quot;커닝해 대학간 연예인 몇 명 알아, 말하면 끝나&quot; 농담 설명 불구 '갑론을박' - SPOTV NEWS 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스프리존">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9hY0MwSXBoRDl3eVFhaTBNY3AtVm4yLWxFM1RhZ2FLZVl5NnhhVUJjMGtEVk5RdUhSNFRIalNPZHNmOHU3LTRsazRZSmVfX21qaVlxOU56UHdzbXVETnpsZlF6Y045YWV5bFI3RjNjaERHMFHSAXdBVV95cUxNTW9BT3dSU2hNcWQtQnFGX3JUdW51Qk9uVHRGd2JOZlFiSmN5eDJzUnhjUG9RR0prV2N5Tm9kcmJnUFBvYTc2UXFSd0JHSWxkaVByOWdGXzhfVllSVmc0bXBUeVVYeXl5dTkxemtGZGMyUC1XYUN0cw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[프리존TV] 오산시 첫 경기도체전 준비…지역 대학도 함께 뛴다 - 뉴스프리존</a>
+      <p class="article-card__desc">[프리존TV] 오산시 첫 경기도체전 준비…지역 대학도 함께 뛴다  뉴스프리존</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스프리존</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9hY0MwSXBoRDl3eVFhaTBNY3AtVm4yLWxFM1RhZ2FLZVl5NnhhVUJjMGtEVk5RdUhSNFRIalNPZHNmOHU3LTRsazRZSmVfX21qaVlxOU56UHdzbXVETnpsZlF6Y045YWV5bFI3RjNjaERHMFHSAXdBVV95cUxNTW9BT3dSU2hNcWQtQnFGX3JUdW51Qk9uVHRGd2JOZlFiSmN5eDJzUnhjUG9RR0prV2N5Tm9kcmJnUFBvYTc2UXFSd0JHSWxkaVByOWdGXzhfVllSVmc0bXBUeVVYeXl5dTkxemtGZGMyUC1XYUN0cw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[프리존TV] 오산시 첫 경기도체전 준비…지역 대학도 함께 뛴다 - 뉴스프리존 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="국제뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTlU5OTVoQkpTTkZQMXpja0tsWWJtcUJlTE5oX3V2bFVzN0FQMWZWdlN6ZGdqX1JjN1ZSWmdFUDdIQWxub2RiQ01fUUJzNnRMcGZQaFp4dWN6MHgtNWZjSVVfOWdVYUVUeWE0VFpB?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">청도군여성대학 총동창회, 제1회 화합 한마음대회 개최 - 국제뉴스</a>
+      <p class="article-card__desc">청도군여성대학 총동창회, 제1회 화합 한마음대회 개최  국제뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">국제뉴스</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1yTlU5OTVoQkpTTkZQMXpja0tsWWJtcUJlTE5oX3V2bFVzN0FQMWZWdlN6ZGdqX1JjN1ZSWmdFUDdIQWxub2RiQ01fUUJzNnRMcGZQaFp4dWN6MHgtNWZjSVVfOWdVYUVUeWE0VFpB?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="청도군여성대학 총동창회, 제1회 화합 한마음대회 개최 - 국제뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="전남인터넷신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE54d1ZScHlobEwzVC1RdVJ1Nm56TmRPRTNmXy1jM0pYTHRzWjlrVHo1LXozYTFJbV8yVkhVTXdXMVAydWt0c01GYWJfQzdzZ0J2UThMaVgwQTMwd29rWnBHN2xWdnBYLXhJUld0OW9B?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">전주기전대학, AI와 반려식물 융합교육… 미래형 아동교육 모델 구축 - 전남인터넷신문</a>
+      <p class="article-card__desc">전주기전대학, AI와 반려식물 융합교육… 미래형 아동교육 모델 구축  전남인터넷신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">전남인터넷신문</span>
+        <span class="article-date">2026-12-05</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE54d1ZScHlobEwzVC1RdVJ1Nm56TmRPRTNmXy1jM0pYTHRzWjlrVHo1LXozYTFJbV8yVkhVTXdXMVAydWt0c01GYWJfQzdzZ0J2UThMaVgwQTMwd29rWnBHN2xWdnBYLXhJUld0OW9B?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="전주기전대학, AI와 반려식물 융합교육… 미래형 아동교육 모델 구축 - 전남인터넷신문 읽기">&#8599;</a>
+  </div>
+</article></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span class="site-footer__text">© 대학 기사 아카이브</span>
+    <span class="site-footer__text">총 <strong>16926</strong>개 기사 보관</span>
+  </div>
+</footer>
+
+<script>
+function goToDate(val) {
+  if (val) window.location.href = './' + val + '.html';
+}
+function filterBy(btn) {
+  var src = btn.dataset.src;
+  var cards = document.querySelectorAll('.article-card');
+  var count = 0;
+  cards.forEach(function(c) {
+    var show = !src || c.dataset.source === src;
+    c.style.display = show ? '' : 'none';
+    if (show) count++;
+  });
+  document.querySelectorAll('.filter-chip').forEach(function(c) {
+    c.classList.remove('filter-chip--active');
+  });
+  btn.classList.add('filter-chip--active');
+  document.getElementById('sub-count').textContent = count + '건';
+  document.getElementById('hero-count').textContent = count + '건의 기사';
+}
+</script>
+</body>
+</html>
