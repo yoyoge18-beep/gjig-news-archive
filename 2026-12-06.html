@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026년 12월 6일 — 대학 기사 아카이브</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="./static/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="g-nav" role="navigation" aria-label="전역 내비게이션">
+  <div class="g-nav__inner">
+    <a href="./index.html" class="g-nav__brand">대학 기사 아카이브</a>
+    <div class="g-nav__right">
+      <span class="g-nav__count">총 <strong>16993</strong>개</span>
+      <a href="./search.html" class="g-nav__icon-btn" title="검색" aria-label="검색">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <path d="M10 6.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zm-.687 3.02a4.5 4.5 0 1 1 .707-.707l2.834 2.833a.5.5 0 0 1-.708.708L9.313 9.52z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="s-nav" role="navigation" aria-label="날짜 내비게이션">
+  <div class="s-nav__inner">
+    <div class="s-nav__date-group">
+      <a href="./2026-12-05.html" class="s-nav__arrow" aria-label="이전 날">&#8592;</a>
+      <label class="date-pick-wrap" aria-label="날짜 선택">
+        <span class="s-nav__label">2026년 12월 6일</span>
+        <input type="date" value="2026-12-06" onchange="goToDate(this.value)" aria-label="날짜 선택">
+      </label>
+      <span class="s-nav__arrow s-nav__arrow--off" aria-hidden="true">&#8594;</span>
+      <label class="date-pick-wrap" aria-label="달력으로 날짜 선택">
+        <span class="date-pick-badge">&#128197; 날짜 선택</span>
+        <input type="date" value="2026-12-06" onchange="goToDate(this.value)" aria-label="달력 날짜 선택">
+      </label>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="hero-tile" aria-label="키워드">
+    <div class="hero-tile__inner">
+      <p class="hero-tile__eyebrow">키워드</p>
+      <h1 class="hero-tile__headline">대학</h1>
+      <p class="hero-tile__tagline" id="hero-count">33건의 기사</p>
+      <p class="hero-tile__sub">2026년 12월 6일 기준</p>
+    </div>
+  </section>
+
+  <section class="content-tile">
+    <div class="content-tile__inner">
+      <div class="section-header">
+        <div>
+          <h2 class="section-header__title">2026년 12월 6일</h2>
+          <p class="section-header__subtitle" id="sub-count">33건</p>
+        </div>
+        <div class="date-chips" role="navigation" aria-label="최근 수집일">
+          <a href="./2026-12-06.html" class="date-chip date-chip--active">2026-12-06</a><a href="./2026-12-05.html" class="date-chip">2026-12-05</a><a href="./2026-12-04.html" class="date-chip">2026-12-04</a><a href="./2026-12-03.html" class="date-chip">2026-12-03</a><a href="./2026-12-02.html" class="date-chip">2026-12-02</a><a href="./2026-12-01.html" class="date-chip">2026-12-01</a><a href="./2026-11-30.html" class="date-chip">2026-11-30</a><a href="./2026-11-29.html" class="date-chip">2026-11-29</a>
+        </div>
+      </div>
+      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">33</span></button><button type="button" class="filter-chip" data-src="강원도민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">강원도민일보</button><button type="button" class="filter-chip" data-src="경북도민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경북도민일보</button><button type="button" class="filter-chip" data-src="경향신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경향신문</button><button type="button" class="filter-chip" data-src="기호일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">기호일보</button><button type="button" class="filter-chip" data-src="뉴스핌" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스핌</button><button type="button" class="filter-chip" data-src="뉴시스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴시스</button><button type="button" class="filter-chip" data-src="대경일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">대경일보</button><button type="button" class="filter-chip" data-src="대전일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">대전일보</button><button type="button" class="filter-chip" data-src="데일리안" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">데일리안</button><button type="button" class="filter-chip" data-src="매일신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">매일신문</button><button type="button" class="filter-chip" data-src="문화일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">문화일보</button><button type="button" class="filter-chip" data-src="아시아투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">아시아투데이</button><button type="button" class="filter-chip" data-src="아주경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">아주경제</button><button type="button" class="filter-chip" data-src="에너지안전신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">에너지안전신문</button><button type="button" class="filter-chip" data-src="연합뉴스(사회)" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스(사회)</button><button type="button" class="filter-chip" data-src="연합뉴스TV" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스TV</button><button type="button" class="filter-chip" data-src="인공지능신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">인공지능신문</button><button type="button" class="filter-chip" data-src="중앙일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">중앙일보</button><button type="button" class="filter-chip" data-src="충남일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">충남일보</button><button type="button" class="filter-chip" data-src="충청타임즈" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">충청타임즈</button><button type="button" class="filter-chip" data-src="칠성고라이프" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">칠성고라이프</button><button type="button" class="filter-chip" data-src="파이낸셜뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">파이낸셜뉴스</button><button type="button" class="filter-chip" data-src="한겨레" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한겨레</button><button type="button" class="filter-chip" data-src="한국경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국경제</button><button type="button" class="filter-chip" data-src="한국대학신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국대학신문</button><button type="button" class="filter-chip" data-src="한스경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한스경제</button></div>
+      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="한겨레">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE4yRnZYWjRiY1V1R000V2hkWkZONWM4UUtHZ1JkZ2k2VWVQMHF5ZGpTLXJGTjd3Y1IyRlFPY2xvLXhDRGRfeTJOZzdVdDFkTHd0T1d5ZGxHWFlaZHRsMGdfRVhRQUNQeWUzdVE?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">내년 3월부터 대학생 AI 구독료, 정부·대학이 낸다 - 한겨레</a>
+      <p class="article-card__desc">내년 3월부터 대학생 AI 구독료, 정부·대학이 낸다  한겨레</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한겨레</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE4yRnZYWjRiY1V1R000V2hkWkZONWM4UUtHZ1JkZ2k2VWVQMHF5ZGpTLXJGTjd3Y1IyRlFPY2xvLXhDRGRfeTJOZzdVdDFkTHd0T1d5ZGxHWFlaZHRsMGdfRVhRQUNQeWUzdVE?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="내년 3월부터 대학생 AI 구독료, 정부·대학이 낸다 - 한겨레 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스TV">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jRGRrSFZ3Z2lzdFNaSTNhTkpBc3NYZm1HblM1V0NNZTA0ZjdMWnBYWmE1VVNTWDVzWmFXQ0ktR00wXzJGeVMxQVNWbWpoR05tNVdPM2hKWmRqdDJKTXZMNHJZMTRoNE0?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">내년부터 대학생 AI 구독료 정부·대학이 낸다…예산 200억 투입 - 연합뉴스TV</a>
+      <p class="article-card__desc">내년부터 대학생 AI 구독료 정부·대학이 낸다…예산 200억 투입  연합뉴스TV</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스TV</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jRGRrSFZ3Z2lzdFNaSTNhTkpBc3NYZm1HblM1V0NNZTA0ZjdMWnBYWmE1VVNTWDVzWmFXQ0ktR00wXzJGeVMxQVNWbWpoR05tNVdPM2hKWmRqdDJKTXZMNHJZMTRoNE0?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="내년부터 대학생 AI 구독료 정부·대학이 낸다…예산 200억 투입 - 연합뉴스TV 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경향신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMEs4bU1ZNHZEamhTaGgwS2s2aTZHbm15c3EyUnNic0NvdTVnLU5FMmtPUnBkeGFfd05FSGwwOHVFWk52TmthREpfRmtqQ21kSDhzTDV2US15Z9IBX0FVX3lxTE9OSHRLQmFMSGtST0tFMUNYNTFuSGpITXlFekRJZHNfQlJXWF9maFUyZmc3NHpXYTRZMHg3UjVfTUZKdjlXM1hCdEUzZUlRVnpWV0lhY1cyOFFHN0hfU09F?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생 AI 구독료 내년부터 정부·대학이 부담…200억원 투입 - 경향신문</a>
+      <p class="article-card__desc">대학생 AI 구독료 내년부터 정부·대학이 부담…200억원 투입  경향신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경향신문</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMEs4bU1ZNHZEamhTaGgwS2s2aTZHbm15c3EyUnNic0NvdTVnLU5FMmtPUnBkeGFfd05FSGwwOHVFWk52TmthREpfRmtqQ21kSDhzTDV2US15Z9IBX0FVX3lxTE9OSHRLQmFMSGtST0tFMUNYNTFuSGpITXlFekRJZHNfQlJXWF9maFUyZmc3NHpXYTRZMHg3UjVfTUZKdjlXM1hCdEUzZUlRVnpWV0lhY1cyOFFHN0hfU09F?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생 AI 구독료 내년부터 정부·대학이 부담…200억원 투입 - 경향신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스TV">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wb0dyUVRFQTd3SExMbnotaGs0SHRTc0JiQWpNRWU2OS1nTnQtVDdRcWUxV2FBc2pCRm01eDBmSDNnUU05MUtzdnRnY3lDSHRGUXA1QlVTbm41VzhibnlYQWdfeDJFMTg?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">작년 4년제 대학 신입생 중 20세 이상 16%…&quot;삼수 이상 10년새 최다&quot; - 연합뉴스TV</a>
+      <p class="article-card__desc">작년 4년제 대학 신입생 중 20세 이상 16%…&quot;삼수 이상 10년새 최다&quot;  연합뉴스TV</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스TV</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wb0dyUVRFQTd3SExMbnotaGs0SHRTc0JiQWpNRWU2OS1nTnQtVDdRcWUxV2FBc2pCRm01eDBmSDNnUU05MUtzdnRnY3lDSHRGUXA1QlVTbm41VzhibnlYQWdfeDJFMTg?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="작년 4년제 대학 신입생 중 20세 이상 16%…&quot;삼수 이상 10년새 최다&quot; - 연합뉴스TV 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="기호일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWEQ3SUNScTd5bHBVRWU5R0JsTXpvenEzUVFPZ2VuMmZ3Uk1ua3BWZ2xjQ2d2UWtfN3dxSnJoY2szUGc5TlgwcFpySTk1SXFiTU5LdFE4emtVbGprNktKMWNBMlk5ZGRrY0dGSndNRQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">서정대, 학생 목소리 대학의 변화로 잇다 - 기호일보</a>
+      <p class="article-card__desc">서정대, 학생 목소리 대학의 변화로 잇다  기호일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">기호일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5jWEQ3SUNScTd5bHBVRWU5R0JsTXpvenEzUVFPZ2VuMmZ3Uk1ua3BWZ2xjQ2d2UWtfN3dxSnJoY2szUGc5TlgwcFpySTk1SXFiTU5LdFE4emtVbGprNktKMWNBMlk5ZGRrY0dGSndNRQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="서정대, 학생 목소리 대학의 변화로 잇다 - 기호일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="문화일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CUUFEcUhfd0NZbG5mNjk3SlFOaVdtUFd2LWcwQW1rWmRMQjU2X19pdHZfN2VveGVwXzRsdUxwZVFCR0xNY1YyMGFaeHhvSW1X?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">서정대학교, 학생의 목소리를 대학의 변화로... 총장과의 간담회 개최 - 문화일보</a>
+      <p class="article-card__desc">서정대학교, 학생의 목소리를 대학의 변화로... 총장과의 간담회 개최  문화일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">문화일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CUUFEcUhfd0NZbG5mNjk3SlFOaVdtUFd2LWcwQW1rWmRMQjU2X19pdHZfN2VveGVwXzRsdUxwZVFCR0xNY1YyMGFaeHhvSW1X?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="서정대학교, 학생의 목소리를 대학의 변화로... 총장과의 간담회 개최 - 문화일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="아시아투데이">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMFl0d0RtRzlOTjlDc3hCdF8xRzczZTdpTm9VYk9WQ1hsVEQwN2I1LUhwSEQzVnYwcmk1bnZmQVpuR2tqZW1MUHhhME1JQWhvRWJkNDI1U2pJZmhsRnRfY0lCLTJXeTVjY1AzWVVn?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생 AI 구독료 정부·대학이 부담…내년 3월 공동구독 지원 - 아시아투데이</a>
+      <p class="article-card__desc">대학생 AI 구독료 정부·대학이 부담…내년 3월 공동구독 지원  아시아투데이</p>
+      <div class="article-card__meta">
+        <span class="badge-source">아시아투데이</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMFl0d0RtRzlOTjlDc3hCdF8xRzczZTdpTm9VYk9WQ1hsVEQwN2I1LUhwSEQzVnYwcmk1bnZmQVpuR2tqZW1MUHhhME1JQWhvRWJkNDI1U2pJZmhsRnRfY0lCLTJXeTVjY1AzWVVn?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생 AI 구독료 정부·대학이 부담…내년 3월 공동구독 지원 - 아시아투데이 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="에너지안전신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRFBKVFctYnVlSjRCV0FKWTl4bjF6YXFWeXpZcHA0dEJTcG1OZWFhV19pNFpaMHRobGZwOU9QWUVjb0htdkZiSGtaY2JUeXFmZEVkSWNwSHMyTDJhLVUxOGpRQ0Q?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">뉴스케일, 대학에 초소형원자로 추진…SMR 인재 확보 - 에너지안전신문</a>
+      <p class="article-card__desc">뉴스케일, 대학에 초소형원자로 추진…SMR 인재 확보  에너지안전신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">에너지안전신문</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRFBKVFctYnVlSjRCV0FKWTl4bjF6YXFWeXpZcHA0dEJTcG1OZWFhV19pNFpaMHRobGZwOU9QWUVjb0htdkZiSGtaY2JUeXFmZEVkSWNwSHMyTDJhLVUxOGpRQ0Q?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="뉴스케일, 대학에 초소형원자로 추진…SMR 인재 확보 - 에너지안전신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경북도민일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ock9pTEl6OTNtbFdzaVVZUTN6Z3hrcVVicWtQWnRXRmg4N05nV3p6TjhnLUo3Ung2aXpVT19GQ3FzTWZtN0t3Wkw3MG5LdTFnTmZZdWhPZUJBR2NUVi1hcG5DenBES2lpMnc?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">김천대, 지역과 함께 키우는 미래 인재…대학 혁신 성과 공유 - 경북도민일보</a>
+      <p class="article-card__desc">김천대, 지역과 함께 키우는 미래 인재…대학 혁신 성과 공유  경북도민일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경북도민일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ock9pTEl6OTNtbFdzaVVZUTN6Z3hrcVVicWtQWnRXRmg4N05nV3p6TjhnLUo3Ung2aXpVT19GQ3FzTWZtN0t3Wkw3MG5LdTFnTmZZdWhPZUJBR2NUVi1hcG5DenBES2lpMnc?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="김천대, 지역과 함께 키우는 미래 인재…대학 혁신 성과 공유 - 경북도민일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="강원도민일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56OUlmUF9WMFRtd213NFIxNzlsWTQweGlLWWhYYXhidGV1YVU3a05FaDVvaUphU2VnSFRKRVFvcUZ2LUljYWk5OVg3cEF0bDBmY2I3U2xPeXVKM0tJTmpxOEhVbGdURnc?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생 AI 구독료 부담 없앤다…내년 3월부터 정부·대학 공동 지원 - 강원도민일보</a>
+      <p class="article-card__desc">대학생 AI 구독료 부담 없앤다…내년 3월부터 정부·대학 공동 지원  강원도민일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">강원도민일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56OUlmUF9WMFRtd213NFIxNzlsWTQweGlLWWhYYXhidGV1YVU3a05FaDVvaUphU2VnSFRKRVFvcUZ2LUljYWk5OVg3cEF0bDBmY2I3U2xPeXVKM0tJTmpxOEhVbGdURnc?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생 AI 구독료 부담 없앤다…내년 3월부터 정부·대학 공동 지원 - 강원도민일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="충청타임즈">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sOVZaTmNBWVVUeGNabi1HbWZpX2t6cDRrOVhWTm9IbVUwYVNFQTcteExNaGNUQ2tQVVpwRVFaZTBGUk14cXVDQUk1QlhOdy1wY3BxUjdydWNYemkzSjlTeTQ0YUJ5dTF0?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">극동대 개교 28주년…대학 발전 공로 16명 표창 - 충청타임즈</a>
+      <p class="article-card__desc">극동대 개교 28주년…대학 발전 공로 16명 표창  충청타임즈</p>
+      <div class="article-card__meta">
+        <span class="badge-source">충청타임즈</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sOVZaTmNBWVVUeGNabi1HbWZpX2t6cDRrOVhWTm9IbVUwYVNFQTcteExNaGNUQ2tQVVpwRVFaZTBGUk14cXVDQUk1QlhOdy1wY3BxUjdydWNYemkzSjlTeTQ0YUJ5dTF0?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="극동대 개교 28주년…대학 발전 공로 16명 표창 - 충청타임즈 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="매일신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE10T1lXQnNPNHVnQktIZDNiVUtybExja0Q0V1FXMWZLcWtEQzlBbmYzalNsVWg1V0xpSW92YWk5VWJwd2xPYWZhZW1FZG5uVnNTVkxHMmtZcm9PLVZMZGlEZHNn?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">한국행정학회 공공안전행정연구회, 올해 마지막 특별기획세미나 개최…경찰대학 개혁 방향 모색 - 매일신문</a>
+      <p class="article-card__desc">한국행정학회 공공안전행정연구회, 올해 마지막 특별기획세미나 개최…경찰대학 개혁 방향 모색  매일신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">매일신문</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE10T1lXQnNPNHVnQktIZDNiVUtybExja0Q0V1FXMWZLcWtEQzlBbmYzalNsVWg1V0xpSW92YWk5VWJwd2xPYWZhZW1FZG5uVnNTVkxHMmtZcm9PLVZMZGlEZHNn?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="한국행정학회 공공안전행정연구회, 올해 마지막 특별기획세미나 개최…경찰대학 개혁 방향 모색 - 매일신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="대경일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1panZJbFZ3bmptLTNlZExQVEVMR19TcU9wT0hJWXBacHFxdHlSZ3FIZVdYYy1iWWE2T3VqVmVjcEZJMFVIN3FlMGlXZzZIcHBXdkJCZGZsWnk0cTdicGJMVVBZUFJYUDZh?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생, 내년부터 구독료 부담 없이 AI 쓴다··· 정부·대학 공동지원 - 대경일보</a>
+      <p class="article-card__desc">대학생, 내년부터 구독료 부담 없이 AI 쓴다··· 정부·대학 공동지원  대경일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">대경일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1panZJbFZ3bmptLTNlZExQVEVMR19TcU9wT0hJWXBacHFxdHlSZ3FIZVdYYy1iWWE2T3VqVmVjcEZJMFVIN3FlMGlXZzZIcHBXdkJCZGZsWnk0cTdicGJMVVBZUFJYUDZh?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생, 내년부터 구독료 부담 없이 AI 쓴다··· 정부·대학 공동지원 - 대경일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="강원도민일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jdm44QnktTXhMUFdXS0ZncFlXVk5idlFqQVNVVXlVN3kyVlNBM216TGpxLVg2UzRFcDJIbDNILUxMbTcwOE8tRU5LSzVMMjJ4UjhtOEV6TlJjRkIzdk0wVHdBS2JBRXVC?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">4년제 대학 신입생 6명 중 1명 ‘삼수 이상’…최근 10년 새 최다 - 강원도민일보</a>
+      <p class="article-card__desc">4년제 대학 신입생 6명 중 1명 ‘삼수 이상’…최근 10년 새 최다  강원도민일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">강원도민일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jdm44QnktTXhMUFdXS0ZncFlXVk5idlFqQVNVVXlVN3kyVlNBM216TGpxLVg2UzRFcDJIbDNILUxMbTcwOE8tRU5LSzVMMjJ4UjhtOEV6TlJjRkIzdk0wVHdBS2JBRXVC?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="4년제 대학 신입생 6명 중 1명 ‘삼수 이상’…최근 10년 새 최다 - 강원도민일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="아시아투데이">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE4wWm4yakVsNzNjVUppVU9zMEh4aEthN1N0NDJpVVhYcDkyU0YtcVJhbWJxdlFFWGZ4LXRhUWhUWHJnTG5JSFc2cWxNUm54UFVaSm5uQWJMMHl0eWZvLWViMzk3cmhnUFdVSTJ6V2Zn?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">경찰대학, 테이프 접착면 지문 10초 만에 확인…신시약 개발 - 아시아투데이</a>
+      <p class="article-card__desc">경찰대학, 테이프 접착면 지문 10초 만에 확인…신시약 개발  아시아투데이</p>
+      <div class="article-card__meta">
+        <span class="badge-source">아시아투데이</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE4wWm4yakVsNzNjVUppVU9zMEh4aEthN1N0NDJpVVhYcDkyU0YtcVJhbWJxdlFFWGZ4LXRhUWhUWHJnTG5JSFc2cWxNUm54UFVaSm5uQWJMMHl0eWZvLWViMzk3cmhnUFdVSTJ6V2Zn?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="경찰대학, 테이프 접착면 지문 10초 만에 확인…신시약 개발 - 아시아투데이 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="인공지능신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OTjNxTTlrR3pKN3VpT09KSUxwX2diamR6MlNVV1RjaC1GV3U3bE82ZlRCMWJVY1g1UmdLRG8tTEp3c1VGNmhHZWFsWVg4ZHRhZFpGN0ZkQUM1WUtSSHZGYlFLODlXREE?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입 - 인공지능신문</a>
+      <p class="article-card__desc">대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입  인공지능신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">인공지능신문</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OTjNxTTlrR3pKN3VpT09KSUxwX2diamR6MlNVV1RjaC1GV3U3bE82ZlRCMWJVY1g1UmdLRG8tTEp3c1VGNmhHZWFsWVg4ZHRhZFpGN0ZkQUM1WUtSSHZGYlFLODlXREE?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입 - 인공지능신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="충남일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFB3NU5EVWo4VFlDa3lJa0REZWxLYjhzeU94Q3hmQ0pXZFhhbkl4LTdMQ2J1T3ppaDRQV2dldXdEX1hlVkFGcUl3dUxTMjgtSEtvWlVGLXU1UHRLd3RKRFFQeWlqN0FLS2xxVkdCSFJJV0tvTmM?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">백석문화대학교, 대한민국 대학창업대전서 창업교육 우수사례 발표 - 충남일보</a>
+      <p class="article-card__desc">백석문화대학교, 대한민국 대학창업대전서 창업교육 우수사례 발표  충남일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">충남일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFB3NU5EVWo4VFlDa3lJa0REZWxLYjhzeU94Q3hmQ0pXZFhhbkl4LTdMQ2J1T3ppaDRQV2dldXdEX1hlVkFGcUl3dUxTMjgtSEtvWlVGLXU1UHRLd3RKRFFQeWlqN0FLS2xxVkdCSFJJV0tvTmM?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="백석문화대학교, 대한민국 대학창업대전서 창업교육 우수사례 발표 - 충남일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="파이낸셜뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4M3dRNXVIV3Q4SzhWWGZmS0RZbVdrT01pODh3eGZOUG1EbnR3aFN1R2pTQTdXRGtDTHdlWU95SmlHclJaWUtUdTc1OC1TOFl4LU84ODQwcDlLUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">'대학이 뭉쳐 공구' 대학생 AI 구독료 싸진다 - 파이낸셜뉴스</a>
+      <p class="article-card__desc">'대학이 뭉쳐 공구' 대학생 AI 구독료 싸진다  파이낸셜뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">파이낸셜뉴스</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4M3dRNXVIV3Q4SzhWWGZmS0RZbVdrT01pODh3eGZOUG1EbnR3aFN1R2pTQTdXRGtDTHdlWU95SmlHclJaWUtUdTc1OC1TOFl4LU84ODQwcDlLUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="'대학이 뭉쳐 공구' 대학생 AI 구독료 싸진다 - 파이낸셜뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="파이낸셜뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE55aTNxUFU1UVJ4NlNvbEFXZ2E0Sm5iVHZFWlNvaDVVU3h2ZVNXeXBsWmYtajhuaTNvamtHQWZoTEtBQVJPUVNDMDF0WDd3d25iZjU2ZFo1dHRGUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">테이프 접착면 지문 10초 만에 확인…경찰대학·협성대 신시약 개발 - 파이낸셜뉴스</a>
+      <p class="article-card__desc">테이프 접착면 지문 10초 만에 확인…경찰대학·협성대 신시약 개발  파이낸셜뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">파이낸셜뉴스</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE55aTNxUFU1UVJ4NlNvbEFXZ2E0Sm5iVHZFWlNvaDVVU3h2ZVNXeXBsWmYtajhuaTNvamtHQWZoTEtBQVJPUVNDMDF0WDd3d25iZjU2ZFo1dHRGUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="테이프 접착면 지문 10초 만에 확인…경찰대학·협성대 신시약 개발 - 파이낸셜뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한스경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5YZk9jaUJBaE45TTBwV3d5NFpZVHc2djdLUmU5aEVNcFhZVkdtNGw3ZUp4bHNjSzhmN3ZJektSLWtHR2RneDdJZEE1UEh4NGFXSHp2SHg5THJtbjluN2ZkSHd5bTYzLXQ3dDNj0gFvQVVfeXFMUGQ3eEwxRTRrYTM5UU9hSEp6Mm9ZbmFkRFhFeS1uUEZUcGI1c1pBX2JkYjVNOGt2U3RYaF84UVNWMjQ2Vi1ic3pfNHE1YzJoOTVaejEzdnZpT201REhZUHI0OFhTUGpCVnNMRDRLZ0hj?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[기자수첩] 한준호 논란에 소환된 원광보건대…대학 이름까지 정치의 영역? - 한스경제</a>
+      <p class="article-card__desc">[기자수첩] 한준호 논란에 소환된 원광보건대…대학 이름까지 정치의 영역?  한스경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한스경제</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5YZk9jaUJBaE45TTBwV3d5NFpZVHc2djdLUmU5aEVNcFhZVkdtNGw3ZUp4bHNjSzhmN3ZJektSLWtHR2RneDdJZEE1UEh4NGFXSHp2SHg5THJtbjluN2ZkSHd5bTYzLXQ3dDNj0gFvQVVfeXFMUGQ3eEwxRTRrYTM5UU9hSEp6Mm9ZbmFkRFhFeS1uUEZUcGI1c1pBX2JkYjVNOGt2U3RYaF84UVNWMjQ2Vi1ic3pfNHE1YzJoOTVaejEzdnZpT201REhZUHI0OFhTUGpCVnNMRDRLZ0hj?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[기자수첩] 한준호 논란에 소환된 원광보건대…대학 이름까지 정치의 영역? - 한스경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="칠성고라이프">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBreFFCVDRQUW1hSWlOOW1URmZiN2UwdHdsM0JuRVptaENlWGtJMEgyN0MxdHo0VFJ0TnVXZHIyVF8tMV9iT0xUb200NzFLMG40OVpWLU1kVllPaVgyaGc3cGlrN3RMdmdibkl1TDRB?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">칠곡군, 2026년도 장수대학 수료식 개최 - 칠성고라이프</a>
+      <p class="article-card__desc">칠곡군, 2026년도 장수대학 수료식 개최  칠성고라이프</p>
+      <div class="article-card__meta">
+        <span class="badge-source">칠성고라이프</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBreFFCVDRQUW1hSWlOOW1URmZiN2UwdHdsM0JuRVptaENlWGtJMEgyN0MxdHo0VFJ0TnVXZHIyVF8tMV9iT0xUb200NzFLMG40OVpWLU1kVllPaVgyaGc3cGlrN3RMdmdibkl1TDRB?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="칠곡군, 2026년도 장수대학 수료식 개최 - 칠성고라이프 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경북도민일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1OVV9MRmJoUWVkemwwOGNHMjU2X1ctWEd3LU9SVG9nb0tLWFdBcVNxR0kwVVQ5MWJfUGZOd0pMSHhvYmFyNzJUQnhFdHhsSGMteWRuQ3VjSFBEZTlCajBERUJaWjVmM3lKckE?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">경북도민행복대학 칠곡군캠퍼스, 2026학년도 졸업식 개최 - 경북도민일보</a>
+      <p class="article-card__desc">경북도민행복대학 칠곡군캠퍼스, 2026학년도 졸업식 개최  경북도민일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경북도민일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1OVV9MRmJoUWVkemwwOGNHMjU2X1ctWEd3LU9SVG9nb0tLWFdBcVNxR0kwVVQ5MWJfUGZOd0pMSHhvYmFyNzJUQnhFdHhsSGMteWRuQ3VjSFBEZTlCajBERUJaWjVmM3lKckE?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="경북도민행복대학 칠곡군캠퍼스, 2026학년도 졸업식 개최 - 경북도민일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스핌">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE10czJXcUNVektfMW5BbW1CSVJnVE9Hek5Heko2TTQ0NGVaYlpGOUV4LW5HNm9BUUpwZ3pHcTUyN0Q0NEozVzRpNWRhajJBaExqc3p0S3dQVncyUUpC?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생 AI 구독료 부담 던다…교육부, 내년 200억 지원 - 뉴스핌</a>
+      <p class="article-card__desc">대학생 AI 구독료 부담 던다…교육부, 내년 200억 지원  뉴스핌</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스핌</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE10czJXcUNVektfMW5BbW1CSVJnVE9Hek5Heko2TTQ0NGVaYlpGOUV4LW5HNm9BUUpwZ3pHcTUyN0Q0NEozVzRpNWRhajJBaExqc3p0S3dQVncyUUpC?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생 AI 구독료 부담 던다…교육부, 내년 200억 지원 - 뉴스핌 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uQkF0amd2d25iUXpqanJ5QVExdGpXMzZFQXk3MzdnYUdsN1dZYm1PRzFCYjUwMVlwQmRHanh2QVdLbTh6OEdxM3BJMkVucTRPSXR1X0JxYVJZNFgyRC1uWUdzdWtMUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">내년 3월부터 대학생 AI 유료 구독료 안 낸다… 국고 200억 원 투입 - 한국대학신문</a>
+      <p class="article-card__desc">내년 3월부터 대학생 AI 유료 구독료 안 낸다… 국고 200억 원 투입  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uQkF0amd2d25iUXpqanJ5QVExdGpXMzZFQXk3MzdnYUdsN1dZYm1PRzFCYjUwMVlwQmRHanh2QVdLbTh6OEdxM3BJMkVucTRPSXR1X0JxYVJZNFgyRC1uWUdzdWtMUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="내년 3월부터 대학생 AI 유료 구독료 안 낸다… 국고 200억 원 투입 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="아주경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xWV9veXdGVkF0UFJhanNMWkxMeGZBaXNDTGljYUZMN3VMZHZWS05heWkzR2dvUXlXRmVJRHN4c1c1blZfLXBCUUxmMGc5Ri1JRy1mNnBLaEVmZ9IBWEFVX3lxTE5iYmhDZGEyWFUzTXc2dTdrc1Q2UGRPc3JhaG1lZThacF96ZDNWa01uT1ZXcWc2dWVOWnYwZmhUa3Y0U1BQdlRTYkVmWncxVDd5RmFFck16SWE?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">4년제 대학 삼수 이상 입학자 5만 7725명 역대 최고…의약학계열선 재수생 첫 추월 - 아주경제</a>
+      <p class="article-card__desc">4년제 대학 삼수 이상 입학자 5만 7725명 역대 최고…의약학계열선 재수생 첫 추월  아주경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">아주경제</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xWV9veXdGVkF0UFJhanNMWkxMeGZBaXNDTGljYUZMN3VMZHZWS05heWkzR2dvUXlXRmVJRHN4c1c1blZfLXBCUUxmMGc5Ri1JRy1mNnBLaEVmZ9IBWEFVX3lxTE5iYmhDZGEyWFUzTXc2dTdrc1Q2UGRPc3JhaG1lZThacF96ZDNWa01uT1ZXcWc2dWVOWnYwZmhUa3Y0U1BQdlRTYkVmWncxVDd5RmFFck16SWE?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="4년제 대학 삼수 이상 입학자 5만 7725명 역대 최고…의약학계열선 재수생 첫 추월 - 아주경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴시스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jeEhCWFJvWHdvSjIzaFl3ck56aEhURkxXczJXc1l1c043aFVQZ2x3bGk2M0VZNUpieXZxU3QyRzdZbElCZWhkMjFWTTZmcXdZZnFTZlZ5YUpNOWdaakxOedIBeEFVX3lxTE16dmpQVk84Mlh0R2lNYlhtbHVCOVhxU3Z6MTZjN0ZhcFhqcDVOU1B5QjdScDBybjZQRVUtSGJDcmotWlBZQmZWZ19jblNGbS0wMHRISmFEdnItaXhhY3dHbEFfb3UyekNwc2MyMFZxdUJtaGx3QVIwSA?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생 AI 구독료 부담 줄인다…교육부, 내년 200억 투입 - 뉴시스</a>
+      <p class="article-card__desc">대학생 AI 구독료 부담 줄인다…교육부, 내년 200억 투입  뉴시스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴시스</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jeEhCWFJvWHdvSjIzaFl3ck56aEhURkxXczJXc1l1c043aFVQZ2x3bGk2M0VZNUpieXZxU3QyRzdZbElCZWhkMjFWTTZmcXdZZnFTZlZ5YUpNOWdaakxOedIBeEFVX3lxTE16dmpQVk84Mlh0R2lNYlhtbHVCOVhxU3Z6MTZjN0ZhcFhqcDVOU1B5QjdScDBybjZQRVUtSGJDcmotWlBZQmZWZ19jblNGbS0wMHRISmFEdnItaXhhY3dHbEFfb3UyekNwc2MyMFZxdUJtaGx3QVIwSA?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생 AI 구독료 부담 줄인다…교육부, 내년 200억 투입 - 뉴시스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XelY2elBEazU3RXN6dGpqUmRPdDFjS1RXaVV5cU5xQmgxalh1NEZ4ZzRhTFZacExZZFI4NDBvNU8xS2diMjdnM2JoZU5zNkx3STluRHVxb1liUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">취업 스펙 된 '이것'…정부 200억 들여 대학생 지원 - 한국경제</a>
+      <p class="article-card__desc">취업 스펙 된 '이것'…정부 200억 들여 대학생 지원  한국경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국경제</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XelY2elBEazU3RXN6dGpqUmRPdDFjS1RXaVV5cU5xQmgxalh1NEZ4ZzRhTFZacExZZFI4NDBvNU8xS2diMjdnM2JoZU5zNkx3STluRHVxb1liUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="취업 스펙 된 '이것'…정부 200억 들여 대학생 지원 - 한국경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="데일리안">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMimAJBVV95cUxQUk1qYm4zbUoxZmdZMjBuVVhPaEtzVGVSSkNXUkFXOWRJMHJYMDh5elQyYTZvVmY0ZDRCRHQzcl9hVFF6dG5LTDJia1NJVWtHeEdlaWVFLVVucEJ1YXdVZm9PbmQxX2UwSVdkMjBqUWRfTlZTWXJzbDFjOXhkdVhwMG1fVXRIZDVhV3NoMmpTdkRUMk1lYVB5QWg2SG9lVHFVOHN1TFZsRmlKQVoxOXhXLXc4RzdVUGxrNFhXR0dkQzNyMzl0SnZHTzFXSURPY3FrMWNYdzVVdV95eU00amlObGNpclBlUFR2V2VJWExZQXpENHpUZnFaMjJ5S2twaXlKenVPc1g1ajNLQjItZmVMNHIycGxTOFRu?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">취업 막히자 대학 문 다시 두드렸다…삼수 이상 신입생 역대 최대 - 데일리안</a>
+      <p class="article-card__desc">취업 막히자 대학 문 다시 두드렸다…삼수 이상 신입생 역대 최대  데일리안</p>
+      <div class="article-card__meta">
+        <span class="badge-source">데일리안</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMimAJBVV95cUxQUk1qYm4zbUoxZmdZMjBuVVhPaEtzVGVSSkNXUkFXOWRJMHJYMDh5elQyYTZvVmY0ZDRCRHQzcl9hVFF6dG5LTDJia1NJVWtHeEdlaWVFLVVucEJ1YXdVZm9PbmQxX2UwSVdkMjBqUWRfTlZTWXJzbDFjOXhkdVhwMG1fVXRIZDVhV3NoMmpTdkRUMk1lYVB5QWg2SG9lVHFVOHN1TFZsRmlKQVoxOXhXLXc4RzdVUGxrNFhXR0dkQzNyMzl0SnZHTzFXSURPY3FrMWNYdzVVdV95eU00amlObGNpclBlUFR2V2VJWExZQXpENHpUZnFaMjJ5S2twaXlKenVPc1g1ajNLQjItZmVMNHIycGxTOFRu?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="취업 막히자 대학 문 다시 두드렸다…삼수 이상 신입생 역대 최대 - 데일리안 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="대전일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE4yQm1QQWl6eGV6VEJiOUxfcHVKNmJhUTBxQi1jNXhERW5ScUEwUi1UZm9ldjR5VmRmMERBQ2ZwLVpaY1VtWUtTSk11NW5UTHhOZHdVc2ZQdkMtMWtySDJ0TnJEODF3WlF4NmZKZzVzSdIBc0FVX3lxTE5TODByYU1FeS1zYmw2ZTIxWTI2QldDazY3TFlBdHFiMGo0VmlVMGp3Q3NkZ29IMHdsM1owUnkxVWlLX1pwWEZpUU55YmRVTzlWSmVHc0hXbkwyaGwyS0g5Q25UeGdNSng4MG5laXljZ2FlRTA?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생 AI 구독료 부담 던다…내년 3월 새 학기부터 지원 - 대전일보</a>
+      <p class="article-card__desc">대학생 AI 구독료 부담 던다…내년 3월 새 학기부터 지원  대전일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">대전일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE4yQm1QQWl6eGV6VEJiOUxfcHVKNmJhUTBxQi1jNXhERW5ScUEwUi1UZm9ldjR5VmRmMERBQ2ZwLVpaY1VtWUtTSk11NW5UTHhOZHdVc2ZQdkMtMWtySDJ0TnJEODF3WlF4NmZKZzVzSdIBc0FVX3lxTE5TODByYU1FeS1zYmw2ZTIxWTI2QldDazY3TFlBdHFiMGo0VmlVMGp3Q3NkZ29IMHdsM1owUnkxVWlLX1pwWEZpUU55YmRVTzlWSmVHc0hXbkwyaGwyS0g5Q25UeGdNSng4MG5laXljZ2FlRTA?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생 AI 구독료 부담 던다…내년 3월 새 학기부터 지원 - 대전일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="문화일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NQWpyaFVTWTBWNEROeEZlNXZDdjFFeUE3Z21OYTh1Qkwtel9RWnZfTk15MVdoMU4wY0NRaTF0dWM5WWFaeVRjZ0tzMDM4LUpt?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">서정대학교, 제1회 총장배 ‘핵심요양술기 경진대회’ 개최 - 문화일보</a>
+      <p class="article-card__desc">서정대학교, 제1회 총장배 ‘핵심요양술기 경진대회’ 개최  문화일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">문화일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NQWpyaFVTWTBWNEROeEZlNXZDdjFFeUE3Z21OYTh1Qkwtel9RWnZfTk15MVdoMU4wY0NRaTF0dWM5WWFaeVRjZ0tzMDM4LUpt?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="서정대학교, 제1회 총장배 ‘핵심요양술기 경진대회’ 개최 - 문화일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="중앙일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jYXpCVnRpZXBCS1FUVlJjNlAzSnhEZkR6M292QnMtSkRZRXBweTFfTkxaWWxlb2NNYWc5R0VtZUdNUVB0N1M2dWlDc3l0WE9mZ1J3dDhn?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생 AI 구독료 정부가 지원…내년 3월부터 공동구독 사업 시행 - 중앙일보</a>
+      <p class="article-card__desc">대학생 AI 구독료 정부가 지원…내년 3월부터 공동구독 사업 시행  중앙일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">중앙일보</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jYXpCVnRpZXBCS1FUVlJjNlAzSnhEZkR6M292QnMtSkRZRXBweTFfTkxaWWxlb2NNYWc5R0VtZUdNUVB0N1M2dWlDc3l0WE9mZ1J3dDhn?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생 AI 구독료 정부가 지원…내년 3월부터 공동구독 사업 시행 - 중앙일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스(사회)">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://www.yna.co.kr/view/AKR20261204131400054" target="_blank" rel="noopener noreferrer" class="article-card__title">전남대, 유튜브 제작 스튜디오·인력 확보 추진에 '뒷말'</a>
+      <p class="article-card__desc">(전남광주=연합뉴스) 형민우 기자 = 전남대학교가 유튜브 채널을 운영 중인데도 스튜디오를 새로 마련하고 인력을 충원하고 나선 데 대해 뒷말이 무...</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스(사회)</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://www.yna.co.kr/view/AKR20261204131400054" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="전남대, 유튜브 제작 스튜디오·인력 확보 추진에 '뒷말' 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스(사회)">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://www.yna.co.kr/view/AKR20261204155200530" target="_blank" rel="noopener noreferrer" class="article-card__title">대학생, 내년부터 구독료 부담없이 AI 활용…예산 200억 투입</a>
+      <p class="article-card__desc">(세종=연합뉴스) 고상민 기자 = 교육부는 대학생들이 개인 비용 부담 없이 학업과 연구에 생성형 인공지능(AI)을 활용할 수 있도록 내년 3월부...</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스(사회)</span>
+        <span class="article-date">2026-12-06</span>
+      </div>
+    </div>
+    <a href="https://www.yna.co.kr/view/AKR20261204155200530" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학생, 내년부터 구독료 부담없이 AI 활용…예산 200억 투입 읽기">&#8599;</a>
+  </div>
+</article></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span class="site-footer__text">© 대학 기사 아카이브</span>
+    <span class="site-footer__text">총 <strong>16993</strong>개 기사 보관</span>
+  </div>
+</footer>
+
+<script>
+function goToDate(val) {
+  if (val) window.location.href = './' + val + '.html';
+}
+function filterBy(btn) {
+  var src = btn.dataset.src;
+  var cards = document.querySelectorAll('.article-card');
+  var count = 0;
+  cards.forEach(function(c) {
+    var show = !src || c.dataset.source === src;
+    c.style.display = show ? '' : 'none';
+    if (show) count++;
+  });
+  document.querySelectorAll('.filter-chip').forEach(function(c) {
+    c.classList.remove('filter-chip--active');
+  });
+  btn.classList.add('filter-chip--active');
+  document.getElementById('sub-count').textContent = count + '건';
+  document.getElementById('hero-count').textContent = count + '건의 기사';
+}
+</script>
+</body>
+</html>
