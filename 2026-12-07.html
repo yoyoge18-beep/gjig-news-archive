@@ -15,7 +15,7 @@
   <div class="g-nav__inner">
     <a href="./index.html" class="g-nav__brand">대학 기사 아카이브</a>
     <div class="g-nav__right">
-      <span class="g-nav__count">총 <strong>17096</strong>개</span>
+      <span class="g-nav__count">총 <strong>17198</strong>개</span>
       <a href="./search.html" class="g-nav__icon-btn" title="검색" aria-label="검색">
         <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
           <path d="M10 6.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zm-.687 3.02a4.5 4.5 0 1 1 .707-.707l2.834 2.833a.5.5 0 0 1-.708.708L9.313 9.52z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
@@ -33,7 +33,7 @@
         <span class="s-nav__label">2026년 12월 7일</span>
         <input type="date" value="2026-12-07" onchange="goToDate(this.value)" aria-label="날짜 선택">
       </label>
-      <span class="s-nav__arrow s-nav__arrow--off" aria-hidden="true">&#8594;</span>
+      <a href="./2026-12-08.html" class="s-nav__arrow" aria-label="다음 날">&#8594;</a>
       <label class="date-pick-wrap" aria-label="달력으로 날짜 선택">
         <span class="date-pick-badge">&#128197; 날짜 선택</span>
         <input type="date" value="2026-12-07" onchange="goToDate(this.value)" aria-label="달력 날짜 선택">
@@ -47,7 +47,7 @@
     <div class="hero-tile__inner">
       <p class="hero-tile__eyebrow">키워드</p>
       <h1 class="hero-tile__headline">대학</h1>
-      <p class="hero-tile__tagline" id="hero-count">85건의 기사</p>
+      <p class="hero-tile__tagline" id="hero-count">91건의 기사</p>
       <p class="hero-tile__sub">2026년 12월 7일 기준</p>
     </div>
   </section>
@@ -57,14 +57,98 @@
       <div class="section-header">
         <div>
           <h2 class="section-header__title">2026년 12월 7일</h2>
-          <p class="section-header__subtitle" id="sub-count">85건</p>
+          <p class="section-header__subtitle" id="sub-count">91건</p>
         </div>
         <div class="date-chips" role="navigation" aria-label="최근 수집일">
-          <a href="./2026-12-07.html" class="date-chip date-chip--active">2026-12-07</a><a href="./2026-12-06.html" class="date-chip">2026-12-06</a><a href="./2026-12-05.html" class="date-chip">2026-12-05</a><a href="./2026-12-04.html" class="date-chip">2026-12-04</a><a href="./2026-12-03.html" class="date-chip">2026-12-03</a><a href="./2026-12-02.html" class="date-chip">2026-12-02</a><a href="./2026-12-01.html" class="date-chip">2026-12-01</a><a href="./2026-11-30.html" class="date-chip">2026-11-30</a>
+          <a href="./2026-12-08.html" class="date-chip">2026-12-08</a><a href="./2026-12-07.html" class="date-chip date-chip--active">2026-12-07</a><a href="./2026-12-06.html" class="date-chip">2026-12-06</a><a href="./2026-12-05.html" class="date-chip">2026-12-05</a><a href="./2026-12-04.html" class="date-chip">2026-12-04</a><a href="./2026-12-03.html" class="date-chip">2026-12-03</a><a href="./2026-12-02.html" class="date-chip">2026-12-02</a><a href="./2026-12-01.html" class="date-chip">2026-12-01</a>
         </div>
       </div>
-      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">85</span></button><button type="button" class="filter-chip" data-src="BBS 불교방송" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">BBS 불교방송</button><button type="button" class="filter-chip" data-src="MBC 강원영동" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">MBC 강원영동</button><button type="button" class="filter-chip" data-src="경기신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경기신문</button><button type="button" class="filter-chip" data-src="경북도민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경북도민일보</button><button type="button" class="filter-chip" data-src="경희대학교 미디어센터" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경희대학교 미디어센터</button><button type="button" class="filter-chip" data-src="국제신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">국제신문</button><button type="button" class="filter-chip" data-src="글로벌이코노믹" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">글로벌이코노믹</button><button type="button" class="filter-chip" data-src="김해일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">김해일보</button><button type="button" class="filter-chip" data-src="농민신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">농민신문</button><button type="button" class="filter-chip" data-src="뉴스21 통신" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스21 통신</button><button type="button" class="filter-chip" data-src="뉴시안" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴시안</button><button type="button" class="filter-chip" data-src="당진신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">당진신문</button><button type="button" class="filter-chip" data-src="대한민국 정책브리핑" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">대한민국 정책브리핑</button><button type="button" class="filter-chip" data-src="덴탈투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">덴탈투데이</button><button type="button" class="filter-chip" data-src="메디포뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">메디포뉴스</button><button type="button" class="filter-chip" data-src="백석대학교 인트로" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">백석대학교 인트로</button><button type="button" class="filter-chip" data-src="부산일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">부산일보</button><button type="button" class="filter-chip" data-src="브릿지경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">브릿지경제</button><button type="button" class="filter-chip" data-src="세명일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">세명일보</button><button type="button" class="filter-chip" data-src="세종시민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">세종시민일보</button><button type="button" class="filter-chip" data-src="세종의소리" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">세종의소리</button><button type="button" class="filter-chip" data-src="신아일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">신아일보</button><button type="button" class="filter-chip" data-src="신화망" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">신화망</button><button type="button" class="filter-chip" data-src="씨네21" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">씨네21</button><button type="button" class="filter-chip" data-src="연합뉴스(사회)" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스(사회)</button><button type="button" class="filter-chip" data-src="의학신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">의학신문</button><button type="button" class="filter-chip" data-src="일간투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">일간투데이</button><button type="button" class="filter-chip" data-src="전자신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전자신문</button><button type="button" class="filter-chip" data-src="조선일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">조선일보</button><button type="button" class="filter-chip" data-src="충청비즈" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">충청비즈</button><button type="button" class="filter-chip" data-src="투데이 군산" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">투데이 군산</button><button type="button" class="filter-chip" data-src="특급뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">특급뉴스</button><button type="button" class="filter-chip" data-src="포커스타임즈" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">포커스타임즈</button><button type="button" class="filter-chip" data-src="프레시안" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">프레시안</button><button type="button" class="filter-chip" data-src="피플투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">피플투데이</button><button type="button" class="filter-chip" data-src="한국대학신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국대학신문</button><button type="button" class="filter-chip" data-src="해사신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">해사신문</button><button type="button" class="filter-chip" data-src="헤드라인제주" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">헤드라인제주</button></div>
-      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="대한민국 정책브리핑">
+      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">91</span></button><button type="button" class="filter-chip" data-src="BBS 불교방송" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">BBS 불교방송</button><button type="button" class="filter-chip" data-src="MBC 강원영동" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">MBC 강원영동</button><button type="button" class="filter-chip" data-src="경기신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경기신문</button><button type="button" class="filter-chip" data-src="경북도민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경북도민일보</button><button type="button" class="filter-chip" data-src="경희대학교 미디어센터" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경희대학교 미디어센터</button><button type="button" class="filter-chip" data-src="국제신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">국제신문</button><button type="button" class="filter-chip" data-src="글로벌이코노믹" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">글로벌이코노믹</button><button type="button" class="filter-chip" data-src="김해일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">김해일보</button><button type="button" class="filter-chip" data-src="농민신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">농민신문</button><button type="button" class="filter-chip" data-src="뉴스21 통신" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스21 통신</button><button type="button" class="filter-chip" data-src="뉴시안" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴시안</button><button type="button" class="filter-chip" data-src="당진신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">당진신문</button><button type="button" class="filter-chip" data-src="대한경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">대한경제</button><button type="button" class="filter-chip" data-src="대한민국 정책브리핑" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">대한민국 정책브리핑</button><button type="button" class="filter-chip" data-src="덴탈투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">덴탈투데이</button><button type="button" class="filter-chip" data-src="메디포뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">메디포뉴스</button><button type="button" class="filter-chip" data-src="백석대학교 인트로" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">백석대학교 인트로</button><button type="button" class="filter-chip" data-src="부산일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">부산일보</button><button type="button" class="filter-chip" data-src="브릿지경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">브릿지경제</button><button type="button" class="filter-chip" data-src="세명일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">세명일보</button><button type="button" class="filter-chip" data-src="세종시민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">세종시민일보</button><button type="button" class="filter-chip" data-src="세종의소리" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">세종의소리</button><button type="button" class="filter-chip" data-src="스트레이트뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">스트레이트뉴스</button><button type="button" class="filter-chip" data-src="신아일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">신아일보</button><button type="button" class="filter-chip" data-src="신화망" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">신화망</button><button type="button" class="filter-chip" data-src="씨네21" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">씨네21</button><button type="button" class="filter-chip" data-src="연합뉴스(사회)" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스(사회)</button><button type="button" class="filter-chip" data-src="의학신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">의학신문</button><button type="button" class="filter-chip" data-src="일간투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">일간투데이</button><button type="button" class="filter-chip" data-src="전자신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전자신문</button><button type="button" class="filter-chip" data-src="제주의소리" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">제주의소리</button><button type="button" class="filter-chip" data-src="조선일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">조선일보</button><button type="button" class="filter-chip" data-src="충청비즈" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">충청비즈</button><button type="button" class="filter-chip" data-src="투데이 군산" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">투데이 군산</button><button type="button" class="filter-chip" data-src="특급뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">특급뉴스</button><button type="button" class="filter-chip" data-src="포커스타임즈" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">포커스타임즈</button><button type="button" class="filter-chip" data-src="프레시안" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">프레시안</button><button type="button" class="filter-chip" data-src="피플투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">피플투데이</button><button type="button" class="filter-chip" data-src="한국대학신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국대학신문</button><button type="button" class="filter-chip" data-src="해사신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">해사신문</button><button type="button" class="filter-chip" data-src="헤드라인제주" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">헤드라인제주</button><button type="button" class="filter-chip" data-src="현대불교" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">현대불교</button></div>
+      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="대한경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5xSi16SzU1RElURzRIMThqbjVvWERMZjdYYVZkdElTZl9xTzg4OEVYZkozRUZWMmpIUjkzdUFiUFpZaTlpNmN0SUs5dGhBVlVneEFrZFFyT1JqOXJEYngyN210NjcwSGc3T2ZoWGFwMV9LdjQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[부산ㆍ경남 대학 브리핑 모음(12월8일)] 경상국립대, 일본 도요하시기술과학대와 반도체 인재 양성 협력 등 - 대한경제</a>
+      <p class="article-card__desc">[부산ㆍ경남 대학 브리핑 모음(12월8일)] 경상국립대, 일본 도요하시기술과학대와 반도체 인재 양성 협력 등  대한경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">대한경제</span>
+        <span class="article-date">2026-12-07</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5xSi16SzU1RElURzRIMThqbjVvWERMZjdYYVZkdElTZl9xTzg4OEVYZkozRUZWMmpIUjkzdUFiUFpZaTlpNmN0SUs5dGhBVlVneEFrZFFyT1JqOXJEYngyN210NjcwSGc3T2ZoWGFwMV9LdjQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[부산ㆍ경남 대학 브리핑 모음(12월8일)] 경상국립대, 일본 도요하시기술과학대와 반도체 인재 양성 협력 등 - 대한경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="제주의소리">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZM0pzaXVYWU4zYWVzMm5QWWYtcDZsakx2R19RaXRodTNGQTE2Y1kxMEV3N3E3Y3Y0ZndBZ0NxWV9GN2pKMXRpUnZYMlhzcm5PY2tUWU1LWEwzVmZIYlhIV25YOHZxaU9IQ3pv?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">지역혁신의 중심, 대학이 제주의 닻이 되다 - 제주의소리</a>
+      <p class="article-card__desc">지역혁신의 중심, 대학이 제주의 닻이 되다  제주의소리</p>
+      <div class="article-card__meta">
+        <span class="badge-source">제주의소리</span>
+        <span class="article-date">2026-12-07</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZM0pzaXVYWU4zYWVzMm5QWWYtcDZsakx2R19RaXRodTNGQTE2Y1kxMEV3N3E3Y3Y0ZndBZ0NxWV9GN2pKMXRpUnZYMlhzcm5PY2tUWU1LWEwzVmZIYlhIV25YOHZxaU9IQ3pv?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="지역혁신의 중심, 대학이 제주의 닻이 되다 - 제주의소리 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="스트레이트뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFB3ZlF3dEJYdHRGZWZ0OXBZb2ZxU1h6aW1JSHJiTGducEg3QTB1ZGU1S0wxVDlqODNyd0NjdkczeG9JZ1NZZFFrNHJlMk5icl9iOGVULXAzWC1SWnd4RWd0WUM1WkIxLUJmSmJDT28yR1lrbEHSAXdBVV95cUxQRlZjYUg5cnBtU2l2ZnhDbmFDZVRiWFJXb1BuU2dPSlhJSHJKSGZkeWZfWU9wVk1yTlNfWC1LRVpjSUl0UzJZZkZaenFCQkk3MXVSNi0xQzdFU0tmWTFqM2xJZkFqYzE3Y3BNUy1MaTAwU1pENW9Zbw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">경북혁신대학 총장협의회 출범, 지역 인재 육성 본격화 - 스트레이트뉴스</a>
+      <p class="article-card__desc">경북혁신대학 총장협의회 출범, 지역 인재 육성 본격화  스트레이트뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">스트레이트뉴스</span>
+        <span class="article-date">2026-12-07</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFB3ZlF3dEJYdHRGZWZ0OXBZb2ZxU1h6aW1JSHJiTGducEg3QTB1ZGU1S0wxVDlqODNyd0NjdkczeG9JZ1NZZFFrNHJlMk5icl9iOGVULXAzWC1SWnd4RWd0WUM1WkIxLUJmSmJDT28yR1lrbEHSAXdBVV95cUxQRlZjYUg5cnBtU2l2ZnhDbmFDZVRiWFJXb1BuU2dPSlhJSHJKSGZkeWZfWU9wVk1yTlNfWC1LRVpjSUl0UzJZZkZaenFCQkk3MXVSNi0xQzdFU0tmWTFqM2xJZkFqYzE3Y3BNUy1MaTAwU1pENW9Zbw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="경북혁신대학 총장협의회 출범, 지역 인재 육성 본격화 - 스트레이트뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="현대불교">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFAxa3E2VVpUZXBsYThSSlhlbTc2YTIwSHk0Tl80aWZxeWFBaE5JQjJQTmNwS3U3WDFodUNNYzBQWU0xWVlRMnZBV0JMaUNkR0c4bFk1M2ptYk5FMGh1SmNqb3k1RjAyRHJXSThpZWFrRQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">창원 성주사, 불교대학·대학원 수계식 및 졸업식 - 현대불교</a>
+      <p class="article-card__desc">창원 성주사, 불교대학·대학원 수계식 및 졸업식  현대불교</p>
+      <div class="article-card__meta">
+        <span class="badge-source">현대불교</span>
+        <span class="article-date">2026-12-07</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFAxa3E2VVpUZXBsYThSSlhlbTc2YTIwSHk0Tl80aWZxeWFBaE5JQjJQTmNwS3U3WDFodUNNYzBQWU0xWVlRMnZBV0JMaUNkR0c4bFk1M2ptYk5FMGh1SmNqb3k1RjAyRHJXSThpZWFrRQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="창원 성주사, 불교대학·대학원 수계식 및 졸업식 - 현대불교 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QS3Nxc1NBYUxRTUZNekJpSTgxMTdpaFBCbWFOUjdxTzNqOUk4cUNTcjZIR0RmSTVMbHR0cFRqYzdFbUJjUk9WNHZYVmJGVmpvbkliZDVMa200NHB4YVRRY0pFbmJNQQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">한신대 한반도평화학술원 학술회의, 대학 교육 실천 방안 논의 - 한국대학신문</a>
+      <p class="article-card__desc">한신대 한반도평화학술원 학술회의, 대학 교육 실천 방안 논의  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2026-12-07</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QS3Nxc1NBYUxRTUZNekJpSTgxMTdpaFBCbWFOUjdxTzNqOUk4cUNTcjZIR0RmSTVMbHR0cFRqYzdFbUJjUk9WNHZYVmJGVmpvbkliZDVMa200NHB4YVRRY0pFbmJNQQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="한신대 한반도평화학술원 학술회의, 대학 교육 실천 방안 논의 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE51clJ5eE9vNWp5ajRuOUhYQUY3bm5NN1hLX05pY1pCQXl1Zl8xM2hfcmZFZEpfdzluaEF3UVM4eFYycEVqNXZ6d2trcDhnYjR5RVduX1JKMlhCTF9EWW9IdlM4LUtGUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">한신대·아주대·수원대, AI 시대 역사학·문화유산 연합 학술제 - 한국대학신문</a>
+      <p class="article-card__desc">한신대·아주대·수원대, AI 시대 역사학·문화유산 연합 학술제  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2026-12-07</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE51clJ5eE9vNWp5ajRuOUhYQUY3bm5NN1hLX05pY1pCQXl1Zl8xM2hfcmZFZEpfdzluaEF3UVM4eFYycEVqNXZ6d2trcDhnYjR5RVduX1JKMlhCTF9EWW9IdlM4LUtGUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="한신대·아주대·수원대, AI 시대 역사학·문화유산 연합 학술제 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="대한민국 정책브리핑">
   <div class="article-card__inner">
     <div class="article-card__content">
       <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWxEaVRRYzZpSGZTQ2paQjYxS3drU2Y4TVBST19pQ1ZqSFJrNVllSFFQS09NdjhEQUxtd09XV3RUbElpNXNaV0R2cXVRMmhZX3pzb0lBTDktTWtuY0h3dlpaNHB2M0FMYjhMMHZrRzFKVlgwb3YzOU04R0Q1YU9JM1N5QWFUUTNOcVlKNFdXUTd6UQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">지역대학 육성, 지역의 미래를 위한 투자 - 대한민국 정책브리핑</a>
@@ -1261,7 +1345,7 @@
 <footer class="site-footer">
   <div class="site-footer__inner">
     <span class="site-footer__text">© 대학 기사 아카이브</span>
-    <span class="site-footer__text">총 <strong>17096</strong>개 기사 보관</span>
+    <span class="site-footer__text">총 <strong>17198</strong>개 기사 보관</span>
   </div>
 </footer>
 
