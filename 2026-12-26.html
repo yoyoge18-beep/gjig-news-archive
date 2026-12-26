@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026년 12월 26일 — 대학 기사 아카이브</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="./static/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="g-nav" role="navigation" aria-label="전역 내비게이션">
+  <div class="g-nav__inner">
+    <a href="./index.html" class="g-nav__brand">대학 기사 아카이브</a>
+    <div class="g-nav__right">
+      <span class="g-nav__count">총 <strong>18889</strong>개</span>
+      <a href="./search.html" class="g-nav__icon-btn" title="검색" aria-label="검색">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <path d="M10 6.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zm-.687 3.02a4.5 4.5 0 1 1 .707-.707l2.834 2.833a.5.5 0 0 1-.708.708L9.313 9.52z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="s-nav" role="navigation" aria-label="날짜 내비게이션">
+  <div class="s-nav__inner">
+    <div class="s-nav__date-group">
+      <a href="./2026-12-25.html" class="s-nav__arrow" aria-label="이전 날">&#8592;</a>
+      <label class="date-pick-wrap" aria-label="날짜 선택">
+        <span class="s-nav__label">2026년 12월 26일</span>
+        <input type="date" value="2026-12-26" onchange="goToDate(this.value)" aria-label="날짜 선택">
+      </label>
+      <span class="s-nav__arrow s-nav__arrow--off" aria-hidden="true">&#8594;</span>
+      <label class="date-pick-wrap" aria-label="달력으로 날짜 선택">
+        <span class="date-pick-badge">&#128197; 날짜 선택</span>
+        <input type="date" value="2026-12-26" onchange="goToDate(this.value)" aria-label="달력 날짜 선택">
+      </label>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="hero-tile" aria-label="키워드">
+    <div class="hero-tile__inner">
+      <p class="hero-tile__eyebrow">키워드</p>
+      <h1 class="hero-tile__headline">대학</h1>
+      <p class="hero-tile__tagline" id="hero-count">11건의 기사</p>
+      <p class="hero-tile__sub">2026년 12월 26일 기준</p>
+    </div>
+  </section>
+
+  <section class="content-tile">
+    <div class="content-tile__inner">
+      <div class="section-header">
+        <div>
+          <h2 class="section-header__title">2026년 12월 26일</h2>
+          <p class="section-header__subtitle" id="sub-count">11건</p>
+        </div>
+        <div class="date-chips" role="navigation" aria-label="최근 수집일">
+          <a href="./2026-12-26.html" class="date-chip date-chip--active">2026-12-26</a><a href="./2026-12-25.html" class="date-chip">2026-12-25</a><a href="./2026-12-24.html" class="date-chip">2026-12-24</a><a href="./2026-12-23.html" class="date-chip">2026-12-23</a><a href="./2026-12-22.html" class="date-chip">2026-12-22</a><a href="./2026-12-21.html" class="date-chip">2026-12-21</a><a href="./2026-12-20.html" class="date-chip">2026-12-20</a><a href="./2026-12-19.html" class="date-chip">2026-12-19</a>
+        </div>
+      </div>
+      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">11</span></button><button type="button" class="filter-chip" data-src="MHN스포츠" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">MHN스포츠</button><button type="button" class="filter-chip" data-src="기독일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">기독일보</button><button type="button" class="filter-chip" data-src="뉴스1" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스1</button><button type="button" class="filter-chip" data-src="뉴스N제주" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스N제주</button><button type="button" class="filter-chip" data-src="뉴스웍스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스웍스</button><button type="button" class="filter-chip" data-src="대학지성 In&amp;Out" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">대학지성 In&amp;Out</button><button type="button" class="filter-chip" data-src="보안뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">보안뉴스</button><button type="button" class="filter-chip" data-src="에듀프레스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">에듀프레스</button><button type="button" class="filter-chip" data-src="연합뉴스TV" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스TV</button><button type="button" class="filter-chip" data-src="채널A" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">채널A</button><button type="button" class="filter-chip" data-src="한국AI부동산신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국AI부동산신문</button></div>
+      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="뉴스1">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPeE40bmpQdUkxRHJ3MFQ0aU9sS3VGUERwbGRRcUtneXVxMF9PZmpJVnNRUm1ZR1ZjcVFfampoRWZndlBzaHg5eHFILWE0MU01eUJEX1ln?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">경기 대학인권센터, 젠더폭력 대응 열악…인력 78%가 겸직·예산 태부족 - 뉴스1</a>
+      <p class="article-card__desc">경기 대학인권센터, 젠더폭력 대응 열악…인력 78%가 겸직·예산 태부족  뉴스1</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스1</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPeE40bmpQdUkxRHJ3MFQ0aU9sS3VGUERwbGRRcUtneXVxMF9PZmpJVnNRUm1ZR1ZjcVFfampoRWZndlBzaHg5eHFILWE0MU01eUJEX1ln?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="경기 대학인권센터, 젠더폭력 대응 열악…인력 78%가 겸직·예산 태부족 - 뉴스1 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스TV">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IY2dNb2xoT05RR3JGNzl5M0VONFJqcGNZMXowLUFQR1ZXRnlld2hGMWNGSWVtZkFXRkxlQW1zSy1BbTFVM2dmYTRzaTFjNTJVcElzLThhTWdkS1p3SWxNaW9SeUdyYms?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">’진영’은 거부, ’연대’는 확대…대학집회 새 문법 - 연합뉴스TV</a>
+      <p class="article-card__desc">’진영’은 거부, ’연대’는 확대…대학집회 새 문법  연합뉴스TV</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스TV</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IY2dNb2xoT05RR3JGNzl5M0VONFJqcGNZMXowLUFQR1ZXRnlld2hGMWNGSWVtZkFXRkxlQW1zSy1BbTFVM2dmYTRzaTFjNTJVcElzLThhTWdkS1p3SWxNaW9SeUdyYms?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="’진영’은 거부, ’연대’는 확대…대학집회 새 문법 - 연합뉴스TV 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="에듀프레스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWjNxRUN4LUVPa3RMR0otazhCT2tfRWFBQV9XRW9qUzF1NC0tOVFZLVlUa3F4MHZKb0U5RXdlX2c1bDJHaE90ZU9BbjAxZjdzb05MSVIzeENJbnZJNWVPdlllbmRsNm4y?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[대입 정시 이야기 2] 점수에 맞춘 대학, 아이는 4년을 버틸 수 있을까 - 에듀프레스</a>
+      <p class="article-card__desc">[대입 정시 이야기 2] 점수에 맞춘 대학, 아이는 4년을 버틸 수 있을까  에듀프레스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">에듀프레스</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWjNxRUN4LUVPa3RMR0otazhCT2tfRWFBQV9XRW9qUzF1NC0tOVFZLVlUa3F4MHZKb0U5RXdlX2c1bDJHaE90ZU9BbjAxZjdzb05MSVIzeENJbnZJNWVPdlllbmRsNm4y?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[대입 정시 이야기 2] 점수에 맞춘 대학, 아이는 4년을 버틸 수 있을까 - 에듀프레스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스N제주">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5yeVdWQ3djUnpRbld1S1R2OE45bDBoQm0wNER4ZmhsbXlrUTdPaFNaUWx5V1djUlU1T0QxT0tvd2JTR0xKaWd3UG1ULXktSHBRenhKMG9Td0ZvZllrY2tYUU90NFYyUWo2SHFxWg?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">제주대 지식재산 전문인력 양성 중점대학사업 평가 ‘우수’ - 뉴스N제주</a>
+      <p class="article-card__desc">제주대 지식재산 전문인력 양성 중점대학사업 평가 ‘우수’  뉴스N제주</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스N제주</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5yeVdWQ3djUnpRbld1S1R2OE45bDBoQm0wNER4ZmhsbXlrUTdPaFNaUWx5V1djUlU1T0QxT0tvd2JTR0xKaWd3UG1ULXktSHBRenhKMG9Td0ZvZllrY2tYUU90NFYyUWo2SHFxWg?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="제주대 지식재산 전문인력 양성 중점대학사업 평가 ‘우수’ - 뉴스N제주 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="기독일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ndGEydXVqanFuZE5KSVQweTZudUVYUlBIMUJ1WGxjbnlCY1Z0aEFqMk01RzdKYkZLRkpMRHRyTFlROGdQeFN4U1Z3Z0lUcGRSZDhTMElvWdIBXEFVX3lxTE9lbEFIRHE5WktKbENSbnlCS0tOMC1EaC1rSUJfbEdwVllKYlRvaThha2J6cTJnd1FSdVByejA3LU16WFF4ZDFJRDJEWGZCczBMZjRyRElfZU12UlQx?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">“그래서, 어떻게 세상을 바꿀 건데?”… 한동대 김용우 학생, 글로컬대학 성과 공모전 대상 - 기독일보</a>
+      <p class="article-card__desc">“그래서, 어떻게 세상을 바꿀 건데?”… 한동대 김용우 학생, 글로컬대학 성과 공모전 대상  기독일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">기독일보</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ndGEydXVqanFuZE5KSVQweTZudUVYUlBIMUJ1WGxjbnlCY1Z0aEFqMk01RzdKYkZLRkpMRHRyTFlROGdQeFN4U1Z3Z0lUcGRSZDhTMElvWdIBXEFVX3lxTE9lbEFIRHE5WktKbENSbnlCS0tOMC1EaC1rSUJfbEdwVllKYlRvaThha2J6cTJnd1FSdVByejA3LU16WFF4ZDFJRDJEWGZCczBMZjRyRElfZU12UlQx?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="“그래서, 어떻게 세상을 바꿀 건데?”… 한동대 김용우 학생, 글로컬대학 성과 공모전 대상 - 기독일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스웍스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1xdkwyeUFSd05zRjRGbWFibU1zb3RXSmE0N01Ndm8tcHZWdVNweUcyT0l0MmZDbVJfbWFWR1gtWHJIVFhBcFBjSEFGTENPREh5eXhGd2l6cUQxS3lzTlpETFg1S1RfcF9oelhXdjE0VdIBc0FVX3lxTE0tTkdZSncxOXpGRk41VFFNOG9UdHlmQjdvaXNYSzNQeVZTU19CMmRBN1liZWZUaHhzbERObnk3UlNKcEJyX3BydEc0MDVSOXhkQlhMdTBYYmVscFFySlNlNUI5NTJ2UTNVZUI1V2U4eXRQbkk?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">'탄핵 규탄' 대학 20곳…동국·경북·전북대 총회 줄줄이 예정 - 뉴스웍스</a>
+      <p class="article-card__desc">'탄핵 규탄' 대학 20곳…동국·경북·전북대 총회 줄줄이 예정  뉴스웍스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스웍스</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1xdkwyeUFSd05zRjRGbWFibU1zb3RXSmE0N01Ndm8tcHZWdVNweUcyT0l0MmZDbVJfbWFWR1gtWHJIVFhBcFBjSEFGTENPREh5eXhGd2l6cUQxS3lzTlpETFg1S1RfcF9oelhXdjE0VdIBc0FVX3lxTE0tTkdZSncxOXpGRk41VFFNOG9UdHlmQjdvaXNYSzNQeVZTU19CMmRBN1liZWZUaHhzbERObnk3UlNKcEJyX3BydEc0MDVSOXhkQlhMdTBYYmVscFFySlNlNUI5NTJ2UTNVZUI1V2U4eXRQbkk?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="'탄핵 규탄' 대학 20곳…동국·경북·전북대 총회 줄줄이 예정 - 뉴스웍스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="대학지성 In&amp;Out">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1ON3c3OENUTTJlS0dtdGxmQVd1N1Fjcl9EdU5LOHVaMkEtT2d0X1RQWGtTc1FZMWpaekVHNzJrdlRKUXZ3aGZQQTBabUJsb2YtNjdVekVUSlNYT0hpUVdxcnF0OUUzbGpyWmZWUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">세 가지 인문학: AI 시대, ‘인문학’의 재구성을 위한 모색 - 대학지성 In&amp;Out</a>
+      <p class="article-card__desc">세 가지 인문학: AI 시대, ‘인문학’의 재구성을 위한 모색  대학지성 In Out</p>
+      <div class="article-card__meta">
+        <span class="badge-source">대학지성 In&amp;Out</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1ON3c3OENUTTJlS0dtdGxmQVd1N1Fjcl9EdU5LOHVaMkEtT2d0X1RQWGtTc1FZMWpaekVHNzJrdlRKUXZ3aGZQQTBabUJsb2YtNjdVekVUSlNYT0hpUVdxcnF0OUUzbGpyWmZWUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="세 가지 인문학: AI 시대, ‘인문학’의 재구성을 위한 모색 - 대학지성 In&amp;Out 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="보안뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1UZW1sZzVYSXd0YnlGQ3REZUlBNmpnRkFsSFpEdE5WTlJlcnhickJrcHJaZ1ZFVENucFNlck9GdHpjU2VlY1ZyZExDbWtJaFItdV9Id1kwT0NCOWFrX0FEVEc1RmhZa1hsQWJB?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수 - 보안뉴스</a>
+      <p class="article-card__desc">중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수  보안뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">보안뉴스</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1UZW1sZzVYSXd0YnlGQ3REZUlBNmpnRkFsSFpEdE5WTlJlcnhickJrcHJaZ1ZFVENucFNlck9GdHpjU2VlY1ZyZExDbWtJaFItdV9Id1kwT0NCOWFrX0FEVEc1RmhZa1hsQWJB?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수 - 보안뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="MHN스포츠">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tU2pMcGZfckcteFFLd0VGQ2lpM2pPMFIta0h0U21ZYWpaampKaTFEQVFsYW5vLVA0UzRXS3lOdlgxbXU0alBhNUpWalFabTFZYlhVV3ZUWXYtM2wzREs0UVZvNA?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">‘한국 ‘스포츠 유학생들’ 비상’…美 대학스포츠, 외국인 선수 20%로 제한 추진 - MHN스포츠</a>
+      <p class="article-card__desc">‘한국 ‘스포츠 유학생들’ 비상’…美 대학스포츠, 외국인 선수 20%로 제한 추진  MHN스포츠</p>
+      <div class="article-card__meta">
+        <span class="badge-source">MHN스포츠</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tU2pMcGZfckcteFFLd0VGQ2lpM2pPMFIta0h0U21ZYWpaampKaTFEQVFsYW5vLVA0UzRXS3lOdlgxbXU0alBhNUpWalFabTFZYlhVV3ZUWXYtM2wzREs0UVZvNA?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="‘한국 ‘스포츠 유학생들’ 비상’…美 대학스포츠, 외국인 선수 20%로 제한 추진 - MHN스포츠 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국AI부동산신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE52Vk9GWWF1Ri1VTDJmVWZVZGJwTlItN1Fqd1J1bUVGZzZPeUhBY0hITnRhM1k4dllybHJSOERhODJuY0J1TEc1Yms2Tkw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">카카오 임팩트재단, 대학서 '돕는 기술' 108개 - 한국AI부동산신문</a>
+      <p class="article-card__desc">카카오 임팩트재단, 대학서 '돕는 기술' 108개  한국AI부동산신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국AI부동산신문</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE52Vk9GWWF1Ri1VTDJmVWZVZGJwTlItN1Fqd1J1bUVGZzZPeUhBY0hITnRhM1k4dllybHJSOERhODJuY0J1TEc1Yms2Tkw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="카카오 임팩트재단, 대학서 '돕는 기술' 108개 - 한국AI부동산신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="채널A">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjLXNCb1EtMTZYNjhJM2JVVUNiZTF2Y3pSUjh5NExnNlM1dExZQXliMUwxTkI1U3BHa2tnQmdabVZ5ck10dUFpZl9sX21TbTg3YXVXWk1lYk53MHoyZUHSAWNBVV95cUxPQVY0S21jWDRvSG01cVNPYjVWYjEwOVlPYUtvUldOY1VieWFmY0Z1dGhFRDlCbGwtcm1DRnZTbnR5TEZWSUo4c04ySzEzdS13dXBic3JleE9PTDRVWEpCTV9OMTg?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">계속되는 대학가 ’탄핵규탄’…주말부터 동국·경북·전북대 등 총회 - 채널A</a>
+      <p class="article-card__desc">계속되는 대학가 ’탄핵규탄’…주말부터 동국·경북·전북대 등 총회  채널A</p>
+      <div class="article-card__meta">
+        <span class="badge-source">채널A</span>
+        <span class="article-date">2026-12-26</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjLXNCb1EtMTZYNjhJM2JVVUNiZTF2Y3pSUjh5NExnNlM1dExZQXliMUwxTkI1U3BHa2tnQmdabVZ5ck10dUFpZl9sX21TbTg3YXVXWk1lYk53MHoyZUHSAWNBVV95cUxPQVY0S21jWDRvSG01cVNPYjVWYjEwOVlPYUtvUldOY1VieWFmY0Z1dGhFRDlCbGwtcm1DRnZTbnR5TEZWSUo4c04ySzEzdS13dXBic3JleE9PTDRVWEpCTV9OMTg?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="계속되는 대학가 ’탄핵규탄’…주말부터 동국·경북·전북대 등 총회 - 채널A 읽기">&#8599;</a>
+  </div>
+</article></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span class="site-footer__text">© 대학 기사 아카이브</span>
+    <span class="site-footer__text">총 <strong>18889</strong>개 기사 보관</span>
+  </div>
+</footer>
+
+<script>
+function goToDate(val) {
+  if (val) window.location.href = './' + val + '.html';
+}
+function filterBy(btn) {
+  var src = btn.dataset.src;
+  var cards = document.querySelectorAll('.article-card');
+  var count = 0;
+  cards.forEach(function(c) {
+    var show = !src || c.dataset.source === src;
+    c.style.display = show ? '' : 'none';
+    if (show) count++;
+  });
+  document.querySelectorAll('.filter-chip').forEach(function(c) {
+    c.classList.remove('filter-chip--active');
+  });
+  btn.classList.add('filter-chip--active');
+  document.getElementById('sub-count').textContent = count + '건';
+  document.getElementById('hero-count').textContent = count + '건의 기사';
+}
+</script>
+</body>
+</html>
