@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026년 12월 27일 — 대학 기사 아카이브</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="./static/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="g-nav" role="navigation" aria-label="전역 내비게이션">
+  <div class="g-nav__inner">
+    <a href="./index.html" class="g-nav__brand">대학 기사 아카이브</a>
+    <div class="g-nav__right">
+      <span class="g-nav__count">총 <strong>18957</strong>개</span>
+      <a href="./search.html" class="g-nav__icon-btn" title="검색" aria-label="검색">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <path d="M10 6.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zm-.687 3.02a4.5 4.5 0 1 1 .707-.707l2.834 2.833a.5.5 0 0 1-.708.708L9.313 9.52z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="s-nav" role="navigation" aria-label="날짜 내비게이션">
+  <div class="s-nav__inner">
+    <div class="s-nav__date-group">
+      <a href="./2026-12-26.html" class="s-nav__arrow" aria-label="이전 날">&#8592;</a>
+      <label class="date-pick-wrap" aria-label="날짜 선택">
+        <span class="s-nav__label">2026년 12월 27일</span>
+        <input type="date" value="2026-12-27" onchange="goToDate(this.value)" aria-label="날짜 선택">
+      </label>
+      <span class="s-nav__arrow s-nav__arrow--off" aria-hidden="true">&#8594;</span>
+      <label class="date-pick-wrap" aria-label="달력으로 날짜 선택">
+        <span class="date-pick-badge">&#128197; 날짜 선택</span>
+        <input type="date" value="2026-12-27" onchange="goToDate(this.value)" aria-label="달력 날짜 선택">
+      </label>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="hero-tile" aria-label="키워드">
+    <div class="hero-tile__inner">
+      <p class="hero-tile__eyebrow">키워드</p>
+      <h1 class="hero-tile__headline">대학</h1>
+      <p class="hero-tile__tagline" id="hero-count">19건의 기사</p>
+      <p class="hero-tile__sub">2026년 12월 27일 기준</p>
+    </div>
+  </section>
+
+  <section class="content-tile">
+    <div class="content-tile__inner">
+      <div class="section-header">
+        <div>
+          <h2 class="section-header__title">2026년 12월 27일</h2>
+          <p class="section-header__subtitle" id="sub-count">19건</p>
+        </div>
+        <div class="date-chips" role="navigation" aria-label="최근 수집일">
+          <a href="./2026-12-27.html" class="date-chip date-chip--active">2026-12-27</a><a href="./2026-12-26.html" class="date-chip">2026-12-26</a><a href="./2026-12-25.html" class="date-chip">2026-12-25</a><a href="./2026-12-24.html" class="date-chip">2026-12-24</a><a href="./2026-12-23.html" class="date-chip">2026-12-23</a><a href="./2026-12-22.html" class="date-chip">2026-12-22</a><a href="./2026-12-21.html" class="date-chip">2026-12-21</a><a href="./2026-12-20.html" class="date-chip">2026-12-20</a>
+        </div>
+      </div>
+      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">19</span></button><button type="button" class="filter-chip" data-src="KBC광주방송" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">KBC광주방송</button><button type="button" class="filter-chip" data-src="경북도민일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경북도민일보</button><button type="button" class="filter-chip" data-src="국제신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">국제신문</button><button type="button" class="filter-chip" data-src="글로벌이코노믹" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">글로벌이코노믹</button><button type="button" class="filter-chip" data-src="뉴스웍스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스웍스</button><button type="button" class="filter-chip" data-src="뉴스핌" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴스핌</button><button type="button" class="filter-chip" data-src="뉴시스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴시스</button><button type="button" class="filter-chip" data-src="매일일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">매일일보</button><button type="button" class="filter-chip" data-src="머니투데이" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">머니투데이</button><button type="button" class="filter-chip" data-src="법률방송뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">법률방송뉴스</button><button type="button" class="filter-chip" data-src="세명일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">세명일보</button><button type="button" class="filter-chip" data-src="스페셜타임스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">스페셜타임스</button><button type="button" class="filter-chip" data-src="신아일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">신아일보</button><button type="button" class="filter-chip" data-src="전국매일신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전국매일신문</button><button type="button" class="filter-chip" data-src="파이낸셜뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">파이낸셜뉴스</button><button type="button" class="filter-chip" data-src="팝콘뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">팝콘뉴스</button><button type="button" class="filter-chip" data-src="한겨레" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한겨레</button><button type="button" class="filter-chip" data-src="한국경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국경제</button></div>
+      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="세명일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE01bG5PTVdHYTc4VHBvVmdJU0tZZFhXVjhEWnZNZkZKNVNUMzRYVzRCTklKS2M5RjAweUE4ZXZFS01lNkZBbW5kdFJkOGxjcXc4TE1WT2k0ak5mdVh6TEQ2bDVNcEFqakQ3dndzMUY1ZFc?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대구공업대 대학혁신지원사업단, 국민체력100 파트너스 사업 ‘우수시설’ - 세명일보</a>
+      <p class="article-card__desc">대구공업대 대학혁신지원사업단, 국민체력100 파트너스 사업 ‘우수시설’  세명일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">세명일보</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE01bG5PTVdHYTc4VHBvVmdJU0tZZFhXVjhEWnZNZkZKNVNUMzRYVzRCTklKS2M5RjAweUE4ZXZFS01lNkZBbW5kdFJkOGxjcXc4TE1WT2k0ak5mdVh6TEQ2bDVNcEFqakQ3dndzMUY1ZFc?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대구공업대 대학혁신지원사업단, 국민체력100 파트너스 사업 ‘우수시설’ - 세명일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="매일일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFY3p2UG1VQ2x2WVJHQ0JqWlNSek5iZ0ZYQjBkcms3UGFhMmpnR0ZmRTIyWnA2Nk1STnZCblZGZC1aV1l3RkpCWkFEMkZSLVpFejA2N3d4YUFKVTRJSjR2bUdNb0U?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">'탄핵 규탄' 결의 대학 22곳으로 늘어…중고생 집회도 - 매일일보</a>
+      <p class="article-card__desc">'탄핵 규탄' 결의 대학 22곳으로 늘어…중고생 집회도  매일일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">매일일보</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFY3p2UG1VQ2x2WVJHQ0JqWlNSek5iZ0ZYQjBkcms3UGFhMmpnR0ZmRTIyWnA2Nk1STnZCblZGZC1aV1l3RkpCWkFEMkZSLVpFejA2N3d4YUFKVTRJSjR2bUdNb0U?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="'탄핵 규탄' 결의 대학 22곳으로 늘어…중고생 집회도 - 매일일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RSGtXaEw4a2Z2bnl2QUpVODA0R0dfbXA0aWx6SnRySHB0ZFhHa2VibUE5QnhYVkQwX3hnWWpMU2xzcUhTMkRXZUxLWEs2elVnSkZZYjhhNGZ0dw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">조희대 탄핵소추 규탄 대학 22곳으로…30여곳 학생총회 예고 - 한국경제</a>
+      <p class="article-card__desc">조희대 탄핵소추 규탄 대학 22곳으로…30여곳 학생총회 예고  한국경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국경제</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RSGtXaEw4a2Z2bnl2QUpVODA0R0dfbXA0aWx6SnRySHB0ZFhHa2VibUE5QnhYVkQwX3hnWWpMU2xzcUhTMkRXZUxLWEs2elVnSkZZYjhhNGZ0dw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="조희대 탄핵소추 규탄 대학 22곳으로…30여곳 학생총회 예고 - 한국경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="신아일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0wSUEwVWs4YVZLWjJ0NDlia041TlJCWDRKWVZLRW9QYXZWbXdfVWxiVWE3bU14cnBCWXZkR3dqSFRmVmJOdDNoRlRRTnhBZWdMUzdMbE9Eb1l0ZzBDdFlmN1dFVjNTS3BKTGFKeU95Rzk?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">조희대 탄핵 규탄 대학 22곳으로 확대…중고생도 국회 앞 '교복행진' - 신아일보</a>
+      <p class="article-card__desc">조희대 탄핵 규탄 대학 22곳으로 확대…중고생도 국회 앞 '교복행진'  신아일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">신아일보</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE0wSUEwVWs4YVZLWjJ0NDlia041TlJCWDRKWVZLRW9QYXZWbXdfVWxiVWE3bU14cnBCWXZkR3dqSFRmVmJOdDNoRlRRTnhBZWdMUzdMbE9Eb1l0ZzBDdFlmN1dFVjNTS3BKTGFKeU95Rzk?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="조희대 탄핵 규탄 대학 22곳으로 확대…중고생도 국회 앞 '교복행진' - 신아일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스웍스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9Rekl5M3V2NDNjNi1xeHFWSFFqTkRtejZLVDdUN21pbVh3NzYxZXpLc1I0VWtpNU1KZklGcnlwOVpoN3FJck9yRWdsQkpxX1c4OGxia2dGbEV4b0t2QVUzV2N2Y2FEaTVBSndDbGRad9IBc0FVX3lxTFAybFQ1Z0dySlNkaldVb2daSnowcHFvdmpZNEp1M1gwa3B3YVlzUm1UdE03Vjc3NzF0UkQyY1pLNGZtSTVCdXZJWHIteVZwcVNFZUdFNnlLNndsRWhqQjFoeHlPUmhRaU54OTVLZnZEeWtyVTQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">조희대 탄핵 규탄 대학 22곳으로…청소년도 여의도 행진 예고 - 뉴스웍스</a>
+      <p class="article-card__desc">조희대 탄핵 규탄 대학 22곳으로…청소년도 여의도 행진 예고  뉴스웍스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스웍스</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9Rekl5M3V2NDNjNi1xeHFWSFFqTkRtejZLVDdUN21pbVh3NzYxZXpLc1I0VWtpNU1KZklGcnlwOVpoN3FJck9yRWdsQkpxX1c4OGxia2dGbEV4b0t2QVUzV2N2Y2FEaTVBSndDbGRad9IBc0FVX3lxTFAybFQ1Z0dySlNkaldVb2daSnowcHFvdmpZNEp1M1gwa3B3YVlzUm1UdE03Vjc3NzF0UkQyY1pLNGZtSTVCdXZJWHIteVZwcVNFZUdFNnlLNndsRWhqQjFoeHlPUmhRaU54OTVLZnZEeWtyVTQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="조희대 탄핵 규탄 대학 22곳으로…청소년도 여의도 행진 예고 - 뉴스웍스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="국제신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZkk4NWYybWNDVWV1d21BOHJjTGNlaEx6cXFRUm94NGpFZDVwQ2dGN3FNeUxfOGdHY256cDllTER1WUt3M2xxLTlxWkQ1VzhZMGZiVjhKUF9yRVdhb0NwYUVsMDYzM2UxelNNUlFTQlU5dVVpM0hUYTVJbVdRNGtuallEOWcyc3k5TVE0?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">‘탄핵규탄’ 결의 대학 22곳으로 늘었다, 이날 중고생 집회도 진행 - 국제신문</a>
+      <p class="article-card__desc">‘탄핵규탄’ 결의 대학 22곳으로 늘었다, 이날 중고생 집회도 진행  국제신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">국제신문</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZkk4NWYybWNDVWV1d21BOHJjTGNlaEx6cXFRUm94NGpFZDVwQ2dGN3FNeUxfOGdHY256cDllTER1WUt3M2xxLTlxWkQ1VzhZMGZiVjhKUF9yRVdhb0NwYUVsMDYzM2UxelNNUlFTQlU5dVVpM0hUYTVJbVdRNGtuallEOWcyc3k5TVE0?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="‘탄핵규탄’ 결의 대학 22곳으로 늘었다, 이날 중고생 집회도 진행 - 국제신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경북도민일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBCODZ1X2d1V2ZvNFVGMnFHWW4wdzVNdkM3S2xsWWdLU3RlVWc0cElCTUtYRUpkekdQREEyUlRNZi0ybGJuTHBVaElKMkdPckl3aEdmc3dpd1EwcTdEQUxJRlNGTW5yV2RFZmc?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">동국대·DGIST도 曺 탄핵 규탄 결의…전국 대학 22곳으로 늘어 - 경북도민일보</a>
+      <p class="article-card__desc">동국대·DGIST도 曺 탄핵 규탄 결의…전국 대학 22곳으로 늘어  경북도민일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경북도민일보</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBCODZ1X2d1V2ZvNFVGMnFHWW4wdzVNdkM3S2xsWWdLU3RlVWc0cElCTUtYRUpkekdQREEyUlRNZi0ybGJuTHBVaElKMkdPckl3aEdmc3dpd1EwcTdEQUxJRlNGTW5yV2RFZmc?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="동국대·DGIST도 曺 탄핵 규탄 결의…전국 대학 22곳으로 늘어 - 경북도민일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스핌">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE40d2NQTFBDRUdtNjlIblhiTHU2b1N1ZDRieVFzVXZkS0JMcU51Z1pLc1B2RUIybDYxdWcwNmNqYUI2TlVLb01FWWdEV182Rl84SFQ1ZFBKQVFiaHQz?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">동국대·디지스트 '조희대 탄핵 규탄' 가세...22개 대학으로 늘어 - 뉴스핌</a>
+      <p class="article-card__desc">동국대·디지스트 '조희대 탄핵 규탄' 가세...22개 대학으로 늘어  뉴스핌</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스핌</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE40d2NQTFBDRUdtNjlIblhiTHU2b1N1ZDRieVFzVXZkS0JMcU51Z1pLc1B2RUIybDYxdWcwNmNqYUI2TlVLb01FWWdEV182Rl84SFQ1ZFBKQVFiaHQz?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="동국대·디지스트 '조희대 탄핵 규탄' 가세...22개 대학으로 늘어 - 뉴스핌 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="KBC광주방송">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lRmNJb3pVbnY4bUFtOTBMWXh2bl9GdkxvOFFxMHBDYWdscGFlQXFQOTJ4d2FIY1JnTm5JUjdPWDlfUXZfc1BJNklkY2lfeU5rSVhPaVVrQ2g2aXBUQjRVMA?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">조희대 탄핵 규탄 결의 대학 22곳으로 확대…전국 대학가 확산 - KBC광주방송</a>
+      <p class="article-card__desc">조희대 탄핵 규탄 결의 대학 22곳으로 확대…전국 대학가 확산  KBC광주방송</p>
+      <div class="article-card__meta">
+        <span class="badge-source">KBC광주방송</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lRmNJb3pVbnY4bUFtOTBMWXh2bl9GdkxvOFFxMHBDYWdscGFlQXFQOTJ4d2FIY1JnTm5JUjdPWDlfUXZfc1BJNklkY2lfeU5rSVhPaVVrQ2g2aXBUQjRVMA?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="조희대 탄핵 규탄 결의 대학 22곳으로 확대…전국 대학가 확산 - KBC광주방송 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="전국매일신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9KVDJpc2p5bC1oaWF0ZXYxdFl0VHVsV2drdkt1eTJmdnpTaXd0anBGZzRyNDNaXzE4OUR1Z1pfSmFnMnJSODBTVlFqbTNRY1VSVm9Sa3E3QUtxZW5OTWNKZnhtMGF4UUJRUmFQdjF3?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">조희대 탄핵 규탄 대학 22곳으로 확대…학생총회 잇따라 - 전국매일신문</a>
+      <p class="article-card__desc">조희대 탄핵 규탄 대학 22곳으로 확대…학생총회 잇따라  전국매일신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">전국매일신문</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9KVDJpc2p5bC1oaWF0ZXYxdFl0VHVsV2drdkt1eTJmdnpTaXd0anBGZzRyNDNaXzE4OUR1Z1pfSmFnMnJSODBTVlFqbTNRY1VSVm9Sa3E3QUtxZW5OTWNKZnhtMGF4UUJRUmFQdjF3?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="조희대 탄핵 규탄 대학 22곳으로 확대…학생총회 잇따라 - 전국매일신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="글로벌이코노믹">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkFBV2FwNXI2aHVhWFFvWm1WNXY5M2VMNmh3Z3BLbERvMEhIM0xFaUlaUTR3elZKbGtJcFNWWUhMcEZoY0U5NWthZUpRWnJ6WkkwaDFYRHRwWHJydUIxdTc3SVN1Z2ducEZ1R2VEbGNnZ2tNSnRsR09YSUdvb3ZsLTlEdVc2UQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학가 조희대 탄핵 규탄 확산…학생총회 채택 대학 '22곳' - 글로벌이코노믹</a>
+      <p class="article-card__desc">대학가 조희대 탄핵 규탄 확산…학생총회 채택 대학 '22곳'  글로벌이코노믹</p>
+      <div class="article-card__meta">
+        <span class="badge-source">글로벌이코노믹</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQVkFBV2FwNXI2aHVhWFFvWm1WNXY5M2VMNmh3Z3BLbERvMEhIM0xFaUlaUTR3elZKbGtJcFNWWUhMcEZoY0U5NWthZUpRWnJ6WkkwaDFYRHRwWHJydUIxdTc3SVN1Z2ducEZ1R2VEbGNnZ2tNSnRsR09YSUdvb3ZsLTlEdVc2UQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학가 조희대 탄핵 규탄 확산…학생총회 채택 대학 '22곳' - 글로벌이코노믹 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="파이낸셜뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnSjlfY2ZoOXRNNFdNYUlaWW4yNU9SQWRkR2g4ZDNlYVBfX1g4TUNfUDFCWHhhU0Y5OVVVcHAxcUx3MF9WRE1LMXY4aVR0N25GUTBMSDVHcW1zQQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">조희대 탄핵 규탄 대학 22곳으로⋯중고생도 국회 앞 집회 - 파이낸셜뉴스</a>
+      <p class="article-card__desc">조희대 탄핵 규탄 대학 22곳으로⋯중고생도 국회 앞 집회  파이낸셜뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">파이낸셜뉴스</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnSjlfY2ZoOXRNNFdNYUlaWW4yNU9SQWRkR2g4ZDNlYVBfX1g4TUNfUDFCWHhhU0Y5OVVVcHAxcUx3MF9WRE1LMXY4aVR0N25GUTBMSDVHcW1zQQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="조희대 탄핵 규탄 대학 22곳으로⋯중고생도 국회 앞 집회 - 파이낸셜뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="팝콘뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBzWHFSdTZ3dnYtVWVua0U3U005eEp1NHBwRDNkbHVSRjlubUQ0NDRJcTBfWmFyNG5INWVuSUpyTjBzX2U0YVNvVURFLWpQUENMWHNEQVZXQWtiVGhCY3NIazN5eDlrSVQ0NjIyTk9hTdIBckFVX3lxTE5Gdk56TXJaN1EwNndvd2g2VTkzYlRDa0Z1ak9zV2o2YTNGRktJT05XaFdjY1A5bGRUcEdJdURwNTNYU3dBUUJ0QkVlNTd0NFhyZFo1eHVFUTh4X05tS01mSU5JVWZjZm9xREVIc1ZuNnhTUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">수도권 대학 진학 앞둔 농업인 가정 청년들, 용산 기숙사 문 열린다 - 팝콘뉴스</a>
+      <p class="article-card__desc">수도권 대학 진학 앞둔 농업인 가정 청년들, 용산 기숙사 문 열린다  팝콘뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">팝콘뉴스</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBzWHFSdTZ3dnYtVWVua0U3U005eEp1NHBwRDNkbHVSRjlubUQ0NDRJcTBfWmFyNG5INWVuSUpyTjBzX2U0YVNvVURFLWpQUENMWHNEQVZXQWtiVGhCY3NIazN5eDlrSVQ0NjIyTk9hTdIBckFVX3lxTE5Gdk56TXJaN1EwNndvd2g2VTkzYlRDa0Z1ak9zV2o2YTNGRktJT05XaFdjY1A5bGRUcEdJdURwNTNYU3dBUUJ0QkVlNTd0NFhyZFo1eHVFUTh4X05tS01mSU5JVWZjZm9xREVIc1ZuNnhTUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="수도권 대학 진학 앞둔 농업인 가정 청년들, 용산 기숙사 문 열린다 - 팝콘뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴시스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE52T0I0eGREaW9FRnQzQUtZUjN2Y3VqQ0xVN2h3MXk0NUJjdUo0RUp0N0JGZ0RMb25zTW5BbWJOT0Z3clZJMk9MNUd2anJDYnUwaFZmUE1JU1lXRG1ENjFTbdIBeEFVX3lxTE82RGlvNm1mNGcyUkpSbjg4ODlJMjVENVBSeDZWblMxSUU3NlJyMEFFSEZHWW1NUHgwV2ZrV2pxZVF2N3J4d3lNTlotaG0wY0h2YkpXUmZwc1czNHBHSXNtM2pMMVNmSVE5UkxkeXpVbllxN0tDdHY5YQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">하이닉스맨에게 배우고 장비 직접 다룬다…반도체 인재 요람된 대학 - 뉴시스</a>
+      <p class="article-card__desc">하이닉스맨에게 배우고 장비 직접 다룬다…반도체 인재 요람된 대학  뉴시스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴시스</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE52T0I0eGREaW9FRnQzQUtZUjN2Y3VqQ0xVN2h3MXk0NUJjdUo0RUp0N0JGZ0RMb25zTW5BbWJOT0Z3clZJMk9MNUd2anJDYnUwaFZmUE1JU1lXRG1ENjFTbdIBeEFVX3lxTE82RGlvNm1mNGcyUkpSbjg4ODlJMjVENVBSeDZWblMxSUU3NlJyMEFFSEZHWW1NUHgwV2ZrV2pxZVF2N3J4d3lNTlotaG0wY0h2YkpXUmZwc1czNHBHSXNtM2pMMVNmSVE5UkxkeXpVbllxN0tDdHY5YQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="하이닉스맨에게 배우고 장비 직접 다룬다…반도체 인재 요람된 대학 - 뉴시스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="법률방송뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mb2F2LTBaa1RkZ1RHMmU3dTJCLWxVbW5LMW9TRFdpOFQwX2ZjUUpuUm9pNUFlTGRLMlhIVTl3amwzM2Yxb3NKQ216RGYydU5ia2hVRkYxZm8yc0F4emZkYm9hWWE?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학 22곳 학생총회 &quot;대법원장 탄핵소추 규탄&quot;... 29일 헌재 첫 변론준비기일 - 법률방송뉴스</a>
+      <p class="article-card__desc">대학 22곳 학생총회 &quot;대법원장 탄핵소추 규탄&quot;... 29일 헌재 첫 변론준비기일  법률방송뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">법률방송뉴스</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mb2F2LTBaa1RkZ1RHMmU3dTJCLWxVbW5LMW9TRFdpOFQwX2ZjUUpuUm9pNUFlTGRLMlhIVTl3amwzM2Yxb3NKQ216RGYydU5ia2hVRkYxZm8yc0F4emZkYm9hWWE?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학 22곳 학생총회 &quot;대법원장 탄핵소추 규탄&quot;... 29일 헌재 첫 변론준비기일 - 법률방송뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한겨레">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9zcUdYS05vcll5ZTVxUlBkNGVYSW1OZ1p1ejJZZjBYNWdqU1lSTG0ydWhhRTVlZUgwRkFFVi03TFdxejVrc2JfN01xQXFHQ1ZwZlhpZHRreHdXZTNxMWtkMDFxc0xvSGtqNXJoTDBjVGhPdw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회 - 한겨레</a>
+      <p class="article-card__desc">은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회  한겨레</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한겨레</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9zcUdYS05vcll5ZTVxUlBkNGVYSW1OZ1p1ejJZZjBYNWdqU1lSTG0ydWhhRTVlZUgwRkFFVi03TFdxejVrc2JfN01xQXFHQ1ZwZlhpZHRreHdXZTNxMWtkMDFxc0xvSGtqNXJoTDBjVGhPdw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회 - 한겨레 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="머니투데이">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE54eUNwUExLcnkyNzA3d1lFMy12VWtaSDFHUjV0LW5LX1dxRk5qbGRMeHBCdVJCMzFyM0NOcjVnbWROdHlxTmtJbXU4SWJDVGNoZktaeGlSWHR1dXhWaEZWRlQxVHV4RjViNVVN0gFwQVVfeXFMUFJVZE44QnlKcHZYQ2N3ODE5V21XcDRNUVhIT0g3OENSNDV2QjFwNkxfR0dxdDM0NGNwZHBLZF90X3pGTkxERVNUQVpNOGxFaE9sZE9YVDhoRTRNZExGUXRKQWd1VjJ2SU5PVUtsc2g3SQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대학 탄핵 반대에 역사강사 온도차 &quot;방향성 잘못&quot;vs&quot;하늘의 뜻&quot; - 머니투데이</a>
+      <p class="article-card__desc">대학 탄핵 반대에 역사강사 온도차 &quot;방향성 잘못&quot;vs&quot;하늘의 뜻&quot;  머니투데이</p>
+      <div class="article-card__meta">
+        <span class="badge-source">머니투데이</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE54eUNwUExLcnkyNzA3d1lFMy12VWtaSDFHUjV0LW5LX1dxRk5qbGRMeHBCdVJCMzFyM0NOcjVnbWROdHlxTmtJbXU4SWJDVGNoZktaeGlSWHR1dXhWaEZWRlQxVHV4RjViNVVN0gFwQVVfeXFMUFJVZE44QnlKcHZYQ2N3ODE5V21XcDRNUVhIT0g3OENSNDV2QjFwNkxfR0dxdDM0NGNwZHBLZF90X3pGTkxERVNUQVpNOGxFaE9sZE9YVDhoRTRNZExGUXRKQWd1VjJ2SU5PVUtsc2g3SQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대학 탄핵 반대에 역사강사 온도차 &quot;방향성 잘못&quot;vs&quot;하늘의 뜻&quot; - 머니투데이 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="스페셜타임스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1uOEhmYTJKRl9hRFN5VGtmb3FFR1dGdFB3STZTSmhQQkMyanhJUG1zOG85eEpuRlpyeWVaWFM4SFh1U1ctakFLbm8zNzVLUTJ4RTBpdW5zN3k1QV9vejJDR280ODVTTThMVW5FSWx5SW9tSkU?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">조희대 탄핵 규탄 결의 대학 22곳으로 늘어…중고생도 여의도 행진 예고 - 스페셜타임스</a>
+      <p class="article-card__desc">조희대 탄핵 규탄 결의 대학 22곳으로 늘어…중고생도 여의도 행진 예고  스페셜타임스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">스페셜타임스</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1uOEhmYTJKRl9hRFN5VGtmb3FFR1dGdFB3STZTSmhQQkMyanhJUG1zOG85eEpuRlpyeWVaWFM4SFh1U1ctakFLbm8zNzVLUTJ4RTBpdW5zN3k1QV9vejJDR280ODVTTThMVW5FSWx5SW9tSkU?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="조희대 탄핵 규탄 결의 대학 22곳으로 늘어…중고생도 여의도 행진 예고 - 스페셜타임스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴스핌">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1abTdoenlvWnN4bTBLcXpVTHI0MTdQSXlpYjA3T0J1UDROM1VKWHJzc0JKUERGVURVMWprVzloLURBT1VfeUJiaEpJLXBUWmRtb1AtQkgxV1VRZjZp?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">동국대·디지스트 '조희대 탄핵 규탄' 가세...22개 대학으로 늘어 - 뉴스핌</a>
+      <p class="article-card__desc">동국대·디지스트 '조희대 탄핵 규탄' 가세...22개 대학으로 늘어  뉴스핌</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴스핌</span>
+        <span class="article-date">2026-12-27</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1abTdoenlvWnN4bTBLcXpVTHI0MTdQSXlpYjA3T0J1UDROM1VKWHJzc0JKUERGVURVMWprVzloLURBT1VfeUJiaEpJLXBUWmRtb1AtQkgxV1VRZjZp?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="동국대·디지스트 '조희대 탄핵 규탄' 가세...22개 대학으로 늘어 - 뉴스핌 읽기">&#8599;</a>
+  </div>
+</article></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span class="site-footer__text">© 대학 기사 아카이브</span>
+    <span class="site-footer__text">총 <strong>18957</strong>개 기사 보관</span>
+  </div>
+</footer>
+
+<script>
+function goToDate(val) {
+  if (val) window.location.href = './' + val + '.html';
+}
+function filterBy(btn) {
+  var src = btn.dataset.src;
+  var cards = document.querySelectorAll('.article-card');
+  var count = 0;
+  cards.forEach(function(c) {
+    var show = !src || c.dataset.source === src;
+    c.style.display = show ? '' : 'none';
+    if (show) count++;
+  });
+  document.querySelectorAll('.filter-chip').forEach(function(c) {
+    c.classList.remove('filter-chip--active');
+  });
+  btn.classList.add('filter-chip--active');
+  document.getElementById('sub-count').textContent = count + '건';
+  document.getElementById('hero-count').textContent = count + '건의 기사';
+}
+</script>
+</body>
+</html>
