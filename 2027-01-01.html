@@ -15,7 +15,7 @@
   <div class="g-nav__inner">
     <a href="./index.html" class="g-nav__brand">대학 기사 아카이브</a>
     <div class="g-nav__right">
-      <span class="g-nav__count">총 <strong>19254</strong>개</span>
+      <span class="g-nav__count">총 <strong>19304</strong>개</span>
       <a href="./search.html" class="g-nav__icon-btn" title="검색" aria-label="검색">
         <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
           <path d="M10 6.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zm-.687 3.02a4.5 4.5 0 1 1 .707-.707l2.834 2.833a.5.5 0 0 1-.708.708L9.313 9.52z" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"/>
@@ -33,7 +33,7 @@
         <span class="s-nav__label">2027년 1월 1일</span>
         <input type="date" value="2027-01-01" onchange="goToDate(this.value)" aria-label="날짜 선택">
       </label>
-      <span class="s-nav__arrow s-nav__arrow--off" aria-hidden="true">&#8594;</span>
+      <a href="./2027-01-02.html" class="s-nav__arrow" aria-label="다음 날">&#8594;</a>
       <label class="date-pick-wrap" aria-label="달력으로 날짜 선택">
         <span class="date-pick-badge">&#128197; 날짜 선택</span>
         <input type="date" value="2027-01-01" onchange="goToDate(this.value)" aria-label="달력 날짜 선택">
@@ -47,7 +47,7 @@
     <div class="hero-tile__inner">
       <p class="hero-tile__eyebrow">키워드</p>
       <h1 class="hero-tile__headline">대학</h1>
-      <p class="hero-tile__tagline" id="hero-count">7건의 기사</p>
+      <p class="hero-tile__tagline" id="hero-count">32건의 기사</p>
       <p class="hero-tile__sub">2027년 1월 1일 기준</p>
     </div>
   </section>
@@ -57,14 +57,364 @@
       <div class="section-header">
         <div>
           <h2 class="section-header__title">2027년 1월 1일</h2>
-          <p class="section-header__subtitle" id="sub-count">7건</p>
+          <p class="section-header__subtitle" id="sub-count">32건</p>
         </div>
         <div class="date-chips" role="navigation" aria-label="최근 수집일">
-          <a href="./2027-01-01.html" class="date-chip date-chip--active">2027-01-01</a><a href="./2026-12-31.html" class="date-chip">2026-12-31</a><a href="./2026-12-30.html" class="date-chip">2026-12-30</a><a href="./2026-12-29.html" class="date-chip">2026-12-29</a><a href="./2026-12-28.html" class="date-chip">2026-12-28</a><a href="./2026-12-27.html" class="date-chip">2026-12-27</a><a href="./2026-12-26.html" class="date-chip">2026-12-26</a><a href="./2026-12-25.html" class="date-chip">2026-12-25</a>
+          <a href="./2027-01-02.html" class="date-chip">2027-01-02</a><a href="./2027-01-01.html" class="date-chip date-chip--active">2027-01-01</a><a href="./2026-12-31.html" class="date-chip">2026-12-31</a><a href="./2026-12-30.html" class="date-chip">2026-12-30</a><a href="./2026-12-29.html" class="date-chip">2026-12-29</a><a href="./2026-12-28.html" class="date-chip">2026-12-28</a><a href="./2026-12-27.html" class="date-chip">2026-12-27</a><a href="./2026-12-26.html" class="date-chip">2026-12-26</a>
         </div>
       </div>
-      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">7</span></button><button type="button" class="filter-chip" data-src="데일리저널" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">데일리저널</button><button type="button" class="filter-chip" data-src="매일일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">매일일보</button><button type="button" class="filter-chip" data-src="시사포커스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">시사포커스</button><button type="button" class="filter-chip" data-src="연합뉴스(사회)" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스(사회)</button><button type="button" class="filter-chip" data-src="팍스경제TV" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">팍스경제TV</button><button type="button" class="filter-chip" data-src="한국대학신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국대학신문</button></div>
-      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="매일일보">
+      <div class="filter-row" role="group" aria-label="언론사 필터"><button type="button" class="filter-chip filter-chip--active" data-src="" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">전체 <span class="filter-chip__count">32</span></button><button type="button" class="filter-chip" data-src="BBS불교방송" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">BBS불교방송</button><button type="button" class="filter-chip" data-src="DongA Science" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">DongA Science</button><button type="button" class="filter-chip" data-src="경북뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경북뉴스</button><button type="button" class="filter-chip" data-src="경충일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경충일보</button><button type="button" class="filter-chip" data-src="경희대학교 미디어센터" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">경희대학교 미디어센터</button><button type="button" class="filter-chip" data-src="광양경제신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">광양경제신문</button><button type="button" class="filter-chip" data-src="기호일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">기호일보</button><button type="button" class="filter-chip" data-src="뉴시스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">뉴시스</button><button type="button" class="filter-chip" data-src="더쎈뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">더쎈뉴스</button><button type="button" class="filter-chip" data-src="데일리저널" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">데일리저널</button><button type="button" class="filter-chip" data-src="디지털포용뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">디지털포용뉴스</button><button type="button" class="filter-chip" data-src="매일경제" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">매일경제</button><button type="button" class="filter-chip" data-src="매일일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">매일일보</button><button type="button" class="filter-chip" data-src="생생비즈플러스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">생생비즈플러스</button><button type="button" class="filter-chip" data-src="시사포커스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">시사포커스</button><button type="button" class="filter-chip" data-src="연합뉴스(사회)" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">연합뉴스(사회)</button><button type="button" class="filter-chip" data-src="주간경향" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">주간경향</button><button type="button" class="filter-chip" data-src="중앙일보" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">중앙일보</button><button type="button" class="filter-chip" data-src="파이낸셜뉴스" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">파이낸셜뉴스</button><button type="button" class="filter-chip" data-src="팍스경제TV" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">팍스경제TV</button><button type="button" class="filter-chip" data-src="한국대학신문" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국대학신문</button><button type="button" class="filter-chip" data-src="한국언론연합" onclick="filterBy(this)" style="font-family:inherit;cursor:pointer;">한국언론연합</button></div>
+      <div class="article-grid" role="list" aria-label="기사 목록" id="article-grid"><article class="article-card" role="listitem" data-source="파이낸셜뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtYkhvZXlqa0NjZVcwY1djaHM4VzMtcU9veWNZVW5EUzdNdVV2N0JaZDliVy1TaU50STJHV2IzclJheEF1YnY4MDBIbExhTWY5Rk9ZZmxxbTFidw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">쌓이는 대학 특허, 산업으로 이어져야…'강한 IP' 육성 필요 - 파이낸셜뉴스</a>
+      <p class="article-card__desc">쌓이는 대학 특허, 산업으로 이어져야…'강한 IP' 육성 필요  파이낸셜뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">파이낸셜뉴스</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtYkhvZXlqa0NjZVcwY1djaHM4VzMtcU9veWNZVW5EUzdNdVV2N0JaZDliVy1TaU50STJHV2IzclJheEF1YnY4MDBIbExhTWY5Rk9ZZmxxbTFidw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="쌓이는 대학 특허, 산업으로 이어져야…'강한 IP' 육성 필요 - 파이낸셜뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="기호일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNzRwekRNVlBicUU2U2RXV05GMjhWUDdVN0wweTBaal9WRnR3V21TdDRSUHJwYXJOTHRkWS15SmUwUHpEdkVTNUduZHg4UlJDQTRvS2tqSFJRRFNScGgxWGtCRlY2V0dtaVZwbUJmWQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">‘청와대, 대학 학생총회 저지 공문’ 허위 게시글 논란…경찰 내사 착수 - 기호일보</a>
+      <p class="article-card__desc">‘청와대, 대학 학생총회 저지 공문’ 허위 게시글 논란…경찰 내사 착수  기호일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">기호일보</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNzRwekRNVlBicUU2U2RXV05GMjhWUDdVN0wweTBaal9WRnR3V21TdDRSUHJwYXJOTHRkWS15SmUwUHpEdkVTNUduZHg4UlJDQTRvS2tqSFJRRFNScGgxWGtCRlY2V0dtaVZwbUJmWQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="‘청와대, 대학 학생총회 저지 공문’ 허위 게시글 논란…경찰 내사 착수 - 기호일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="뉴시스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE00TC1DcG5xYU9la0dsWTdOejhCMzVqNC1xOXhub2lCUU1TNEkyR0RaZVp5TWhQaENHQ2k3UlU2VW9SdTFELThQd3B3S0hRRlg3ZDlMbnRNeEtkQWF1bzBVUNIBeEFVX3lxTE9uclFwS3A5ZUZlMVZ4cFFuR3JzWEVZT2dpdHM2b01MNmZJZ2IzT0N5eFdlSTJfQW4tOFpJcmRPYW1TUVdDd0ppVmpqZzdqZ1ZYT3FDR2ZYMzkzd2UyOFlUdWY4TVRKOXM5T1VDWDVYYi1INV9EOElHMA?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">대전 대학들 외국인 유학생 지속↑…총장들 유치 최일선 - 뉴시스</a>
+      <p class="article-card__desc">대전 대학들 외국인 유학생 지속↑…총장들 유치 최일선  뉴시스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">뉴시스</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE00TC1DcG5xYU9la0dsWTdOejhCMzVqNC1xOXhub2lCUU1TNEkyR0RaZVp5TWhQaENHQ2k3UlU2VW9SdTFELThQd3B3S0hRRlg3ZDlMbnRNeEtkQWF1bzBVUNIBeEFVX3lxTE9uclFwS3A5ZUZlMVZ4cFFuR3JzWEVZT2dpdHM2b01MNmZJZ2IzT0N5eFdlSTJfQW4tOFpJcmRPYW1TUVdDd0ppVmpqZzdqZ1ZYT3FDR2ZYMzkzd2UyOFlUdWY4TVRKOXM5T1VDWDVYYi1INV9EOElHMA?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="대전 대학들 외국인 유학생 지속↑…총장들 유치 최일선 - 뉴시스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="주간경향">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBMEp0dEpEdWRZRS1pWGZ2UWVYTU1SY29IMTliRjRsVWwwUExrOHBDTFdLMVVka29kMHRHWHpEWkpLMlZYRWczby0wVV9pRGlLSGIzd1FqVW1WTG1yYnc?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[서중해의 경제망원경] (72) 대학교육은 무엇을 증명하나 - 주간경향</a>
+      <p class="article-card__desc">[서중해의 경제망원경] (72) 대학교육은 무엇을 증명하나  주간경향</p>
+      <div class="article-card__meta">
+        <span class="badge-source">주간경향</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBMEp0dEpEdWRZRS1pWGZ2UWVYTU1SY29IMTliRjRsVWwwUExrOHBDTFdLMVVka29kMHRHWHpEWkpLMlZYRWczby0wVV9pRGlLSGIzd1FqVW1WTG1yYnc?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[서중해의 경제망원경] (72) 대학교육은 무엇을 증명하나 - 주간경향 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="DongA Science">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE4ybnlrbV95dTNJM0w4empQdzNrS2gxUC1Ta1RfWEZYXzlmRnJWV1JfaUFmRVkxOFpNbGJxRTk1dnZQTUF6V1Mxckx4WVBsZG8?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">&quot;인공 태양, 대학 연구실에 띄워&quot;…작은 핵융합 장치 '베스트' - DongA Science</a>
+      <p class="article-card__desc">&quot;인공 태양, 대학 연구실에 띄워&quot;…작은 핵융합 장치 '베스트'  DongA Science</p>
+      <div class="article-card__meta">
+        <span class="badge-source">DongA Science</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE4ybnlrbV95dTNJM0w4empQdzNrS2gxUC1Ta1RfWEZYXzlmRnJWV1JfaUFmRVkxOFpNbGJxRTk1dnZQTUF6V1Mxckx4WVBsZG8?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="&quot;인공 태양, 대학 연구실에 띄워&quot;…작은 핵융합 장치 '베스트' - DongA Science 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경충일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuWWdMcUtHM2Y2TXJTWVdXZVFucjZhc1VzcDZOOHh5NzRpOXJPTnZJRk9xdUJEMVdrTE9scmVEcGdMcDdsTUFsbG1qaG9Qdk9PY01TRG0zSFI?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">제조기술에서 피지컬 AI까지… 한국폴리텍대학 청주캠퍼스, 미래 기술인재 진로 탐색 지원 - 경충일보</a>
+      <p class="article-card__desc">제조기술에서 피지컬 AI까지… 한국폴리텍대학 청주캠퍼스, 미래 기술인재 진로 탐색 지원  경충일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경충일보</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuWWdMcUtHM2Y2TXJTWVdXZVFucjZhc1VzcDZOOHh5NzRpOXJPTnZJRk9xdUJEMVdrTE9scmVEcGdMcDdsTUFsbG1qaG9Qdk9PY01TRG0zSFI?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="제조기술에서 피지컬 AI까지… 한국폴리텍대학 청주캠퍼스, 미래 기술인재 진로 탐색 지원 - 경충일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qbUQ0MmV3Tk9TWVBsRnpvZUpjVG9oOVFkUkFYbk01YjM1U0h6clhmSUtMRzdGZWtSZlhnVWthclFXcTdqSllTZWg0T05ja0Utc3NJR2VEZ2RIbFFYbDRXamtGWnJjUQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">서울대 교수 4명, 제5회 사범대학 교학상 수상…교육·연구·봉사 분야 공로 - 한국대학신문</a>
+      <p class="article-card__desc">서울대 교수 4명, 제5회 사범대학 교학상 수상…교육·연구·봉사 분야 공로  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qbUQ0MmV3Tk9TWVBsRnpvZUpjVG9oOVFkUkFYbk01YjM1U0h6clhmSUtMRzdGZWtSZlhnVWthclFXcTdqSllTZWg0T05ja0Utc3NJR2VEZ2RIbFFYbDRXamtGWnJjUQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="서울대 교수 4명, 제5회 사범대학 교학상 수상…교육·연구·봉사 분야 공로 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="중앙일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KVHIzd0wyLU11Tmphb0R6SnloWTkwSUVnUVVBaGhlZUltV3U1YW12YUNsLWVtUVFieGNGdDRyR1ZnUTNMVV96bzk0WjMxNEhLMlFCRVln?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">탄핵 규탄 대학 85곳, 찬성 11만표 돌파 - 중앙일보</a>
+      <p class="article-card__desc">탄핵 규탄 대학 85곳, 찬성 11만표 돌파  중앙일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">중앙일보</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KVHIzd0wyLU11Tmphb0R6SnloWTkwSUVnUVVBaGhlZUltV3U1YW12YUNsLWVtUVFieGNGdDRyR1ZnUTNMVV96bzk0WjMxNEhLMlFCRVln?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="탄핵 규탄 대학 85곳, 찬성 11만표 돌파 - 중앙일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBock5KQUpQUTE3YUlNRF9lZGJSTDhNdllwZ3BhRENMNlRWNXRHaDFsNzhKWkRGSUIwZ3RSaTZyV29SQjU3Q0padThONHUyYjVscHJlN053SW1zVmFzd01PY3JSNFZPQQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">전북대, 성과 공유 종무식 개최…연구·교육 분야 주요 성과 소개 - 한국대학신문</a>
+      <p class="article-card__desc">전북대, 성과 공유 종무식 개최…연구·교육 분야 주요 성과 소개  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBock5KQUpQUTE3YUlNRF9lZGJSTDhNdllwZ3BhRENMNlRWNXRHaDFsNzhKWkRGSUIwZ3RSaTZyV29SQjU3Q0padThONHUyYjVscHJlN053SW1zVmFzd01PY3JSNFZPQQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="전북대, 성과 공유 종무식 개최…연구·교육 분야 주요 성과 소개 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="더쎈뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZd2wwaTZ3dktZNHp2YlQ1UjdfWkNybFlaQzI2Qno3dE5WU2pCOTduU1VnSUN4blRWZ3AwUE9ZanVJN2pNRnZQTVg3YmZlVV9NNVRPaE40WHBkY3NnZVVPVElJaXRRYkZy?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">경남 대학들 “공공기관 이전 6곳은 부족”…청년 일자리·인재 유출 우려 - 더쎈뉴스</a>
+      <p class="article-card__desc">경남 대학들 “공공기관 이전 6곳은 부족”…청년 일자리·인재 유출 우려  더쎈뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">더쎈뉴스</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZd2wwaTZ3dktZNHp2YlQ1UjdfWkNybFlaQzI2Qno3dE5WU2pCOTduU1VnSUN4blRWZ3AwUE9ZanVJN2pNRnZQTVg3YmZlVV9NNVRPaE40WHBkY3NnZVVPVElJaXRRYkZy?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="경남 대학들 “공공기관 이전 6곳은 부족”…청년 일자리·인재 유출 우려 - 더쎈뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="광양경제신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5MN2Y5RU5IUV83VmZPRE5STTFOQUJROEtyR3J0SllBaE5xdXV1S1cycS1aQURPYnV3Qm53RklYUlF3THJaS2h2T0g2bThDam1Ya0RESW9UbmdUM2Y0UUJrelhiaURtNHNHVTQ0?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">광양농협 여성대학총동문회·행복나눔봉사단, 제15대 임미향 회장 취임 - 광양경제신문</a>
+      <p class="article-card__desc">광양농협 여성대학총동문회·행복나눔봉사단, 제15대 임미향 회장 취임  광양경제신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">광양경제신문</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5MN2Y5RU5IUV83VmZPRE5STTFOQUJROEtyR3J0SllBaE5xdXV1S1cycS1aQURPYnV3Qm53RklYUlF3THJaS2h2T0g2bThDam1Ya0RESW9UbmdUM2Y0UUJrelhiaURtNHNHVTQ0?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="광양농협 여성대학총동문회·행복나눔봉사단, 제15대 임미향 회장 취임 - 광양경제신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="디지털포용뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE04cW8zdnhhWGZ4OVNrWnZiWlBwM3BjanRxWW9uanY2RElqNW9DSG9GVWFLTHFtVkU2VkFfbE45Uk5KeENicG9MYTR1cVJ4Zw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">AI가 일자리를 재편하는데, 대학은 얼마나 빨리 바뀔 수 있나 - 디지털포용뉴스</a>
+      <p class="article-card__desc">AI가 일자리를 재편하는데, 대학은 얼마나 빨리 바뀔 수 있나  디지털포용뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">디지털포용뉴스</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE04cW8zdnhhWGZ4OVNrWnZiWlBwM3BjanRxWW9uanY2RElqNW9DSG9GVWFLTHFtVkU2VkFfbE45Uk5KeENicG9MYTR1cVJ4Zw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="AI가 일자리를 재편하는데, 대학은 얼마나 빨리 바뀔 수 있나 - 디지털포용뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="매일경제">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE56Vm1UVVZQNFl4U3hDZ3o1SmlGekJCVWZxcE5kMXVna3VfQ0ZGaU0ybzMyYVVFWFItOFcwdThtbmV1YjdzVEUzSVk4ZDJqcVlib2NfQQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">“보신각 대신 캠퍼스 왔습니다”…새해 첫날에도 밤샘총회 연 대학들 - 매일경제</a>
+      <p class="article-card__desc">“보신각 대신 캠퍼스 왔습니다”…새해 첫날에도 밤샘총회 연 대학들  매일경제</p>
+      <div class="article-card__meta">
+        <span class="badge-source">매일경제</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE56Vm1UVVZQNFl4U3hDZ3o1SmlGekJCVWZxcE5kMXVna3VfQ0ZGaU0ybzMyYVVFWFItOFcwdThtbmV1YjdzVEUzSVk4ZDJqcVlib2NfQQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="“보신각 대신 캠퍼스 왔습니다”…새해 첫날에도 밤샘총회 연 대학들 - 매일경제 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경충일보">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xQTYxakRWZ3FCR2JMVXhJN0thNnk0VlZTRXR1SzlpSXJ0S2UxcDhpa1o1X2dwSGprY3BuazhLRVI1VS1ueEdmb1ZPem9uMmVDSXY4NVNuRFg?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">한국기술교육대 대학원, 2027학년도 다담 EMBA 최고경영자과정 42기 모집 - 경충일보</a>
+      <p class="article-card__desc">한국기술교육대 대학원, 2027학년도 다담 EMBA 최고경영자과정 42기 모집  경충일보</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경충일보</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xQTYxakRWZ3FCR2JMVXhJN0thNnk0VlZTRXR1SzlpSXJ0S2UxcDhpa1o1X2dwSGprY3BuazhLRVI1VS1ueEdmb1ZPem9uMmVDSXY4NVNuRFg?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="한국기술교육대 대학원, 2027학년도 다담 EMBA 최고경영자과정 42기 모집 - 경충일보 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mS2dYQThlM000MGpyZW55VHI2czFoQlNtd0l4bF9uUVJQWmVyQ2h6UllPbzhYbzVEM3pWSkU4dDBZY2tzc2k5SXZWYU53QU9DNkdtbG4zRlFGakFiOEdwbHlUcVFSQQ?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">경남지역대학 총장협의회, 174개 기관 중 경남 6곳 배정에 공동 성명 채택 - 한국대학신문</a>
+      <p class="article-card__desc">경남지역대학 총장협의회, 174개 기관 중 경남 6곳 배정에 공동 성명 채택  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mS2dYQThlM000MGpyZW55VHI2czFoQlNtd0l4bF9uUVJQWmVyQ2h6UllPbzhYbzVEM3pWSkU4dDBZY2tzc2k5SXZWYU53QU9DNkdtbG4zRlFGakFiOEdwbHlUcVFSQQ?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="경남지역대학 총장협의회, 174개 기관 중 경남 6곳 배정에 공동 성명 채택 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SMVc4a2Rjd2phV2R4d2ZGTm5zVlpNNFAxbTg3RzV2RlZJR1FjUGNrU1pWZUdzVzEyYTU1clBLWkZOS2hUUGw4ZW9FakJOSGRrU1RKM1dVTXdFckh0dUc3WHFtOXNBZw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">동아대, 경영학과 김예지 학생 신주장학금 200만 원 수여 - 한국대학신문</a>
+      <p class="article-card__desc">동아대, 경영학과 김예지 학생 신주장학금 200만 원 수여  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SMVc4a2Rjd2phV2R4d2ZGTm5zVlpNNFAxbTg3RzV2RlZJR1FjUGNrU1pWZUdzVzEyYTU1clBLWkZOS2hUUGw4ZW9FakJOSGRrU1RKM1dVTXdFckh0dUc3WHFtOXNBZw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="동아대, 경영학과 김예지 학생 신주장학금 200만 원 수여 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국언론연합">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE80c2tVVHhQYkppWk5wRkx4dlBudkhmVW1XV0x1U2JHdmU5UWotUm1yeV83dXpXRzFWcmhwSi1rbWM2VFVDdFdKZXNCUEp0ckR2a2xCQVVmUF9GM2VIOXhKYnBvSF92VFR4VzJWNVlMTDF3d00?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[단독/기획 2보] &quot;특별감사 당일 면담 돌연 취소&quot;… 모 대학 성비위 자체 조사 '공정성 논란' - 한국언론연합</a>
+      <p class="article-card__desc">[단독/기획 2보] &quot;특별감사 당일 면담 돌연 취소&quot;… 모 대학 성비위 자체 조사 '공정성 논란'  한국언론연합</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국언론연합</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE80c2tVVHhQYkppWk5wRkx4dlBudkhmVW1XV0x1U2JHdmU5UWotUm1yeV83dXpXRzFWcmhwSi1rbWM2VFVDdFdKZXNCUEp0ckR2a2xCQVVmUF9GM2VIOXhKYnBvSF92VFR4VzJWNVlMTDF3d00?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[단독/기획 2보] &quot;특별감사 당일 면담 돌연 취소&quot;… 모 대학 성비위 자체 조사 '공정성 논란' - 한국언론연합 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5STnZ2aG0yOERWWUJIMTBkZk9yc2NxaGlud0NOWnZxVHFNeXl0b3JReHktN2lzUmo3NHlsZmlEMUxYZzdFZGhHTEowVm9pY1JCei1sX3dZaVhJTWJtNndZLXgyZUN3dw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">영남대 김승철 교수, 앵커사업 추진 공로 경상북도지사 표창 수상 - 한국대학신문</a>
+      <p class="article-card__desc">영남대 김승철 교수, 앵커사업 추진 공로 경상북도지사 표창 수상  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5STnZ2aG0yOERWWUJIMTBkZk9yc2NxaGlud0NOWnZxVHFNeXl0b3JReHktN2lzUmo3NHlsZmlEMUxYZzdFZGhHTEowVm9pY1JCei1sX3dZaVhJTWJtNndZLXgyZUN3dw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="영남대 김승철 교수, 앵커사업 추진 공로 경상북도지사 표창 수상 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="BBS불교방송">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBtcjR6QXk2T21Mem1sQ0RxaHVoRHhtTlF6cnVlTHBSdVNvOTZtUFZTMW5HV1JUSVdaS3FJZkJlMVpaa2tSU1RXUXV4N0dWNnFSd2MyZEZhQVo2Q1d6T2F0bUNMYzVDUFhKOFBB?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">한국불교대학 大관음사, 경주 감포서 송구영신 타종·해맞이 법회 봉행 - BBS불교방송</a>
+      <p class="article-card__desc">한국불교대학 大관음사, 경주 감포서 송구영신 타종·해맞이 법회 봉행  BBS불교방송</p>
+      <div class="article-card__meta">
+        <span class="badge-source">BBS불교방송</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBtcjR6QXk2T21Mem1sQ0RxaHVoRHhtTlF6cnVlTHBSdVNvOTZtUFZTMW5HV1JUSVdaS3FJZkJlMVpaa2tSU1RXUXV4N0dWNnFSd2MyZEZhQVo2Q1d6T2F0bUNMYzVDUFhKOFBB?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="한국불교대학 大관음사, 경주 감포서 송구영신 타종·해맞이 법회 봉행 - BBS불교방송 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="생생비즈플러스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1Mejg3eVU4MHl3TU1jUmt0RkFzWHpidUFCQy1kRXE1U2w5WHkzUy1xZzBicHBFMVhwNTFfelZKbW5SMHM5UVJrRUpFQUtLMU81eTZZRjVOUlFUMUZ5ZkJXalVqak9adE1BUU9NTg?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">소니·히타치 등 日 15개 기업·대학, &quot;반도체 재건 '설계 인재' 공동 육성&quot; - 생생비즈플러스</a>
+      <p class="article-card__desc">소니·히타치 등 日 15개 기업·대학, &quot;반도체 재건 '설계 인재' 공동 육성&quot;  생생비즈플러스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">생생비즈플러스</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1Mejg3eVU4MHl3TU1jUmt0RkFzWHpidUFCQy1kRXE1U2w5WHkzUy1xZzBicHBFMVhwNTFfelZKbW5SMHM5UVJrRUpFQUtLMU81eTZZRjVOUlFUMUZ5ZkJXalVqak9adE1BUU9NTg?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="소니·히타치 등 日 15개 기업·대학, &quot;반도체 재건 '설계 인재' 공동 육성&quot; - 생생비즈플러스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경희대학교 미디어센터">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9KWk1qdVVXdWYwN1gzbXNfZlJMU0ptVHNLZ1NITV91NHVCcjZORUtreXdBc2ZQUXZFU3JtYTZmWElDaE9kbFZ5dlFlZWRSV084UjFEWVM5QzJ0WkRNckt0ck1Gb3ZVZ3VCZTJoeVh5blVrTW5XS0E?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">[주보리포트] 경희대 서울캠 긴급 학생총회…대법원장 탄핵소추안 규탄 결의 논의 - 경희대학교 미디어센터</a>
+      <p class="article-card__desc">[주보리포트] 경희대 서울캠 긴급 학생총회…대법원장 탄핵소추안 규탄 결의 논의  경희대학교 미디어센터</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경희대학교 미디어센터</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9KWk1qdVVXdWYwN1gzbXNfZlJMU0ptVHNLZ1NITV91NHVCcjZORUtreXdBc2ZQUXZFU3JtYTZmWElDaE9kbFZ5dlFlZWRSV084UjFEWVM5QzJ0WkRNckt0ck1Gb3ZVZ3VCZTJoeVh5blVrTW5XS0E?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="[주보리포트] 경희대 서울캠 긴급 학생총회…대법원장 탄핵소추안 규탄 결의 논의 - 경희대학교 미디어센터 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="경북뉴스">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMi3gJBVV95cUxNYnVabWV3UkNxdzBNOVAzbUFrTWEwdGJxSXU3VktuSHFLTWdhN2JILWh1MUhJVU9JSWlWRGdYZV9SdDFqYWdxVjdwMXZ0UmdISy0tSFlRWnh4eUxmc1FuRWNBYjdNWGgzOUNpY056WWhGZ3NRMi1PNkc2Sm5Md09VSm9iT2MtalVzakJNdk9seXFBQ1JfWjlpY0w1ZEhKTWdDV1BVaVgyejItMWpTekQ0WF9hdEZWRFRaMHUtMzVtS2xROGx2Q184bjR6Z1ZBaWx0OWk0cjkwbkVhY2MxOUNwb2hERjA4OGNFWi1ZQnlWTi01TzYxM0pIdVpNSG50NTJudWFuOUl6Tm5WdTZCbEg3TFM4RmpwZ19mdEg1cEdEWUNNZnhCRTJNbjVNMEViZmZBM0VSX2FPSUZnMURiQnpjYnBYeFozMTQ1bVh3a3VTcHp2VWZfZnRBRkpYZkRfZw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">영주시보건소, 농촌 어르신 대상 '건강100세 행복대학' 운영 - 경북뉴스</a>
+      <p class="article-card__desc">영주시보건소, 농촌 어르신 대상 '건강100세 행복대학' 운영  경북뉴스</p>
+      <div class="article-card__meta">
+        <span class="badge-source">경북뉴스</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMi3gJBVV95cUxNYnVabWV3UkNxdzBNOVAzbUFrTWEwdGJxSXU3VktuSHFLTWdhN2JILWh1MUhJVU9JSWlWRGdYZV9SdDFqYWdxVjdwMXZ0UmdISy0tSFlRWnh4eUxmc1FuRWNBYjdNWGgzOUNpY056WWhGZ3NRMi1PNkc2Sm5Md09VSm9iT2MtalVzakJNdk9seXFBQ1JfWjlpY0w1ZEhKTWdDV1BVaVgyejItMWpTekQ0WF9hdEZWRFRaMHUtMzVtS2xROGx2Q184bjR6Z1ZBaWx0OWk0cjkwbkVhY2MxOUNwb2hERjA4OGNFWi1ZQnlWTi01TzYxM0pIdVpNSG50NTJudWFuOUl6Tm5WdTZCbEg3TFM4RmpwZ19mdEg1cEdEWUNNZnhCRTJNbjVNMEViZmZBM0VSX2FPSUZnMURiQnpjYnBYeFozMTQ1bVh3a3VTcHp2VWZfZnRBRkpYZkRfZw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="영주시보건소, 농촌 어르신 대상 '건강100세 행복대학' 운영 - 경북뉴스 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="한국대학신문">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SeDVfRVhINE5WOHNkMGFRLTZHcmZYR2xjQ3MwUEY0d09EZnpqNGFhWWpvSElCczRCSnhfWnVPdzBCT2Z2T3VLd2pjcGVkMUxzNXBjcHQwX0dNS19Calk0OTVua3NSdw?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">조선대, 재학생 36명 참여 집단상담 ‘마음루틴 톡톡’ 마무리 - 한국대학신문</a>
+      <p class="article-card__desc">조선대, 재학생 36명 참여 집단상담 ‘마음루틴 톡톡’ 마무리  한국대학신문</p>
+      <div class="article-card__meta">
+        <span class="badge-source">한국대학신문</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SeDVfRVhINE5WOHNkMGFRLTZHcmZYR2xjQ3MwUEY0d09EZnpqNGFhWWpvSElCczRCSnhfWnVPdzBCT2Z2T3VLd2pjcGVkMUxzNXBjcHQwX0dNS19Calk0OTVua3NSdw?oc=5" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="조선대, 재학생 36명 참여 집단상담 ‘마음루틴 톡톡’ 마무리 - 한국대학신문 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스(사회)">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://www.yna.co.kr/view/AKR20261231137700051" target="_blank" rel="noopener noreferrer" class="article-card__title">한반도 어린물고기 140종 담은 도감 최초 발간</a>
+      <p class="article-card__desc">(부산=연합뉴스) 손형주 기자 = 국립부경대학교 해양어류자원 기탁등록보존기관은 국립해양생물자원관과 함께 우리나라에 서식하는 유어(어린 물고기) ...</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스(사회)</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://www.yna.co.kr/view/AKR20261231137700051" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="한반도 어린물고기 140종 담은 도감 최초 발간 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="연합뉴스(사회)">
+  <div class="article-card__inner">
+    <div class="article-card__content">
+      <a href="https://www.yna.co.kr/view/AKR20270101035351004" target="_blank" rel="noopener noreferrer" class="article-card__title">서울대 메일 업체 해킹…학적정보 노출도 2년간 방치(종합)</a>
+      <p class="article-card__desc">(서울=연합뉴스) 윤민혁 김채린 기자 = 최근 서울대학교 구글 이메일을 이용하는 학내 구성원들의 개인정보가 유출된 것으로 확인됐다.</p>
+      <div class="article-card__meta">
+        <span class="badge-source">연합뉴스(사회)</span>
+        <span class="article-date">2027-01-01</span>
+      </div>
+    </div>
+    <a href="https://www.yna.co.kr/view/AKR20270101035351004" target="_blank" rel="noopener noreferrer"
+       class="article-card__ext-btn" aria-label="서울대 메일 업체 해킹…학적정보 노출도 2년간 방치(종합) 읽기">&#8599;</a>
+  </div>
+</article>
+<article class="article-card" role="listitem" data-source="매일일보">
   <div class="article-card__inner">
     <div class="article-card__content">
       <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VNkZfblh4TUx2aWhsTWJid1l3bC1nWXoxX09KdjNocDNTUmd3UTV2QTdsaldmTU45NjFCT0NtT0l3Vk5YT0oydkZBbmF2R0FFWmMtdVBaSlg5YWlKTGVlakNUR2c?oc=5" target="_blank" rel="noopener noreferrer" class="article-card__title">정시 지원 앞둔 수험생…대학별 수시 이월 인원 주목 필요 - 매일일보</a>
@@ -169,7 +519,7 @@
 <footer class="site-footer">
   <div class="site-footer__inner">
     <span class="site-footer__text">© 대학 기사 아카이브</span>
-    <span class="site-footer__text">총 <strong>19254</strong>개 기사 보관</span>
+    <span class="site-footer__text">총 <strong>19304</strong>개 기사 보관</span>
   </div>
 </footer>
 
